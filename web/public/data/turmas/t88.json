@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:01:26.207Z",
+  "generatedAt": "2026-12-13T20:58:15.042Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -40,42 +40,6 @@
         "slot": 12
       },
       {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-618",
-        "professor": "João Lucas",
-        "sala": "DEEA E115 Lab. Elepot",
-        "slot": 12
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-618",
-        "professor": "João Lucas",
-        "sala": "DEEA E103 Lab. Microcontroladores",
-        "slot": 14
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-509",
-        "professor": "Luis Pedroso",
-        "sala": "DEEA E101 Lab. Eletrônica",
-        "slot": 12
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-509",
-        "professor": "Luis Pedroso",
-        "sala": "DEEA E101 Lab. Eletrônica",
-        "slot": 14
-      },
-      {
         "diaSemana": 5,
         "horaFim": "10:20",
         "horaInicio": "08:30",
@@ -104,18 +68,6 @@
         "id": "-460",
         "nome": "Microcontroladores",
         "nomeCurto": "Microcontroladores",
-        "semestre": 4
-      },
-      {
-        "id": "-509",
-        "nome": "Procedimentos de Manutenção",
-        "nomeCurto": "PdM",
-        "semestre": 4
-      },
-      {
-        "id": "-618",
-        "nome": "Sistema de Comunicação",
-        "nomeCurto": "SdC",
         "semestre": 4
       }
     ],
