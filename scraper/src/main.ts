@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 import { ArquivoCursos, ArquivoTurma, SCHEMA_VERSION } from "shared/schema"
-import { fetchRegularTT, fetchTimetables, pickTimetable } from "./edupage.js"
+import { fetchRegularTT, fetchTimetables, openSession, pickTimetable } from "./edupage.js"
 import { diffData, formatDiffLog } from "./diff-data.js"
 import { transform, TransformError, type Overrides } from "./transform.js"
 import { writeDataAtomically } from "./write-data.js"
@@ -30,12 +30,13 @@ const pipeline = Effect.gen(function* () {
     }
   })
 
-  const timetables = yield* fetchTimetables
+  const session = yield* openSession
+  const timetables = yield* fetchTimetables(session)
   const tt = pickTimetable(timetables)
   if (!tt) return yield* new TransformError({ message: "nenhum timetable publicado" })
   yield* Effect.log(`Timetable ${tt.tt_num}: ${tt.text}`)
 
-  const raw = yield* fetchRegularTT(tt.tt_num)
+  const raw = yield* fetchRegularTT(session, tt.tt_num)
   const { cursos, turmas, discarded } = yield* Effect.try({
     try: () => transform(raw, overrides),
     catch: (e) => (e instanceof TransformError ? e : new TransformError({ message: String(e) })),

@@ -2,9 +2,12 @@
 
 Extrai a grade regular do IFMT Cuiabá de `ifmtcba.edupage.org` e escreve `web/public/data/{cursos.json, turmas/*.json}`.
 
-## Endpoints (engenharia reversa, capturados em 2026-07-10)
+## Endpoints (engenharia reversa, capturados em 2026-07-10, sessão exigida desde 2026-12)
 
-Ambos POST JSON, **sem sessão/autenticação**, body `{"__args": [...], "__gsh": "00000000"}`:
+Antes dos POST, `GET /timetable/` abre uma sessão anônima: o cookie `PHPSESSID` vem no `Set-Cookie` e o hash `ASC.gsechash="xxxxxxxx"` no HTML.
+Sem o cookie e o hash corretos os endpoints respondem `{"reload":true}`.
+
+Ambos POST JSON com o cookie de sessão, body `{"__args": [...], "__gsh": "<gsechash>"}`:
 
 1. `POST /timetable/server/ttviewer.js?__func=getTTViewerData` — args `[null, <ano>]`.
    Resposta: `r.regular.timetables[] = { tt_num, year, text, datefrom, hidden }`.
@@ -23,8 +26,8 @@ Respostas reais gravadas em `fixtures/` — os testes de transform rodam sobre e
 npm run scrape   # na raiz do repo
 ```
 
-Pipeline Effect: `fetchTimetables → fetchRegularTT → decode (Schema) → transform → validar → comparar → escrever`.
-Retry com backoff exponencial (máx. 3 tentativas). Nenhum arquivo é escrito antes de decode + transform + validação completos: falha preserva o JSON anterior. Escrita atômica em staging antes de substituir `turmas/` e `cursos.json`.
+Pipeline Effect: `openSession → fetchTimetables → fetchRegularTT → decode (Schema) → transform → validar → comparar → escrever`.
+Retry com backoff exponencial (máx. 6 tentativas, a partir de 2 s): o runner do GitHub às vezes leva timeout de conexão com o EdUpage. Nenhum arquivo é escrito antes de decode + transform + validação completos: falha preserva o JSON anterior. Escrita atômica em staging antes de substituir `turmas/` e `cursos.json`.
 
 Compara o conteúdo novo com o existente **ignorando `generatedAt`**. Se nada mudou, loga `Sem mudanças nos horários — arquivos não alterados` e não reescreve os JSON (evita diff falso no git). Se mudou, loga quais turmas/cursos alteraram antes de escrever.
 
@@ -33,12 +36,9 @@ Compara o conteúdo novo com o existente **ignorando `generatedAt`**. Se nada mu
 Workflow `scrape.yml` (domingo 06:00 UTC + `workflow_dispatch`):
 
 1. Roda `npm run scrape`
-2. Se houver diff em `web/public/data`, abre PR para `main` (branch `data/scrape-YYYYMMDD-HHMM`)
-3. Se já existir PR aberto com o mesmo título, atualiza a branch e comenta
-4. Merge manual (recomendado: branch protection exigindo CI verde)
-5. Deploy Vercel só após merge do PR
-
-Não há push direto em `main` para dados do scrape.
+2. Se houver diff em `web/public/data`, roda typecheck, testes e build do web (commits com `GITHUB_TOKEN` não disparam o CI)
+3. Com tudo verde, commita direto em `main`; a Vercel faz o deploy a partir desse push
+4. Em falha, abre (ou comenta) a issue "Scraper EdUpage falhou" e os dados anteriores permanecem
 
 ## Semestre / curso por turma
 
