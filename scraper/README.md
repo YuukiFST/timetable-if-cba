@@ -27,7 +27,7 @@ npm run scrape   # na raiz do repo
 ```
 
 Pipeline Effect: `openSession → fetchTimetables → fetchRegularTT → decode (Schema) → transform → validar → comparar → escrever`.
-Retry com backoff exponencial (máx. 6 tentativas, a partir de 2 s): o runner do GitHub às vezes leva timeout de conexão com o EdUpage. Nenhum arquivo é escrito antes de decode + transform + validação completos: falha preserva o JSON anterior. Escrita atômica em staging antes de substituir `turmas/` e `cursos.json`.
+Retry com backoff exponencial (máx. 6 tentativas, a partir de 2 s). Nenhum arquivo é escrito antes de decode + transform + validação completos: falha preserva o JSON anterior. Escrita atômica em staging antes de substituir `turmas/` e `cursos.json`.
 
 Compara o conteúdo novo com o existente **ignorando `generatedAt`**. Se nada mudou, loga `Sem mudanças nos horários — arquivos não alterados` e não reescreve os JSON (evita diff falso no git). Se mudou, loga quais turmas/cursos alteraram antes de escrever.
 
@@ -35,10 +35,10 @@ Compara o conteúdo novo com o existente **ignorando `generatedAt`**. Se nada mu
 
 Workflow `scrape.yml` (domingo 06:00 UTC + `workflow_dispatch`):
 
-1. Roda `npm run scrape`
+1. Roda `npm run scrape` no primeiro runner que alcança o EdUpage: parte dos IPs de runner do GitHub leva timeout de conexão, então até 5 runners tentam em sequência
 2. Se houver diff em `web/public/data`, roda typecheck, testes e build do web (commits com `GITHUB_TOKEN` não disparam o CI)
 3. Com tudo verde, commita direto em `main`; a Vercel faz o deploy a partir desse push
-4. Em falha, abre (ou comenta) a issue "Scraper EdUpage falhou" e os dados anteriores permanecem
+4. Em falha, abre (ou comenta) a issue "Scraper EdUpage falhou" e os dados anteriores permanecem; o próximo run bem-sucedido fecha a issue
 
 ## Semestre / curso por turma
 

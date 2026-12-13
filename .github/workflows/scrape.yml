@@ -8,24 +8,57 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: read
 
 concurrency:
   group: scrape
   cancel-in-progress: false
 
 jobs:
+  # O EdUpage recusa conexões de parte dos IPs de runner do GitHub (timeout no connect,
+  # visto em 4 de 8 runners em 2026-12-13). Retry no mesmo runner não adianta: cada
+  # tentativa roda em outro runner, em sequência, até uma alcançar o host.
   scrape:
+    name: scrape (runner ${{ matrix.attempt }})
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        attempt: [1, 2, 3, 4, 5]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checar acesso ao EdUpage
+        id: probe
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DONE=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" --jq '[.jobs[].steps[]? | select(.name == "Scrape" and .conclusion == "success")] | length')
+          if [ "$DONE" -gt 0 ]; then
+            echo "Scrape já feito por um runner anterior."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif curl -4 -sS -m 15 -o /dev/null https://ifmtcba.edupage.org/timetable/; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Este runner não alcança o EdUpage; tentando no próximo."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.probe.outputs.run == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - if: steps.probe.outputs.run == 'true'
+        uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
-      - run: npm run scrape
+      - if: steps.probe.outputs.run == 'true'
+        run: npm ci
+      - name: Scrape
+        if: steps.probe.outputs.run == 'true'
+        run: npm run scrape
       - name: Verificar se há mudanças
         id: diff
+        if: steps.probe.outputs.run == 'true'
         run: |
           git add web/public/data
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
@@ -39,14 +72,39 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git commit -m "chore(data): atualiza dados do EdUpage"
           git push origin HEAD:main
-      - name: Abrir issue em falha
-        if: failure()
-        uses: actions/github-script@v7
+
+  report:
+    needs: scrape
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        env:
+          SCRAPE_RESULT: ${{ needs.scrape.result }}
         with:
           script: |
             const title = "Scraper EdUpage falhou";
-            const body = `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\n\nOs dados anteriores permanecem intactos. Verificar se o EdUpage mudou o formato dos endpoints (ver scraper/README.md).`;
+            const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const { data } = await github.rest.actions.listJobsForWorkflowRunAttempt({
+              ...context.repo, run_id: context.runId, attempt_number: Number(process.env.GITHUB_RUN_ATTEMPT),
+            });
+            const scraped = data.jobs.some(j => (j.steps ?? []).some(s => s.name === "Scrape" && s.conclusion === "success"));
+            const ok = scraped && process.env.SCRAPE_RESULT === "success";
             const { data: issues } = await github.rest.issues.listForRepo({ ...context.repo, state: "open", labels: "scraper" });
             const existing = issues.find(i => i.title === title);
+
+            if (ok) {
+              if (existing) {
+                await github.rest.issues.createComment({ ...context.repo, issue_number: existing.number, body: `Voltou a funcionar: ${runUrl}` });
+                await github.rest.issues.update({ ...context.repo, issue_number: existing.number, state: "closed" });
+              }
+              return;
+            }
+
+            const reason = scraped
+              ? "O scrape rodou mas um passo falhou (decode, validação, build ou push). Verificar se o EdUpage mudou o formato dos endpoints (ver scraper/README.md)."
+              : "Nenhum dos 5 runners alcançou ifmtcba.edupage.org (bloqueio de IP do GitHub Actions).";
+            const body = `Run: ${runUrl}\n\n${reason}\n\nOs dados anteriores permanecem intactos.`;
             if (existing) await github.rest.issues.createComment({ ...context.repo, issue_number: existing.number, body });
             else await github.rest.issues.create({ ...context.repo, title, body, labels: ["scraper"] });
+            core.setFailed(reason);
