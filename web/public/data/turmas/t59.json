@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-12-13T16:01:26.207Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-201",
+        "professor": "Edelson Duarte",
+        "sala": "B-007",
+        "slot": 10
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-201",
+        "professor": "Edelson Duarte",
+        "sala": "B-106",
+        "slot": 8
+      }
+    ],
+    "cursoId": "deea-6144-engenharia-de-controle-e-automacao",
+    "id": "t59",
+    "materias": [
+      {
+        "id": "-201",
+        "nome": "Eletrônica Digital",
+        "nomeCurto": "Eletrônica Digital",
+        "semestre": 2
+      }
+    ],
+    "nome": "DEEA 6144.2 Engenharia de Controle e Automação",
+    "semestre": 2
+  }
+}

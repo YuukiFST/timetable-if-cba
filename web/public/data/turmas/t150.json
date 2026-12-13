@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-13T16:01:26.207Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 5,
+        "horaFim": "10:20",
+        "horaInicio": "07:00",
+        "materiaId": "*694",
+        "professor": "Otavio Carvalho",
+        "slot": 0
+      }
+    ],
+    "cursoId": "dinfra-2641-tecnol-geop",
+    "id": "t150",
+    "materias": [
+      {
+        "id": "*694",
+        "nome": "Legislação Fundiária EAD",
+        "nomeCurto": "Legislação Fundiária EAD",
+        "semestre": 4
+      }
+    ],
+    "nome": "DINFRA 2641.4N Tecnol. Geop.",
+    "semestre": 4
+  }
+}

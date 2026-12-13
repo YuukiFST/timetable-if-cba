@@ -1,40 +1,37 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 3,
-        "horaFim": "11:50",
-        "horaInicio": "07:45",
-        "materiaId": "*82",
-        "professor": "André Fonseca",
-        "slot": 1
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "11:50",
-        "horaInicio": "07:45",
-        "materiaId": "*82",
-        "professor": "André Fonseca",
-        "slot": 1
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "16:20",
+        "horaFim": "15:15",
         "horaInicio": "13:45",
-        "materiaId": "*82",
-        "professor": "André Fonseca",
+        "materiaId": "*1263",
+        "professor": "Ed Wilson Ferreira",
         "slot": 7
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:05",
+        "horaInicio": "15:35",
+        "materiaId": "*964",
+        "professor": "André Fonseca",
+        "slot": 9
       }
     ],
     "cursoId": "profept-mestrado-04",
     "id": "t-524",
     "materias": [
       {
-        "id": "*82",
-        "nome": "Atividades ProfEPT",
-        "nomeCurto": "Atividades ProfEPT"
+        "id": "*964",
+        "nome": "Produção de Recursos Educacionais",
+        "nomeCurto": "PdRE"
+      },
+      {
+        "id": "*1263",
+        "nome": "Tópicos Especiais em EPT",
+        "nomeCurto": "TEeE"
       }
     ],
     "nome": "ProfEPT - Mestrado - 04"

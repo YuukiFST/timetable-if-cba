@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,7 +7,7 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-264",
+        "materiaId": "*970",
         "professor": "Juliana Silva",
         "sala": "DCOM",
         "slot": 12
@@ -16,7 +16,7 @@
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-264",
+        "materiaId": "*970",
         "professor": "Juliana Silva",
         "sala": "DCOM",
         "slot": 14
@@ -25,8 +25,8 @@
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-641",
-        "professor": "Gerson Kida",
+        "materiaId": "*900",
+        "professor": "Prof. Substituto DCOM",
         "sala": "DCOM",
         "slot": 12
       },
@@ -34,8 +34,8 @@
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-641",
-        "professor": "Gerson Kida",
+        "materiaId": "*900",
+        "professor": "Prof. Substituto DCOM",
         "sala": "DCOM",
         "slot": 14
       },
@@ -43,8 +43,8 @@
         "diaSemana": 2,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-529",
-        "professor": "Joicy Lara",
+        "materiaId": "*988",
+        "professor": "Alberto Sales",
         "sala": "DCOM",
         "slot": 12
       },
@@ -52,8 +52,8 @@
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-529",
-        "professor": "Joicy Lara",
+        "materiaId": "*988",
+        "professor": "Alberto Sales",
         "sala": "DCOM",
         "slot": 14
       },
@@ -61,8 +61,8 @@
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*379",
-        "professor": "Monica Crispim",
+        "materiaId": "*870",
+        "professor": "Rafael Rocha",
         "sala": "DCOM",
         "slot": 12
       },
@@ -70,8 +70,8 @@
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*379",
-        "professor": "Monica Crispim",
+        "materiaId": "*870",
+        "professor": "Rafael Rocha",
         "sala": "DCOM",
         "slot": 14
       },
@@ -79,18 +79,17 @@
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-398",
-        "professor": "José Silva",
-        "sala": "D-014",
+        "materiaId": "*479",
+        "professor": "Josadaque Martins",
+        "sala": "B-007",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-398",
-        "professor": "José Silva",
-        "sala": "D-014",
+        "materiaId": "*479",
+        "professor": "Josadaque Martins",
         "slot": 14
       }
     ],
@@ -98,37 +97,37 @@
     "id": "t39",
     "materias": [
       {
-        "id": "*379",
-        "nome": "Elicitação e Análise de Requesitos",
-        "nomeCurto": "EeAdR",
-        "semestre": 2
+        "id": "*479",
+        "nome": "Filosofia, Ética e Sociedade",
+        "nomeCurto": "Filos., Éti. e Soc.",
+        "semestre": 4
       },
       {
-        "id": "-264",
-        "nome": "Fundamentos de Banco de Dados",
-        "nomeCurto": "FdBdD",
-        "semestre": 2
+        "id": "*870",
+        "nome": "Oficina de Prática Extensionista I",
+        "nomeCurto": "Oficina I",
+        "semestre": 4
       },
       {
-        "id": "-398",
-        "nome": "Lingua Portuguesa",
-        "nomeCurto": "LP",
-        "semestre": 2
-      },
-      {
-        "id": "-529",
-        "nome": "Programação Orientada a Objetos",
+        "id": "*900",
+        "nome": "Persistência Orientada a Objetos",
         "nomeCurto": "POaO",
-        "semestre": 2
+        "semestre": 4
       },
       {
-        "id": "-641",
-        "nome": "Sistemas Operacionais",
-        "nomeCurto": "SO",
-        "semestre": 2
+        "id": "*970",
+        "nome": "Progamação de Banco de Dados",
+        "nomeCurto": "PdBdD",
+        "semestre": 4
+      },
+      {
+        "id": "*988",
+        "nome": "Programação web back-end",
+        "nomeCurto": "Pwb",
+        "semestre": 4
       }
     ],
-    "nome": "DCOM 7342.2N Tecnol. Sis. Internet.",
-    "semestre": 2
+    "nome": "DCOM 7342.4N Tecnol. Sis. Internet.",
+    "semestre": 4
   }
 }

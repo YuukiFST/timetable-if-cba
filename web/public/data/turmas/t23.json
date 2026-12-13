@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,158 +7,158 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*112",
-        "professor": "José Mauricio",
-        "sala": "B-004",
+        "materiaId": "*422",
+        "professor": "Kleber Bignarde",
+        "sala": "B-205",
         "slot": 12
       },
       {
         "diaSemana": 0,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*941",
-        "professor": "Jenniffer Santos",
-        "sala": "B-002",
-        "slot": 14
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*422",
+        "professor": "Fernando Cruz",
+        "sala": "B-206",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:05",
+        "horaInicio": "13:00",
+        "materiaId": "*422",
+        "professor": "Fernando Cruz",
+        "sala": "B-206",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:05",
+        "horaInicio": "13:00",
+        "materiaId": "*422",
+        "professor": "Kleber Bignarde",
+        "slot": 6
       },
       {
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*1085",
-        "professor": "Priscila Morais",
-        "sala": "B-003",
+        "materiaId": "*307",
+        "professor": "Larissa Kawashima",
+        "sala": "B-205",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*1085",
-        "professor": "Priscila Morais",
-        "sala": "B-003",
+        "materiaId": "*415",
+        "professor": "Aline Dutton",
+        "sala": "B-205",
         "slot": 14
       },
       {
         "diaSemana": 2,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*335",
-        "professor": "Carlos Eduardo",
-        "sala": "B-002",
+        "materiaId": "*820",
+        "professor": "Elisângela Almeida",
+        "sala": "B-206",
         "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*335",
-        "professor": "Carlos Eduardo",
-        "sala": "B-105",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*736",
-        "professor": "Carlos Eduardo",
-        "sala": "B-004",
-        "slot": 12
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*736",
-        "professor": "Carlos Eduardo",
-        "sala": "B-004",
+        "materiaId": "*676",
+        "professor": "José Mauricio",
+        "sala": "B-207",
         "slot": 14
       },
       {
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*408",
-        "professor": "Priscila Morais",
-        "sala": "B-002",
+        "materiaId": "*350",
+        "professor": "Fernando Cruz",
+        "sala": "B-211",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*408",
-        "professor": "Priscila Morais",
-        "sala": "B-002",
+        "materiaId": "*350",
+        "professor": "Fernando Cruz",
+        "sala": "B-201",
         "slot": 14
       },
       {
         "diaSemana": 5,
-        "horaFim": "10:20",
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "*448",
+        "professor": "Larissa Kawashima",
+        "sala": "B-205",
+        "slot": 0
+      },
+      {
+        "diaSemana": 5,
+        "horaFim": "11:05",
         "horaInicio": "08:30",
-        "materiaId": "*81",
-        "professor": "Kleber Bignarde",
-        "sala": "B-003",
+        "materiaId": "*422",
+        "professor": "Fernando Cruz",
+        "sala": "B-205",
         "slot": 2
       },
       {
         "diaSemana": 5,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
-        "materiaId": "*81",
+        "horaFim": "11:05",
+        "horaInicio": "08:30",
+        "materiaId": "*422",
         "professor": "Kleber Bignarde",
-        "sala": "B-004",
-        "slot": 4
+        "sala": "B-206",
+        "slot": 2
       }
     ],
-    "cursoId": "dabc-licenc-em-educ-fis",
+    "cursoId": "dabc-licenc-em-educ-fis-5n",
     "id": "t23",
     "materias": [
       {
-        "id": "*81",
-        "nome": "Atividades Acadêmicas Integradoras IV",
-        "nomeCurto": "At. Ac.Int. IV",
-        "semestre": 4
+        "id": "*307",
+        "nome": "Didática da Educação Física",
+        "nomeCurto": "DdEF"
       },
       {
-        "id": "*112",
-        "nome": "Biomecânica",
-        "nomeCurto": "BioMec.",
-        "semestre": 4
+        "id": "*350",
+        "nome": "Educação Física na Educação Infantil",
+        "nomeCurto": "Educ. Fís. na Educ. Inf."
       },
       {
-        "id": "*335",
-        "nome": "Educação Física Adaptada",
-        "nomeCurto": "Educ.Fis.Ad.",
-        "semestre": 4
+        "id": "*415",
+        "nome": "Esporte da Escola",
+        "nomeCurto": "Esp. Escola"
       },
       {
-        "id": "*408",
-        "nome": "Esportes Coletivos",
-        "nomeCurto": "Esp.Coletivos",
-        "semestre": 4
+        "id": "*422",
+        "nome": "Estágio na Educação Infantil",
+        "nomeCurto": "Estágio na Educação Infantil"
       },
       {
-        "id": "*736",
-        "nome": "Lutas",
-        "nomeCurto": "L",
-        "semestre": 4
+        "id": "*448",
+        "nome": "Estudos Integradores I",
+        "nomeCurto": "Est. Int. I"
       },
       {
-        "id": "*941",
-        "nome": "Produção de Texto e Pesquisa Científica",
-        "nomeCurto": "P.Texto.P.Cient.",
-        "semestre": 4
+        "id": "*676",
+        "nome": "Investigação Científica",
+        "nomeCurto": "Invest. Cient."
       },
       {
-        "id": "*1085",
-        "nome": "Saúde e Nutrição",
-        "nomeCurto": "Saude Nutr.",
-        "semestre": 4
+        "id": "*820",
+        "nome": "Metodologias Ativas",
+        "nomeCurto": "Met. Ativas"
       }
     ],
-    "nome": "DABC - Licenc. em Educ. Fís. - 4o SEM.",
-    "semestre": 4
+    "nome": "DABC - Licenc. em Educ. Fís. - 5N"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -25,18 +25,18 @@
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*401",
+        "materiaId": "*409",
         "professor": "Elzio Metello",
-        "sala": "B-201",
+        "sala": "DEEA E201 Lab. Automação Predial",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*401",
+        "materiaId": "*409",
         "professor": "Elzio Metello",
-        "sala": "B-201",
+        "sala": "DEEA E201 Lab. Automação Predial",
         "slot": 14
       },
       {
@@ -50,6 +50,15 @@
       },
       {
         "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-460",
+        "professor": "Alberto Mascarenhas",
+        "sala": "DEEA E105 Lab. Informática",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
         "materiaId": "-460",
@@ -58,10 +67,19 @@
         "slot": 14
       },
       {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-460",
+        "professor": "Alberto Mascarenhas",
+        "sala": "DEEA E105 Lab. Informática",
+        "slot": 14
+      },
+      {
         "diaSemana": 3,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "*208",
+        "materiaId": "*212",
         "professor": "Cristovam Junior",
         "sala": "B-203",
         "slot": 10
@@ -70,16 +88,16 @@
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*1002",
+        "materiaId": "*1029",
         "professor": "Edelson Duarte",
-        "sala": "DEEA E201 Lab. Automação Predial",
+        "sala": "DEEA E101 Lab. Eletrônica",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*208",
+        "materiaId": "*212",
         "professor": "Cristovam Junior",
         "sala": "DEEA E113 Lab. Informatica",
         "slot": 12
@@ -97,18 +115,18 @@
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*193",
+        "materiaId": "*196",
         "professor": "Robson Pereira",
-        "sala": "B-206",
+        "sala": "DEEA E105 Lab. Informática",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*193",
+        "materiaId": "*196",
         "professor": "Robson Pereira",
-        "sala": "B-206",
+        "sala": "DEEA E105 Lab. Informática",
         "slot": 14
       }
     ],
@@ -122,19 +140,19 @@
         "semestre": 7
       },
       {
-        "id": "*193",
+        "id": "*196",
         "nome": "Controle de Sistemas Lineares",
         "nomeCurto": "Controle Lin",
         "semestre": 7
       },
       {
-        "id": "*208",
+        "id": "*212",
         "nome": "Curricularização da Extensão I",
         "nomeCurto": "CdEI",
         "semestre": 7
       },
       {
-        "id": "*401",
+        "id": "*409",
         "nome": "Equipamentos de Potência",
         "nomeCurto": "Equ. Pot.",
         "semestre": 7
@@ -152,7 +170,7 @@
         "semestre": 7
       },
       {
-        "id": "*1002",
+        "id": "*1029",
         "nome": "Projeto Integrador I",
         "nomeCurto": "Proj. I",
         "semestre": 7

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -25,72 +25,72 @@
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*51",
+        "materiaId": "*52",
         "professor": "Saulo Piereti",
-        "sala": "DEEA E016",
+        "sala": "DEEA E111 Lab. Acion. Elétricos",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*51",
+        "materiaId": "*52",
         "professor": "Saulo Piereti",
-        "sala": "DEEA E016",
+        "sala": "DEEA E111 Lab. Acion. Elétricos",
         "slot": 14
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "15:15",
-        "horaInicio": "13:45",
-        "materiaId": "*974",
-        "professor": "Marcelo Arruda",
-        "sala": "DEEA E116 Lab. Telecomunicações",
-        "slot": 7
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*974",
-        "professor": "Marcelo Arruda",
-        "sala": "DEEA E014 Lab. Inst. Elétricas",
-        "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*796",
-        "professor": "Marcelo Arruda",
-        "sala": "DEEA E014 Lab. Inst. Elétricas",
+        "materiaId": "*1261",
+        "professor": "Marcos Vinicius",
+        "sala": "DEEA E208 Lab. Automação Industrial",
         "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*1000",
+        "professor": "Marcelo Arruda",
+        "sala": "DEEA E116 Lab. Telecomunicações",
+        "slot": 10
       },
       {
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*1223",
-        "professor": "Marcos Vinicius",
-        "sala": "B-208",
+        "materiaId": "*1010",
+        "professor": "Matheus Silveira",
+        "sala": "DEEA E208 Lab. Automação Industrial",
         "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*1010",
+        "professor": "Matheus Silveira",
+        "sala": "DEEA E208 Lab. Automação Industrial",
+        "slot": 14
       },
       {
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*983",
-        "professor": "Matheus Silveira",
-        "sala": "DEEA E111 Lab. Acion. Elétricos",
+        "materiaId": "*816",
+        "professor": "Marcelo Arruda",
+        "sala": "DEEA E112 Lab. Acion. Elétricos",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*983",
-        "professor": "Matheus Silveira",
-        "sala": "DEEA E111 Lab. Acion. Elétricos",
+        "materiaId": "*1000",
+        "professor": "Marcelo Arruda",
+        "sala": "DEEA E115 Lab. Elepot",
         "slot": 14
       }
     ],
@@ -98,7 +98,7 @@
     "id": "t-522",
     "materias": [
       {
-        "id": "*51",
+        "id": "*52",
         "nome": "Análise de Sistemas de Energia Elétrica I",
         "nomeCurto": "A.Sist.EE I",
         "semestre": 8
@@ -110,25 +110,25 @@
         "semestre": 8
       },
       {
-        "id": "*796",
-        "nome": "Mercado de ENergia",
-        "nomeCurto": "Mercado Eng.",
+        "id": "*816",
+        "nome": "Mercado de Energia",
+        "nomeCurto": "Mercado Energia",
         "semestre": 8
       },
       {
-        "id": "*974",
+        "id": "*1000",
         "nome": "Projeto de Energias Renováveis I",
         "nomeCurto": "Proj.E.Reno.I",
         "semestre": 8
       },
       {
-        "id": "*983",
+        "id": "*1010",
         "nome": "Projeto de Instalações Elétricas Industriais",
         "nomeCurto": "Proj.Inst.Industriais",
         "semestre": 8
       },
       {
-        "id": "*1223",
+        "id": "*1261",
         "nome": "Tópicos de Engenharia de Segurança",
         "nomeCurto": "T.Eng. Segurança",
         "semestre": 8

@@ -1,110 +1,164 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 1,
-        "horaFim": "09:15",
-        "horaInicio": "07:45",
-        "materiaId": "-206",
-        "professor": "Francielle Oliveira",
+        "diaSemana": 0,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-253",
+        "professor": "Wescley Souza",
+        "sala": "DEEA E007 Lab. Física",
+        "slot": 6
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-641",
+        "professor": "João Preti",
         "sala": "DCOM",
-        "slot": 1
+        "slot": 8
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-641",
+        "professor": "João Preti",
+        "sala": "DCOM",
+        "slot": 10
       },
       {
         "diaSemana": 1,
-        "horaFim": "11:05",
-        "horaInicio": "09:35",
-        "materiaId": "-206",
-        "professor": "Francielle Oliveira",
-        "sala": "DCOM",
-        "slot": 3
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-77",
+        "professor": "Willian Pereira",
+        "sala": "B-002",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*955",
+        "professor": "Sergio Crecca",
+        "sala": "D-014",
+        "slot": 8
       },
       {
         "diaSemana": 2,
-        "horaFim": "09:15",
-        "horaInicio": "07:45",
-        "materiaId": "*961",
-        "professor": "João Preti",
-        "sala": "DCOM",
-        "slot": 1
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-253",
+        "professor": "Wescley Souza",
+        "sala": "DEEA E007 Lab. Física",
+        "slot": 6
       },
       {
         "diaSemana": 2,
-        "horaFim": "11:05",
-        "horaInicio": "09:35",
-        "materiaId": "*961",
-        "professor": "João Preti",
-        "sala": "DCOM",
-        "slot": 3
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-77",
+        "professor": "Willian Pereira",
+        "sala": "B-002",
+        "slot": 8
       },
       {
         "diaSemana": 3,
-        "horaFim": "09:15",
-        "horaInicio": "07:00",
-        "materiaId": "*541",
-        "professor": "Guilherme Almeida",
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-228",
+        "professor": "Constantino Dias",
         "sala": "DCOM",
-        "slot": 0
+        "slot": 6
       },
       {
         "diaSemana": 3,
-        "horaFim": "11:50",
-        "horaInicio": "09:35",
-        "materiaId": "*541",
-        "professor": "Guilherme Almeida",
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-228",
+        "professor": "Constantino Dias",
         "sala": "DCOM",
-        "slot": 3
+        "slot": 8
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-201",
+        "professor": "Edelson Duarte",
+        "sala": "B-007",
+        "slot": 10
       },
       {
         "diaSemana": 4,
-        "horaFim": "09:15",
-        "horaInicio": "07:00",
-        "materiaId": "*848",
-        "professor": "Guilherme Almeida",
-        "sala": "DCOM",
-        "slot": 0
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-201",
+        "professor": "Edelson Duarte",
+        "sala": "B-106",
+        "slot": 8
       },
       {
         "diaSemana": 4,
-        "horaFim": "11:50",
-        "horaInicio": "09:35",
-        "materiaId": "*848",
-        "professor": "Guilherme Almeida",
-        "sala": "DCOM",
-        "slot": 3
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*673",
+        "professor": "Monica Crispim",
+        "sala": "B-204",
+        "slot": 10
       }
     ],
-    "cursoId": "dcom-7441-tecnol-redes",
+    "cursoId": "dcom-7844-engenh-comput",
     "id": "t47",
     "materias": [
       {
-        "id": "-206",
-        "nome": "Empreendedorismo",
-        "nomeCurto": "Empreendedorismo",
-        "semestre": 4
+        "id": "-77",
+        "nome": "Cálculo Diferencial e Integral II",
+        "nomeCurto": "Cálculo II",
+        "semestre": 3
       },
       {
-        "id": "*541",
-        "nome": "Gerência e Segurança de Redes",
-        "nomeCurto": "GeSdR",
-        "semestre": 4
+        "id": "-201",
+        "nome": "Eletrônica Digital",
+        "nomeCurto": "Eletrônica Digital",
+        "semestre": 3
       },
       {
-        "id": "*848",
-        "nome": "Oficína de Implementação de Rede I",
-        "nomeCurto": "OdIdRI",
-        "semestre": 4
+        "id": "-228",
+        "nome": "Estrutura de Dados",
+        "nomeCurto": "EdD",
+        "semestre": 3
       },
       {
-        "id": "*961",
-        "nome": "Programação para Redes",
-        "nomeCurto": "Progr. p/ Redes",
-        "semestre": 4
+        "id": "-253",
+        "nome": "Física Geral e Experimental II",
+        "nomeCurto": "FGeE II",
+        "semestre": 3
+      },
+      {
+        "id": "*673",
+        "nome": "Introdução à Extensão",
+        "nomeCurto": "Introdução à Extensão",
+        "semestre": 3
+      },
+      {
+        "id": "*955",
+        "nome": "Probabilidade e Estatística Computacional",
+        "nomeCurto": "PeEC",
+        "semestre": 3
+      },
+      {
+        "id": "-641",
+        "nome": "Sistemas Operacionais",
+        "nomeCurto": "SO",
+        "semestre": 3
       }
     ],
-    "nome": "DCOM 7441.4M Tecnol. Redes",
-    "semestre": 4
+    "nome": "DCOM 7844.3 Engenh. Comput.",
+    "semestre": 3
   }
 }

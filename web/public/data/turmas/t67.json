@@ -1,163 +1,138 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "*5",
-        "professor": "Edilson Silva",
-        "sala": "DEEA E111 Lab. Acion. Elétricos",
-        "slot": 6
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-130",
+        "professor": "Walterley Moura",
+        "sala": "B-202",
+        "slot": 8
       },
       {
         "diaSemana": 0,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "*5",
-        "professor": "Edilson Silva",
-        "sala": "DEEA E111 Lab. Acion. Elétricos",
-        "slot": 8
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-512",
-        "professor": "Walterley Moura",
-        "sala": "B-109",
-        "slot": 6
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-421",
-        "professor": "André Fonseca",
-        "slot": 8
-      },
-      {
-        "diaSemana": 1,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-421",
-        "professor": "André Fonseca",
-        "sala": "DEEA E006 Lab. Máquinas Elétricas",
+        "materiaId": "-596",
+        "professor": "Ronan Martins",
+        "sala": "DEEA E207 Lab. Robótica",
         "slot": 10
       },
       {
         "diaSemana": 2,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-128",
-        "professor": "Alberto Mascarenhas",
-        "sala": "DEEA E113 Lab. Informatica",
-        "slot": 6
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-130",
+        "professor": "Walterley Moura",
+        "sala": "B-202",
+        "slot": 8
       },
       {
         "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-128",
-        "professor": "Alberto Mascarenhas",
-        "sala": "DEEA E113 Lab. Informatica",
-        "slot": 8
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-596",
+        "professor": "Ronan Martins",
+        "sala": "DEEA E207 Lab. Robótica",
+        "slot": 10
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*668",
+        "professor": "Fabricio Moraes",
+        "sala": "B-208",
+        "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-200",
-        "professor": "Ana Azevedo",
-        "sala": "DEEA E115 Lab. Elepot",
+        "materiaId": "-54",
+        "professor": "Edilson Silva",
+        "sala": "DEEA E208 Lab. Automação Industrial",
         "slot": 8
       },
       {
         "diaSemana": 3,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-200",
-        "professor": "Ana Azevedo",
-        "sala": "DEEA E115 Lab. Elepot",
+        "materiaId": "-54",
+        "professor": "Edilson Silva",
+        "sala": "DEEA E208 Lab. Automação Industrial",
+        "slot": 10
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*213",
+        "professor": "Ruan Carlos",
         "slot": 10
       },
       {
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*1002",
-        "professor": "Edelson Duarte",
-        "sala": "DEEA E201 Lab. Automação Predial",
+        "materiaId": "*213",
+        "professor": "Ruan Carlos",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-365",
-        "professor": "Robson Pereira",
-        "sala": "DEEA E209 Lab. Instr. Efic. Energética",
+        "materiaId": "-95",
+        "professor": "Simone Raquel",
+        "sala": "B-002",
         "slot": 8
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-365",
-        "professor": "Robson Pereira",
-        "sala": "DEEA E209 Lab. Instr. Efic. Energética",
-        "slot": 10
       }
     ],
     "cursoId": "deea-6144-engenharia-de-controle-e-automacao",
     "id": "t67",
     "materias": [
       {
-        "id": "*5",
-        "nome": "Acionamentos Elétricos e Eletrônicos",
-        "nomeCurto": "AEeE",
-        "semestre": 7
+        "id": "-54",
+        "nome": "Automação e Supervisão de Processos I",
+        "nomeCurto": "Aut.Sup.Processos I",
+        "semestre": 9
       },
       {
-        "id": "-128",
-        "nome": "Controle de Sistemas Contínuos I",
-        "nomeCurto": "Controle i",
-        "semestre": 7
+        "id": "-95",
+        "nome": "Ciências do Ambiente",
+        "nomeCurto": "Ciên Amb",
+        "semestre": 9
       },
       {
-        "id": "-200",
-        "nome": "Eletrônica de Potência",
-        "nomeCurto": "EdP",
-        "semestre": 7
+        "id": "-130",
+        "nome": "Controle de Sistemas Discretos",
+        "nomeCurto": "Contr. Discretos",
+        "semestre": 9
       },
       {
-        "id": "-365",
-        "nome": "Instrumentação Industrial",
-        "nomeCurto": "Instr. Industrial",
-        "semestre": 7
+        "id": "*213",
+        "nome": "Curricularização da Extensão II",
+        "nomeCurto": "CdEII",
+        "semestre": 9
       },
       {
-        "id": "-421",
-        "nome": "Máquinas Eletricas",
-        "nomeCurto": "Maq Ele",
-        "semestre": 7
+        "id": "*668",
+        "nome": "Introdução à Economia para Engenharia",
+        "nomeCurto": "Int.Economia",
+        "semestre": 9
       },
       {
-        "id": "-512",
-        "nome": "Processamento Digital de Sinais",
-        "nomeCurto": "PDdS",
-        "semestre": 7
-      },
-      {
-        "id": "*1002",
-        "nome": "Projeto Integrador I",
-        "nomeCurto": "Proj. I",
-        "semestre": 7
+        "id": "-596",
+        "nome": "Robótica",
+        "nomeCurto": "Robótica",
+        "semestre": 9
       }
     ],
-    "nome": "DEEA 6144.7I Engenharia de Controle e Automação",
-    "semestre": 7
+    "nome": "DEEA 6144.9I Engenharia de Controle e Automação",
+    "semestre": 9
   }
 }

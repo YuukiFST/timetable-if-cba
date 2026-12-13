@@ -1,164 +1,97 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-641",
-        "professor": "Rafael Simões",
-        "sala": "DCOM",
-        "slot": 6
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-228",
-        "professor": "Constantino Dias",
-        "sala": "DCOM",
-        "slot": 8
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-228",
-        "professor": "Constantino Dias",
-        "sala": "DCOM",
-        "slot": 10
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-253",
-        "professor": "Cristiano Cunha",
-        "sala": "DEEA E007 Lab. Física",
-        "slot": 6
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "*930",
-        "professor": "Jorge Monsalve",
-        "sala": "B-104",
-        "slot": 8
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-77",
-        "professor": "Willian Pereira",
-        "sala": "B-003",
-        "slot": 10
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-379",
+        "professor": "Jenniffer Santos",
+        "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-253",
-        "professor": "Cristiano Cunha",
-        "sala": "DEEA E007 Lab. Física",
+        "materiaId": "*1016",
+        "professor": "Ruy Oliveira",
+        "sala": "DCOM",
         "slot": 6
       },
       {
         "diaSemana": 2,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-77",
-        "professor": "Willian Pereira",
-        "sala": "B-106",
+        "materiaId": "*1016",
+        "professor": "Ruy Oliveira",
+        "sala": "DCOM",
         "slot": 8
       },
       {
         "diaSemana": 2,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-201",
-        "professor": "Edelson Duarte",
-        "sala": "DEEA E105 Lab. Informática",
+        "materiaId": "-512",
+        "professor": "Walterley Moura",
+        "sala": "B-002",
         "slot": 10
       },
       {
         "diaSemana": 3,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-641",
-        "professor": "Rafael Simões",
-        "sala": "DCOM",
-        "slot": 6
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "*1200",
+        "professor": "Monica Crispim",
+        "sala": "B-107",
+        "slot": 0
       },
       {
-        "diaSemana": 3,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "*658",
-        "professor": "Rafael Simões",
-        "sala": "DCOM",
-        "slot": 8
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-201",
-        "professor": "Edelson Duarte",
-        "sala": "DEEA E105 Lab. Informática",
-        "slot": 10
+        "diaSemana": 4,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*1248",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "B-124",
+        "slot": 14
       }
     ],
     "cursoId": "dcom-7844-engenh-comput",
     "id": "t52",
     "materias": [
       {
-        "id": "-77",
-        "nome": "Cálculo Diferencial e Integral II",
-        "nomeCurto": "Cálculo II",
-        "semestre": 3
+        "id": "-379",
+        "nome": "LIBRAS",
+        "nomeCurto": "L",
+        "semestre": 8
       },
       {
-        "id": "-201",
-        "nome": "Eletrônica Digital",
-        "nomeCurto": "Eletrônica Digital",
-        "semestre": 3
+        "id": "-512",
+        "nome": "Processamento Digital de Sinais",
+        "nomeCurto": "PDdS",
+        "semestre": 8
       },
       {
-        "id": "-228",
-        "nome": "Estrutura de Dados",
-        "nomeCurto": "EdD",
-        "semestre": 3
+        "id": "*1016",
+        "nome": "Projeto de Sistemas Inteligentes",
+        "nomeCurto": "PdSI",
+        "semestre": 8
       },
       {
-        "id": "-253",
-        "nome": "Física Geral e Experimental II",
-        "nomeCurto": "FGeE II",
-        "semestre": 3
+        "id": "*1200",
+        "nome": "TCC I",
+        "nomeCurto": "T",
+        "semestre": 8
       },
       {
-        "id": "*658",
-        "nome": "Introdução à Extensão",
-        "nomeCurto": "Introdução à Extensão",
-        "semestre": 3
-      },
-      {
-        "id": "*930",
-        "nome": "Probabilidade e Estatística Computacional",
-        "nomeCurto": "PeEC",
-        "semestre": 3
-      },
-      {
-        "id": "-641",
-        "nome": "Sistemas Operacionais",
-        "nomeCurto": "SO",
-        "semestre": 3
+        "id": "*1248",
+        "nome": "Teoria das Organizações",
+        "nomeCurto": "TeoriaOrg.",
+        "semestre": 8
       }
     ],
-    "nome": "DCOM 7844.3 Engenh. Comput.",
-    "semestre": 3
+    "nome": "DCOM 7844.8 Engenh. Comput.",
+    "semestre": 8
   }
 }

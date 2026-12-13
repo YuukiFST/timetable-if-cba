@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,134 +7,146 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-399",
-        "professor": "Nadir Bittencour",
-        "sala": "B-210",
+        "materiaId": "-106",
+        "professor": "Noel Costa",
+        "sala": "DEEA E112 Lab. Acion. Elétricos",
         "slot": 12
       },
       {
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-196",
+        "materiaId": "-106",
+        "professor": "Noel Costa",
+        "sala": "DEEA E112 Lab. Acion. Elétricos",
+        "slot": 14
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-353",
+        "professor": "João Filho",
+        "sala": "B-204",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-123",
+        "professor": "Gilmarcos Correa",
+        "sala": "DEEA E204 Lab. CLP Avançado",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-364",
+        "professor": "Valentino Corrêa",
+        "sala": "DEEA E209 Lab. Instr. Efic. Energética",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-414",
+        "professor": "Gilmarcos Correa",
+        "sala": "B-214",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-421",
         "professor": "Eudinei Silva",
-        "sala": "DEEA E006 Lab. Máquinas Elétricas",
-        "slot": 14
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-429",
-        "professor": "Lia Costa",
-        "sala": "B-210",
-        "slot": 12
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-429",
-        "professor": "Lia Costa",
-        "sala": "B-210",
-        "slot": 14
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-150",
-        "professor": "Paulo Lenço",
-        "sala": "DEEA E113 Lab. Informatica",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-150",
-        "professor": "Paulo Lenço",
-        "sala": "DEEA E113 Lab. Informatica",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-99",
-        "professor": "Nelson Kawahara",
-        "sala": "DEEA E112 Lab. Acion. Elétricos",
+        "sala": "D-014",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-99",
-        "professor": "Nelson Kawahara",
-        "sala": "DEEA E112 Lab. Acion. Elétricos",
+        "materiaId": "-421",
+        "professor": "Eudinei Silva",
+        "sala": "D-014",
         "slot": 14
       },
       {
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-346",
-        "professor": "Nelson Kawahara",
-        "sala": "DEEA E113 Lab. Informatica",
+        "materiaId": "-201",
+        "professor": "João Lira",
+        "sala": "DCOM",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-99",
-        "professor": "Nelson Kawahara",
-        "sala": "DEEA E112 Lab. Acion. Elétricos",
+        "materiaId": "-637",
+        "professor": "João Lucas",
+        "sala": "DEEA E116 Lab. Telecomunicações",
         "slot": 14
       }
     ],
-    "cursoId": "deea-6533-eletrotecnica-subsequente",
+    "cursoId": "deea-6533-eletrotenica-subsequente",
     "id": "t79",
     "materias": [
       {
-        "id": "-99",
-        "nome": "Circuitos Elétricos em Corrente Contínua",
-        "nomeCurto": "Circuitos CC",
-        "semestre": 1
+        "id": "-106",
+        "nome": "Comandos Elétricos",
+        "nomeCurto": "Com Ele",
+        "semestre": 4
       },
       {
-        "id": "-150",
-        "nome": "Desenho Técnico",
-        "nomeCurto": "Desenho Técnico",
-        "semestre": 1
+        "id": "-123",
+        "nome": "Controlador Lógico Programável",
+        "nomeCurto": "CLP",
+        "semestre": 4
       },
       {
-        "id": "-196",
-        "nome": "Eletromagnetismo",
-        "nomeCurto": "Etromag",
-        "semestre": 1
+        "id": "-201",
+        "nome": "Eletrônica Digital",
+        "nomeCurto": "Eletrônica Digital",
+        "semestre": 4
       },
       {
-        "id": "-346",
-        "nome": "Informática I",
-        "nomeCurto": "INFO I",
-        "semestre": 1
+        "id": "-353",
+        "nome": "Inglês Instrumental ",
+        "nomeCurto": "ING-INST",
+        "semestre": 4
       },
       {
-        "id": "-399",
-        "nome": "Lingua Portuguesa Aplicada",
-        "nomeCurto": "LPA",
-        "semestre": 1
+        "id": "-364",
+        "nome": "Instrumentação em Sistemas Industriais",
+        "nomeCurto": "Instr. Sistemas. Ind.",
+        "semestre": 4
       },
       {
-        "id": "-429",
-        "nome": "Matemática Aplicada",
-        "nomeCurto": "MAT APLIC",
-        "semestre": 1
+        "id": "-414",
+        "nome": "Manutenção Elétrica Industrial",
+        "nomeCurto": "MEI",
+        "semestre": 4
+      },
+      {
+        "id": "-421",
+        "nome": "Máquinas Eletricas",
+        "nomeCurto": "Maq Ele",
+        "semestre": 4
+      },
+      {
+        "id": "-637",
+        "nome": "Sistemas Eletro-eletrônicos",
+        "nomeCurto": "SE",
+        "semestre": 4
       }
     ],
-    "nome": "DEEA 6533.1N Eletrotécnica Subsequente",
-    "semestre": 1
+    "nome": "DEEA 6533.4N Eletroténica Subsequente",
+    "semestre": 4
   }
 }

@@ -1,110 +1,110 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 1,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*852",
-        "professor": "Paulo Lopes",
+        "horaFim": "09:15",
+        "horaInicio": "07:45",
+        "materiaId": "*986",
+        "professor": "João Preti",
         "sala": "DCOM",
-        "slot": 12
+        "slot": 1
       },
       {
         "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*852",
-        "professor": "Paulo Lopes",
+        "horaFim": "11:05",
+        "horaInicio": "09:35",
+        "materiaId": "*986",
+        "professor": "João Preti",
         "sala": "DCOM",
-        "slot": 14
+        "slot": 3
       },
       {
         "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*959",
-        "professor": "Evandro Freiberger",
+        "horaFim": "09:15",
+        "horaInicio": "07:00",
+        "materiaId": "*867",
+        "professor": "Guilherme Almeida",
         "sala": "DCOM",
-        "slot": 12
+        "slot": 0
       },
       {
         "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*959",
-        "professor": "Evandro Freiberger",
+        "horaFim": "11:50",
+        "horaInicio": "09:35",
+        "materiaId": "*867",
+        "professor": "Guilherme Almeida",
         "sala": "DCOM",
-        "slot": 14
+        "slot": 3
       },
       {
         "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-530",
-        "professor": "Alberto Sales",
+        "horaFim": "09:15",
+        "horaInicio": "07:00",
+        "materiaId": "*553",
+        "professor": "Guilherme Almeida",
         "sala": "DCOM",
-        "slot": 12
+        "slot": 0
       },
       {
         "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-530",
-        "professor": "Alberto Sales",
+        "horaFim": "11:50",
+        "horaInicio": "09:35",
+        "materiaId": "*553",
+        "professor": "Guilherme Almeida",
         "sala": "DCOM",
-        "slot": 14
+        "slot": 3
       },
       {
         "diaSemana": 4,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*991",
-        "professor": "Orlando Júnior",
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-206",
+        "professor": "Prof. Substituto ADM 1",
         "sala": "DCOM",
-        "slot": 12
+        "slot": 2
       },
       {
         "diaSemana": 4,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*991",
-        "professor": "Orlando Júnior",
-        "sala": "DCOM",
-        "slot": 14
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-206",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "B-002",
+        "slot": 4
       }
     ],
-    "cursoId": "dcom-7342-tecnol-sis-internet",
+    "cursoId": "dcom-7441-tecnol-redes",
     "id": "t42",
     "materias": [
       {
-        "id": "*852",
-        "nome": "Oficina de Prática Extensionista II",
-        "nomeCurto": "Oficina II",
-        "semestre": 5
+        "id": "-206",
+        "nome": "Empreendedorismo",
+        "nomeCurto": "Empreendedorismo",
+        "semestre": 4
       },
       {
-        "id": "*959",
-        "nome": "Programação Orientada a Serviços",
-        "nomeCurto": "Progr. Orient. a Serv.",
-        "semestre": 5
+        "id": "*553",
+        "nome": "Gerência e Segurança de Redes",
+        "nomeCurto": "GeSdR",
+        "semestre": 4
       },
       {
-        "id": "-530",
-        "nome": "Programação p/ Dispositivos Móveis",
-        "nomeCurto": "Prog. Disp. Móveis",
-        "semestre": 5
+        "id": "*867",
+        "nome": "Oficína de Implementação de Rede I",
+        "nomeCurto": "OdIdRI",
+        "semestre": 4
       },
       {
-        "id": "*991",
-        "nome": "Projeto de Software",
-        "nomeCurto": "PdS",
-        "semestre": 5
+        "id": "*986",
+        "nome": "Programação para Redes",
+        "nomeCurto": "Progr. p/ Redes",
+        "semestre": 4
       }
     ],
-    "nome": "DCOM 7342.5N Tecnol. Sis. Internet.",
-    "semestre": 5
+    "nome": "DCOM 7441.4M Tecnol. Redes",
+    "semestre": 4
   }
 }

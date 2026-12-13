@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,90 +7,90 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-7",
-        "professor": "Danilo Herbert",
-        "sala": "B-216",
+        "materiaId": "-170",
+        "professor": "Breno Antunes",
+        "sala": "B-215",
         "slot": 12
       },
       {
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-400",
-        "professor": "José Silva",
-        "sala": "B-216",
+        "materiaId": "-10",
+        "professor": "Danilo Herbert",
+        "sala": "B-215",
         "slot": 14
       },
       {
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-346",
-        "professor": "Rothschild Antunes",
-        "sala": "DCOM",
+        "materiaId": "-160",
+        "professor": "José Vinicius",
+        "sala": "B-215",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-382",
+        "materiaId": "-434",
+        "professor": "Jeferson Júnior",
+        "sala": "B-215",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*428",
+        "professor": "Marcia Fernandes",
+        "sala": "B-215",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-395",
+        "professor": "Edilene Campos",
+        "sala": "B-215",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-386",
         "professor": "Rosária Silva",
-        "sala": "B-216",
-        "slot": 14
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-674",
-        "professor": "Cláudia Marcele",
-        "sala": "B-216",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-456",
-        "professor": "Francielle Oliveira",
-        "sala": "B-216",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-400",
-        "professor": "José Silva",
-        "sala": "B-216",
+        "sala": "B-215",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-674",
-        "professor": "Cláudia Marcele",
-        "sala": "B-216",
+        "materiaId": "-122",
+        "professor": "Dejenana",
+        "sala": "B-215",
         "slot": 14
       },
       {
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-243",
-        "professor": "Francisco Rosa",
-        "sala": "B-216",
+        "materiaId": "-587",
+        "professor": "William Benedito",
+        "sala": "B-215",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-391",
-        "professor": "Thaynara Silva",
-        "sala": "B-216",
+        "materiaId": "-321",
+        "professor": "Cláudia Marcele",
+        "sala": "B-215",
         "slot": 14
       }
     ],
@@ -98,55 +98,67 @@
     "id": "t129",
     "materias": [
       {
-        "id": "-7",
-        "nome": "Administração I",
-        "nomeCurto": "ADM I",
-        "semestre": 1
+        "id": "-10",
+        "nome": "Administração IV",
+        "nomeCurto": "ADM IV",
+        "semestre": 4
       },
       {
-        "id": "-243",
-        "nome": "Filosofia",
-        "nomeCurto": "FIL",
-        "semestre": 1
+        "id": "-122",
+        "nome": "Contabilidade III",
+        "nomeCurto": "CONT III",
+        "semestre": 4
       },
       {
-        "id": "-346",
-        "nome": "Informática I",
-        "nomeCurto": "INFO I",
-        "semestre": 1
+        "id": "-160",
+        "nome": "Direito II",
+        "nomeCurto": "D II",
+        "semestre": 4
       },
       {
-        "id": "-382",
-        "nome": "Língua Espanhola I",
-        "nomeCurto": "LEI",
-        "semestre": 1
+        "id": "-170",
+        "nome": "Economia I",
+        "nomeCurto": "ECON I",
+        "semestre": 4
       },
       {
-        "id": "-391",
-        "nome": "Língua Inglesa I",
+        "id": "*428",
+        "nome": "Estágio Supervisionado",
+        "nomeCurto": "ES",
+        "semestre": 4
+      },
+      {
+        "id": "-321",
+        "nome": "Gestão Secretarial I",
+        "nomeCurto": "GS I",
+        "semestre": 4
+      },
+      {
+        "id": "-386",
+        "nome": "Língua Espanhola IV",
+        "nomeCurto": "LE IV",
+        "semestre": 4
+      },
+      {
+        "id": "-395",
+        "nome": "Língua Inglesa IV",
         "nomeCurto": "LII",
-        "semestre": 1
+        "semestre": 4
       },
       {
-        "id": "-400",
-        "nome": "Língua Portuguesa I",
-        "nomeCurto": "Lingua Portuguesa I",
-        "semestre": 1
+        "id": "-434",
+        "nome": "Matemática Financeira II",
+        "nomeCurto": "MAT F II",
+        "semestre": 4
       },
       {
-        "id": "-456",
-        "nome": "Metodologia de Pesquisa",
-        "nomeCurto": "Metod de P.",
-        "semestre": 1
-      },
-      {
-        "id": "-674",
-        "nome": "Técnicas Profissionais Secretariais I",
-        "nomeCurto": "TPS I",
-        "semestre": 1
+        "id": "-587",
+        "nome": "Relações Humanas no Trabalho",
+        "nomeCurto": "RHT",
+        "semestre": 4
       }
     ],
-    "nome": "DGH 7643.1N Secr. Bach.",
-    "semestre": 1
+    "nome": "DGH 7643.4N Secr. Bach.",
+    "semestre": 4
   }
 }

@@ -1,253 +1,238 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-68",
-        "professor": "Roberto Campos",
-        "sala": "B-207",
-        "slot": 6
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-352",
-        "professor": "João Freitas",
-        "sala": "DCOM",
-        "slot": 8
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-330",
-        "professor": "Kleber Corbalan",
-        "sala": "B-206",
-        "slot": 10
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "15:15",
-        "horaInicio": "13:00",
-        "materiaId": "-529",
-        "professor": "Rafael Simões",
-        "sala": "DCOM",
-        "slot": 6
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "15:35",
-        "materiaId": "-436",
-        "professor": "Daniel Cintra",
-        "sala": "B-207",
-        "slot": 9
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "09:15",
-        "horaInicio": "07:00",
-        "materiaId": "-264",
-        "professor": "Inara Ferrer",
-        "sala": "DCOM",
-        "slot": 0
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "11:05",
-        "horaInicio": "09:35",
-        "materiaId": "-546",
-        "professor": "Inara Ferrer",
-        "sala": "DCOM",
-        "slot": 3
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-177",
-        "professor": "Sebastião G da Silva",
-        "slot": 6
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-286",
-        "professor": "Paulo Daniel Curti de Almeida",
-        "sala": "B-208",
-        "slot": 8
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-641",
-        "professor": "Heloíse Bastos",
-        "sala": "DCOM",
-        "slot": 10
-      },
-      {
-        "diaSemana": 3,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-570",
-        "professor": "Sonia Biaggi",
-        "sala": "B-206",
+        "materiaId": "-177",
+        "professor": "Wagner Ribeiro",
         "slot": 0
       },
       {
-        "diaSemana": 3,
+        "diaSemana": 0,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-245",
-        "professor": "Juliano Santos",
-        "sala": "B-206",
+        "materiaId": "-248",
+        "professor": "Cristiano Cunha",
+        "sala": "B-205",
         "slot": 2
       },
       {
-        "diaSemana": 3,
+        "diaSemana": 0,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "*1033",
+        "professor": "Rafael Rocha",
+        "sala": "B-201",
+        "slot": 4
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "09:15",
+        "horaInicio": "07:45",
+        "materiaId": "-206",
+        "professor": "Diogo Leite",
+        "sala": "D-015",
+        "slot": 1
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "11:50",
+        "horaInicio": "09:35",
+        "materiaId": "*302",
+        "professor": "Samuel Bianch",
+        "sala": "B-211",
+        "slot": 3
+      },
+      {
+        "diaSemana": 1,
         "horaFim": "15:15",
         "horaInicio": "13:00",
-        "materiaId": "-401",
-        "professor": "Rogério Martins",
-        "sala": "B-201",
+        "materiaId": "-525",
+        "professor": "Custódio Junior",
+        "sala": "B-109",
         "slot": 6
       },
       {
-        "diaSemana": 3,
-        "horaFim": "17:05",
+        "diaSemana": 1,
+        "horaFim": "17:50",
         "horaInicio": "15:35",
-        "materiaId": "-649",
-        "professor": "Claudyanne Almeida",
-        "sala": "B-201",
+        "materiaId": "-428",
+        "professor": "Marcos Gonçalves",
+        "sala": "B-108",
         "slot": 9
       },
       {
-        "diaSemana": 4,
-        "horaFim": "15:15",
-        "horaInicio": "13:00",
-        "materiaId": "-270",
-        "professor": "Heloíse Bastos",
+        "diaSemana": 2,
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "-565",
+        "professor": "Cláudia Nehme",
+        "sala": "D-015",
+        "slot": 0
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-66",
+        "professor": "Lucimar Rodrigues",
+        "sala": "D-015",
+        "slot": 2
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-392",
+        "professor": "João Freitas",
         "sala": "DCOM",
-        "slot": 6
+        "slot": 4
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "09:15",
+        "horaInicio": "07:00",
+        "materiaId": "*303",
+        "professor": "Érica Figueiredo",
+        "sala": "DCOM",
+        "slot": 0
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "11:50",
+        "horaInicio": "09:35",
+        "materiaId": "-398",
+        "professor": "Soila Canam",
+        "sala": "D-015",
+        "slot": 3
       },
       {
         "diaSemana": 4,
-        "horaFim": "17:05",
-        "horaInicio": "15:35",
-        "materiaId": "-257",
-        "professor": "Gilson Lima",
-        "sala": "B-206",
-        "slot": 9
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "-283",
+        "professor": "Marcelo Barbosa",
+        "sala": "D-015",
+        "slot": 0
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-326",
+        "professor": "Cátia Cristina de Almeida",
+        "sala": "B-106",
+        "slot": 2
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-646",
+        "professor": "Claudyanne Almeida",
+        "sala": "D-015",
+        "slot": 4
       }
     ],
     "cursoId": "dcom-7131-inform-integ",
     "id": "t33",
     "materias": [
       {
-        "id": "-68",
-        "nome": "Biologia II",
-        "nomeCurto": "BIO II",
-        "semestre": 2
+        "id": "-66",
+        "nome": "Biologia ",
+        "nomeCurto": "Bio",
+        "semestre": 3
+      },
+      {
+        "id": "*302",
+        "nome": "Desenvolvimento Web Back-End",
+        "nomeCurto": "DWB",
+        "semestre": 3
+      },
+      {
+        "id": "*303",
+        "nome": "Desenvolvimento Web Front-End",
+        "nomeCurto": "DWF",
+        "semestre": 3
       },
       {
         "id": "-177",
         "nome": "Educação Física",
         "nomeCurto": "EF",
-        "semestre": 2
+        "semestre": 3
       },
       {
-        "id": "-245",
-        "nome": "Filosofia II",
-        "nomeCurto": "FIL II",
-        "semestre": 2
+        "id": "-206",
+        "nome": "Empreendedorismo",
+        "nomeCurto": "Empreendedorismo",
+        "semestre": 3
       },
       {
-        "id": "-257",
-        "nome": "Física II",
-        "nomeCurto": "Física II",
-        "semestre": 2
+        "id": "-248",
+        "nome": "Física",
+        "nomeCurto": "Física",
+        "semestre": 3
       },
       {
-        "id": "-264",
-        "nome": "Fundamentos de Banco de Dados",
-        "nomeCurto": "FdBdD",
-        "semestre": 2
+        "id": "-283",
+        "nome": "Geografia",
+        "nomeCurto": "G",
+        "semestre": 3
       },
       {
-        "id": "-270",
-        "nome": "Fundamentos de Redes de Computadores ",
-        "nomeCurto": "FdRdC",
-        "semestre": 2
+        "id": "-326",
+        "nome": "História",
+        "nomeCurto": "HIST",
+        "semestre": 3
       },
       {
-        "id": "-286",
-        "nome": "Geografia II",
-        "nomeCurto": "GEO II",
-        "semestre": 2
+        "id": "-392",
+        "nome": "Lingua Inglesa II",
+        "nomeCurto": "LI II",
+        "semestre": 3
       },
       {
-        "id": "-330",
-        "nome": "História II",
-        "nomeCurto": "HIST II",
-        "semestre": 2
+        "id": "-398",
+        "nome": "Lingua Portuguesa",
+        "nomeCurto": "LP",
+        "semestre": 3
       },
       {
-        "id": "-352",
-        "nome": "Inglês I",
-        "nomeCurto": "ING I",
-        "semestre": 2
+        "id": "-428",
+        "nome": "Matemática",
+        "nomeCurto": "Matemática",
+        "semestre": 3
       },
       {
-        "id": "-401",
-        "nome": "Língua Portuguesa II",
-        "nomeCurto": "Língua Portuguesa II",
-        "semestre": 2
+        "id": "-525",
+        "nome": "Programação de Robótica",
+        "nomeCurto": "PdR",
+        "semestre": 3
       },
       {
-        "id": "-436",
-        "nome": "Matemática II",
-        "nomeCurto": "Matemática II",
-        "semestre": 2
+        "id": "*1033",
+        "nome": "Projeto Integrador III",
+        "nomeCurto": "Proj. III",
+        "semestre": 3
       },
       {
-        "id": "-529",
-        "nome": "Programação Orientada a Objetos",
-        "nomeCurto": "POaO",
-        "semestre": 2
+        "id": "-565",
+        "nome": "Química",
+        "nomeCurto": "Química",
+        "semestre": 3
       },
       {
-        "id": "-546",
-        "nome": "Projeto Integrador II",
-        "nomeCurto": "Proj.Int. II",
-        "semestre": 2
-      },
-      {
-        "id": "-570",
-        "nome": "Química II",
-        "nomeCurto": "QUI II",
-        "semestre": 2
-      },
-      {
-        "id": "-641",
-        "nome": "Sistemas Operacionais",
-        "nomeCurto": "SO",
-        "semestre": 2
-      },
-      {
-        "id": "-649",
-        "nome": "Sociologia I",
-        "nomeCurto": "SOC I",
-        "semestre": 2
+        "id": "-646",
+        "nome": "Sociologia",
+        "nomeCurto": "Sociologia",
+        "semestre": 3
       }
     ],
-    "nome": "DCOM 7131.2B Inform. Integ.",
-    "semestre": 2
+    "nome": "DCOM 7131.3A Inform. Integ.",
+    "semestre": 3
   }
 }

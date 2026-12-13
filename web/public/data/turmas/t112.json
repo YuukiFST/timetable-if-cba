@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,8 +7,8 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*1238",
-        "professor": "Marli Spolidoro",
+        "materiaId": "*931",
+        "professor": "Substituto ADM 2",
         "sala": "B-220",
         "slot": 12
       },
@@ -16,35 +16,33 @@
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*1153",
-        "professor": "Sandro Santos",
-        "sala": "B-124",
+        "materiaId": "*592",
+        "professor": "Dejenana, Fabricio Moraes",
         "slot": 14
       },
       {
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*888",
-        "professor": "Subst. Turismo",
-        "sala": "B-124",
+        "materiaId": "-729",
+        "professor": "Prof. Substituto TURISMO",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*24",
-        "professor": "Ana Monlevade",
-        "sala": "B-124",
+        "materiaId": "-729",
+        "professor": "Prof. Substituto TURISMO",
+        "sala": "B-208",
         "slot": 14
       },
       {
         "diaSemana": 2,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*795",
-        "professor": "Subst. Turismo",
+        "materiaId": "*207",
+        "professor": "Sandro Santos",
         "sala": "B-220",
         "slot": 12
       },
@@ -52,45 +50,45 @@
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*795",
-        "professor": "Subst. Turismo",
-        "sala": "B-124",
+        "materiaId": "*592",
+        "professor": "Dejenana, Fabricio Moraes",
+        "sala": "B-208",
         "slot": 14
       },
       {
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*382",
-        "professor": "Karine Assunção",
-        "sala": "B-124",
-        "slot": 12
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*691",
-        "professor": "Rosemary Mendes",
-        "sala": "B-124",
-        "slot": 14
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*24",
+        "materiaId": "*883",
         "professor": "Ana Monlevade",
-        "sala": "B-124",
+        "sala": "B-220",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*883",
+        "professor": "Ana Monlevade",
+        "sala": "B-220",
+        "slot": 14
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-706",
+        "professor": "Ana Monlevade",
+        "sala": "B-220",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*691",
-        "professor": "Rosemary Mendes",
-        "sala": "B-124",
+        "materiaId": "*412",
+        "professor": "Marli Spolidoro",
+        "sala": "B-220",
         "slot": 14
       }
     ],
@@ -98,49 +96,49 @@
     "id": "t112",
     "materias": [
       {
-        "id": "*24",
-        "nome": "Agenciamento de Viagens e Operações Turisticas",
-        "nomeCurto": "AVOT",
-        "semestre": 3
+        "id": "-729",
+        "nome": "Consultoria em Turismo",
+        "nomeCurto": "Consultoria Tur",
+        "semestre": 6
       },
       {
-        "id": "*382",
-        "nome": "Empreendedorismo e Inovação",
-        "nomeCurto": "EeI",
-        "semestre": 3
+        "id": "*207",
+        "nome": "Cultura do Mato Grosso",
+        "nomeCurto": "CdMG",
+        "semestre": 6
       },
       {
-        "id": "*691",
-        "nome": "Língua Espanhola Aplicada ao Turismo",
-        "nomeCurto": "LEAaT",
-        "semestre": 3
+        "id": "*412",
+        "nome": "Espaços de Lazer e Entretenimento",
+        "nomeCurto": "EdLeE",
+        "semestre": 6
       },
       {
-        "id": "*795",
-        "nome": "Meios de Hospedagem",
-        "nomeCurto": "MdH",
-        "semestre": 3
+        "id": "*592",
+        "nome": "Gestão Financeira em Turismo",
+        "nomeCurto": "GFeT",
+        "semestre": 6
       },
       {
-        "id": "*888",
-        "nome": "Planejamento do Turismo II",
-        "nomeCurto": "PdTI",
-        "semestre": 3
+        "id": "*883",
+        "nome": "Orientação de Estágio Supervisionado",
+        "nomeCurto": "OdES",
+        "semestre": 6
       },
       {
-        "id": "*1153",
-        "nome": "Sociologia do Turismo",
-        "nomeCurto": "SdT",
-        "semestre": 3
+        "id": "*931",
+        "nome": "Políticas Públicas em Turismo",
+        "nomeCurto": "PPeT",
+        "semestre": 6
       },
       {
-        "id": "*1238",
-        "nome": "Transportes e Turismo",
-        "nomeCurto": "TeT",
-        "semestre": 3
+        "id": "-706",
+        "nome": "Trabalho de Conclusão de Curso (TCC)",
+        "nomeCurto": "TCC",
+        "semestre": 6
       }
     ],
-    "nome": "DGH 7243.3N Tur. Bach.",
-    "semestre": 3
+    "nome": "DGH 7243.6N Tur. Bach.",
+    "semestre": 6
   }
 }

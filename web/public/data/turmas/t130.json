@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,90 +7,90 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-383",
-        "professor": "Rosária Silva",
-        "sala": "B-213",
+        "materiaId": "*901",
+        "professor": "Tatiane de Oliveira",
+        "sala": "B-212",
         "slot": 12
       },
       {
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-8",
-        "professor": "Danilo Herbert",
-        "sala": "B-213",
+        "materiaId": "-387",
+        "professor": "Rosária Silva",
+        "sala": "B-212",
         "slot": 14
       },
       {
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-401",
-        "professor": "José Silva",
-        "sala": "B-007",
-        "slot": 12
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-347",
-        "professor": "Rothschild Antunes",
-        "sala": "DCOM",
-        "slot": 14
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-675",
-        "professor": "Marcia Fernandes",
-        "sala": "B-213",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-401",
-        "professor": "José Silva",
-        "sala": "B-002",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-392",
-        "professor": "Edilene Campos",
-        "sala": "B-213",
-        "slot": 12
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-120",
+        "materiaId": "-322",
         "professor": "Dejenana",
-        "sala": "B-220",
+        "sala": "B-212",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-396",
+        "professor": "Edilene Campos",
+        "sala": "B-211",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-161",
+        "professor": "Otavio Carvalho",
+        "sala": "B-212",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-171",
+        "professor": "Breno Antunes",
+        "sala": "B-212",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*437",
+        "professor": "Jeferson Júnior",
+        "sala": "B-212",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-558",
+        "professor": "Érica Marques",
+        "sala": "B-212",
         "slot": 14
       },
       {
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-675",
-        "professor": "Marcia Fernandes",
-        "sala": "B-213",
+        "materiaId": "-379",
+        "professor": "Jenniffer Santos",
+        "sala": "B-212",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-646",
-        "professor": "Sandro Santos",
-        "sala": "B-213",
+        "materiaId": "-423",
+        "professor": "William Benedito",
+        "sala": "B-212",
         "slot": 14
       }
     ],
@@ -98,55 +98,67 @@
     "id": "t130",
     "materias": [
       {
-        "id": "-8",
-        "nome": "Administração II",
-        "nomeCurto": "ADM II",
-        "semestre": 2
+        "id": "-161",
+        "nome": "Direito III",
+        "nomeCurto": "D III",
+        "semestre": 5
       },
       {
-        "id": "-120",
-        "nome": "Contabilidade I",
-        "nomeCurto": "CONT  I",
-        "semestre": 2
+        "id": "-171",
+        "nome": "Economia II",
+        "nomeCurto": "ECON II",
+        "semestre": 5
       },
       {
-        "id": "-347",
-        "nome": "Informatica II",
-        "nomeCurto": "INFO II",
-        "semestre": 2
+        "id": "*437",
+        "nome": "Estatística I",
+        "nomeCurto": "Estatística I",
+        "semestre": 5
       },
       {
-        "id": "-383",
-        "nome": "Língua Espanhola II",
-        "nomeCurto": "LE II",
-        "semestre": 2
+        "id": "-322",
+        "nome": "Gestão Secretarial II",
+        "nomeCurto": "GS II",
+        "semestre": 5
       },
       {
-        "id": "-392",
-        "nome": "Lingua Inglesa II",
-        "nomeCurto": "LI II",
-        "semestre": 2
+        "id": "-379",
+        "nome": "LIBRAS",
+        "nomeCurto": "L",
+        "semestre": 5
       },
       {
-        "id": "-401",
-        "nome": "Língua Portuguesa II",
-        "nomeCurto": "Língua Portuguesa II",
-        "semestre": 2
+        "id": "-387",
+        "nome": "Língua Espanhola V",
+        "nomeCurto": "LE V",
+        "semestre": 5
       },
       {
-        "id": "-646",
-        "nome": "Sociologia",
-        "nomeCurto": "Sociologia",
-        "semestre": 2
+        "id": "-396",
+        "nome": "Língua Inglesa V",
+        "nomeCurto": "LI V",
+        "semestre": 5
       },
       {
-        "id": "-675",
-        "nome": "Técnicas Profissionais Secretariais II",
-        "nomeCurto": "TPS II",
-        "semestre": 2
+        "id": "-423",
+        "nome": "Marketing",
+        "nomeCurto": "Mark",
+        "semestre": 5
+      },
+      {
+        "id": "*901",
+        "nome": "Pesquisa Aplicada ao Secretariado",
+        "nomeCurto": "PAS",
+        "semestre": 5
+      },
+      {
+        "id": "-558",
+        "nome": "Psicologia Organizacional",
+        "nomeCurto": "PO",
+        "semestre": 5
       }
     ],
-    "nome": "DGH 7643.2N Secr. Bach.",
-    "semestre": 2
+    "nome": "DGH 7643.5N Secr. Bach.",
+    "semestre": 5
   }
 }

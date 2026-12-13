@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,62 +7,44 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*878",
-        "professor": "Pedro Clarindo",
-        "sala": "DCOM",
+        "materiaId": "*1255",
+        "professor": "Waldinei Bispo",
+        "sala": "B-002",
         "slot": 12
       },
       {
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*878",
-        "professor": "Pedro Clarindo",
-        "sala": "DCOM",
+        "materiaId": "*1255",
+        "professor": "Waldinei Bispo",
+        "sala": "B-105",
         "slot": 14
       },
       {
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*945",
-        "professor": "Juliana Silva",
-        "sala": "DCOM",
+        "materiaId": "-206",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "B-105",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*945",
-        "professor": "Juliana Silva",
-        "sala": "DCOM",
-        "slot": 14
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*963",
-        "professor": "Alberto Sales",
-        "sala": "DCOM",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*963",
-        "professor": "Alberto Sales",
-        "sala": "DCOM",
+        "materiaId": "-206",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "B-002",
         "slot": 14
       },
       {
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*851",
-        "professor": "Rafael Rocha",
+        "materiaId": "*12",
+        "professor": "Waldinei Bispo",
         "sala": "DCOM",
         "slot": 12
       },
@@ -70,8 +52,8 @@
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*851",
-        "professor": "Rafael Rocha",
+        "materiaId": "*12",
+        "professor": "Waldinei Bispo",
         "sala": "DCOM",
         "slot": 14
       },
@@ -79,8 +61,8 @@
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*468",
-        "professor": "Josadaque Martins",
+        "materiaId": "*866",
+        "professor": "Orlando Júnior",
         "sala": "B-105",
         "slot": 12
       },
@@ -88,9 +70,9 @@
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*468",
-        "professor": "Josadaque Martins",
-        "sala": "B-105",
+        "materiaId": "*866",
+        "professor": "Orlando Júnior",
+        "sala": "B-007",
         "slot": 14
       }
     ],
@@ -98,37 +80,31 @@
     "id": "t41",
     "materias": [
       {
-        "id": "*468",
-        "nome": "Filosofia, Ética e Sociedade",
-        "nomeCurto": "Filos., Éti. e Soc.",
-        "semestre": 4
+        "id": "*12",
+        "nome": "Administração de Banco de Dados",
+        "nomeCurto": "Adm. B.D.",
+        "semestre": 6
       },
       {
-        "id": "*851",
-        "nome": "Oficina de Prática Extensionista I",
-        "nomeCurto": "Oficina I",
-        "semestre": 4
+        "id": "-206",
+        "nome": "Empreendedorismo",
+        "nomeCurto": "Empreendedorismo",
+        "semestre": 6
       },
       {
-        "id": "*878",
-        "nome": "Persistência Orientada a Objetos",
-        "nomeCurto": "POaO",
-        "semestre": 4
+        "id": "*866",
+        "nome": "Oficina de Desenvolvimento III",
+        "nomeCurto": "Ofic. Des. III",
+        "semestre": 6
       },
       {
-        "id": "*945",
-        "nome": "Progamação de Banco de Dados",
-        "nomeCurto": "PdBdD",
-        "semestre": 4
-      },
-      {
-        "id": "*963",
-        "nome": "Programação web back-end",
-        "nomeCurto": "Pwb",
-        "semestre": 4
+        "id": "*1255",
+        "nome": "Teste de Software",
+        "nomeCurto": "TdS",
+        "semestre": 6
       }
     ],
-    "nome": "DCOM 7342.4N Tecnol. Sis. Internet.",
-    "semestre": 4
+    "nome": "DCOM 7342.6N Tecnol. Sis. Internet.",
+    "semestre": 6
   }
 }

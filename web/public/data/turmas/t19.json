@@ -1,0 +1,147 @@
+{
+  "generatedAt": "2026-12-13T16:01:26.207Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 0,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*3",
+        "professor": "Claudyanne Almeida",
+        "sala": "B-210",
+        "slot": 12
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*3",
+        "professor": "Claudyanne Almeida",
+        "sala": "B-210",
+        "slot": 14
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*309",
+        "professor": "Érica Marques",
+        "sala": "B-209",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*525",
+        "professor": "Kleber Bignarde",
+        "sala": "B-209",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*1249",
+        "professor": "Kleber Bignarde",
+        "sala": "B-210",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*1249",
+        "professor": "Kleber Bignarde",
+        "sala": "B-210",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*57",
+        "professor": "Fernando Cruz",
+        "sala": "B-210",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*57",
+        "professor": "Fernando Cruz",
+        "sala": "B-210",
+        "slot": 14
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*499",
+        "professor": "Fabiane Batista",
+        "sala": "B-210",
+        "slot": 12
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*499",
+        "professor": "Fabiane Batista",
+        "sala": "B-210",
+        "slot": 14
+      },
+      {
+        "diaSemana": 5,
+        "horaFim": "11:50",
+        "horaInicio": "09:35",
+        "materiaId": "*80",
+        "professor": "Elisângela Almeida",
+        "sala": "B-210",
+        "slot": 3
+      }
+    ],
+    "cursoId": "dabc-licenc-em-educ-fis-1n",
+    "id": "t19",
+    "materias": [
+      {
+        "id": "*3",
+        "nome": "Abordagens Sócio-antropológicas da Educ. Física",
+        "nomeCurto": "Ab.S.Antr.EF"
+      },
+      {
+        "id": "*57",
+        "nome": "Anatomia Funcional",
+        "nomeCurto": "Anatomia F."
+      },
+      {
+        "id": "*80",
+        "nome": "Atividades Acadêmicas Integradas I",
+        "nomeCurto": "At.Ac.Int. I"
+      },
+      {
+        "id": "*309",
+        "nome": "Dimensões Psicológicas da Educação Física",
+        "nomeCurto": "Dimen. Psico. da Educ. Fís."
+      },
+      {
+        "id": "*499",
+        "nome": "Fundamentos Biológicos",
+        "nomeCurto": "Fund. Bio."
+      },
+      {
+        "id": "*525",
+        "nome": "Fundamentos Filosóficos da Educação Física",
+        "nomeCurto": "Fundam. Filos. da Educ. Fís."
+      },
+      {
+        "id": "*1249",
+        "nome": "Teoria do Jogo e Brincadeira",
+        "nomeCurto": "T. Jogo Brin."
+      }
+    ],
+    "nome": "DABC - Licenc. em Educ. Fís. - 1N"
+  }
+}

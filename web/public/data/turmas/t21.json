@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,8 +7,8 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*300",
-        "professor": "Eloísa Azeredo",
+        "materiaId": "*606",
+        "professor": "Larissa Kawashima",
         "sala": "B-209",
         "slot": 12
       },
@@ -16,8 +16,8 @@
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*300",
-        "professor": "Eloísa Azeredo",
+        "materiaId": "*606",
+        "professor": "Larissa Kawashima",
         "sala": "B-209",
         "slot": 14
       },
@@ -25,61 +25,61 @@
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*83",
-        "professor": "Elisângela Almeida",
-        "sala": "B-209",
+        "materiaId": "*150",
+        "professor": "José Mauricio",
+        "sala": "B-207",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*83",
+        "materiaId": "*881",
+        "professor": "Igor Joaquim Silva",
+        "sala": "B-207",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*899",
+        "professor": "Fernando Cruz",
+        "sala": "B-209",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*899",
+        "professor": "Fernando Cruz",
+        "sala": "B-209",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*598",
         "professor": "Elisângela Almeida",
-        "sala": "B-209",
-        "slot": 14
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*60",
-        "professor": "Priscila Morais",
-        "sala": "B-209",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*60",
-        "professor": "Priscila Morais",
-        "sala": "B-209",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*794",
-        "professor": "José Mauricio",
-        "sala": "B-209",
+        "sala": "B-211",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*1160",
-        "professor": "José Mauricio",
-        "sala": "B-209",
+        "materiaId": "*598",
+        "professor": "Elisângela Almeida",
+        "sala": "B-211",
         "slot": 14
       },
       {
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*480",
+        "materiaId": "*417",
         "professor": "José Mauricio",
         "sala": "B-209",
         "slot": 12
@@ -88,77 +88,69 @@
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*480",
+        "materiaId": "*417",
         "professor": "José Mauricio",
         "sala": "B-209",
         "slot": 14
-      },
-      {
-        "diaSemana": 5,
-        "horaFim": "08:30",
-        "horaInicio": "07:00",
-        "materiaId": "*79",
-        "professor": "Lethícia Castilhos",
-        "sala": "B-209",
-        "slot": 0
       },
       {
         "diaSemana": 5,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "*79",
-        "professor": "Lethícia Castilhos",
+        "materiaId": "*82",
+        "professor": "José Mauricio",
         "sala": "B-209",
         "slot": 2
+      },
+      {
+        "diaSemana": 5,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "*82",
+        "professor": "José Mauricio",
+        "sala": "B-209",
+        "slot": 4
       }
     ],
-    "cursoId": "dabc-licenc-em-educ-fis",
+    "cursoId": "dabc-licenc-em-educ-fis-3n",
     "id": "t21",
     "materias": [
       {
-        "id": "*60",
-        "nome": "Aprendizagem Motora",
-        "nomeCurto": "AM",
-        "semestre": 2
+        "id": "*82",
+        "nome": "Atividades Acadêmicas Integradoras III",
+        "nomeCurto": "At. Ac. Int. III"
       },
       {
-        "id": "*79",
-        "nome": "Atividades Acadêmicas Integradoras II",
-        "nomeCurto": "AAI",
-        "semestre": 2
+        "id": "*150",
+        "nome": "Cinesiologia",
+        "nomeCurto": "Cine"
       },
       {
-        "id": "*83",
-        "nome": "Atividades Ritmicas, Expressivas e Dança",
-        "nomeCurto": "AREeD",
-        "semestre": 2
+        "id": "*417",
+        "nome": "Esportes Individuais",
+        "nomeCurto": "Esportes Ind."
       },
       {
-        "id": "*300",
-        "nome": "Didática",
-        "nomeCurto": "D",
-        "semestre": 2
+        "id": "*598",
+        "nome": "Ginástica",
+        "nomeCurto": "Ginástica"
       },
       {
-        "id": "*480",
-        "nome": "Fisiologia do Exercício",
-        "nomeCurto": "FdE",
-        "semestre": 2
+        "id": "*606",
+        "nome": "História da Educação e da Educação Física",
+        "nomeCurto": "Hist. da Educ. e da Educ. Fís."
       },
       {
-        "id": "*794",
-        "nome": "Medidas e Avaliação",
-        "nomeCurto": "MeA",
-        "semestre": 2
+        "id": "*881",
+        "nome": "Organização e Legislação Esportiva - Jogos Escolares",
+        "nomeCurto": "OeLE-JE"
       },
       {
-        "id": "*1160",
-        "nome": "Socorros e Urgência",
-        "nomeCurto": "SeU",
-        "semestre": 2
+        "id": "*899",
+        "nome": "Pedagogia do Esporte Escolar",
+        "nomeCurto": "Pedag. do Esp. Esc."
       }
     ],
-    "nome": "DABC - Licenc. em Educ. Fís. - 2o SEM.",
-    "semestre": 2
+    "nome": "DABC - Licenc. em Educ. Fís. - 3N"
   }
 }

@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-12-13T16:01:26.207Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*1266",
+        "professor": "Noelto Teixeira",
+        "sala": "B-003",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*287",
+        "professor": "Geraldo Almeida",
+        "sala": "DINFRA",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*1271",
+        "professor": "Aluizio Costa",
+        "sala": "B-002",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-279",
+        "professor": "Sergio Crecca",
+        "sala": "DINFRA",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*545",
+        "professor": "Raquel Louzada",
+        "sala": "DINFRA",
+        "slot": 14
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*136",
+        "professor": "Sergio Crecca",
+        "sala": "B-002",
+        "slot": 12
+      },
+      {
+        "diaSemana": 5,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-601",
+        "professor": "Adelson Ribeiro",
+        "slot": 2
+      }
+    ],
+    "cursoId": "dinfra-2633-agrim-subs",
+    "id": "t147",
+    "materias": [
+      {
+        "id": "*136",
+        "nome": "Cartografia Aplicada à Geomática",
+        "nomeCurto": "Cartografia Aplicada à Geomática",
+        "semestre": 1
+      },
+      {
+        "id": "*287",
+        "nome": "Desenho Digital",
+        "nomeCurto": "Desenho Digital",
+        "semestre": 1
+      },
+      {
+        "id": "-279",
+        "nome": "Geodésia ",
+        "nomeCurto": "Geodésia",
+        "semestre": 1
+      },
+      {
+        "id": "*545",
+        "nome": "Geotecnologias",
+        "nomeCurto": "Geotecnologias",
+        "semestre": 1
+      },
+      {
+        "id": "-601",
+        "nome": "Segurança do Trabalho",
+        "nomeCurto": "Seg-Trab",
+        "semestre": 1
+      },
+      {
+        "id": "*1266",
+        "nome": "Topografia Altimétrica",
+        "nomeCurto": "Topografia Altimétrica",
+        "semestre": 1
+      },
+      {
+        "id": "*1271",
+        "nome": "Topografia Planimétrica",
+        "nomeCurto": "Topografia Planimétrica",
+        "semestre": 1
+      }
+    ],
+    "nome": "DINFRA 2633.1N Agrim. Subs.",
+    "semestre": 1
+  }
+}

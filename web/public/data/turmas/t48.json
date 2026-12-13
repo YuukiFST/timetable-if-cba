@@ -1,110 +1,173 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 1,
-        "horaFim": "09:15",
-        "horaInicio": "07:00",
-        "materiaId": "*1224",
-        "professor": "Marilson O. Corrêa",
-        "sala": "DCOM",
-        "slot": 0
+        "diaSemana": 0,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-215",
+        "professor": "Jorge Monsalve",
+        "sala": "D-014",
+        "slot": 6
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-254",
+        "professor": "Cléia Neves",
+        "sala": "B-211",
+        "slot": 8
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-254",
+        "professor": "Cléia Neves",
+        "sala": "B-211",
+        "slot": 10
       },
       {
         "diaSemana": 1,
-        "horaFim": "11:50",
-        "horaInicio": "09:35",
-        "materiaId": "*1224",
-        "professor": "Marilson O. Corrêa",
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-215",
+        "professor": "Jorge Monsalve",
+        "sala": "D-014",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-64",
+        "professor": "João Preti",
         "sala": "DCOM",
-        "slot": 3
+        "slot": 8
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-64",
+        "professor": "João Preti",
+        "sala": "B-105",
+        "slot": 10
       },
       {
         "diaSemana": 2,
-        "horaFim": "09:15",
-        "horaInicio": "07:45",
-        "materiaId": "*221",
-        "professor": "Marilson O. Corrêa",
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-529",
+        "professor": "Evandro Freiberger",
         "sala": "DCOM",
-        "slot": 1
+        "slot": 6
       },
       {
         "diaSemana": 2,
-        "horaFim": "11:05",
-        "horaInicio": "09:35",
-        "materiaId": "*221",
-        "professor": "Marilson O. Corrêa",
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-529",
+        "professor": "Evandro Freiberger",
         "sala": "DCOM",
-        "slot": 3
+        "slot": 8
       },
       {
         "diaSemana": 3,
-        "horaFim": "09:15",
-        "horaInicio": "07:00",
-        "materiaId": "*849",
-        "professor": "Ed Wilson Ferreira",
-        "sala": "DCOM",
-        "slot": 0
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-80",
+        "professor": "Valtemir Nascimento",
+        "sala": "B-124",
+        "slot": 6
       },
       {
         "diaSemana": 3,
-        "horaFim": "11:50",
-        "horaInicio": "09:35",
-        "materiaId": "*849",
-        "professor": "Ed Wilson Ferreira",
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*1277",
+        "professor": "Ruy Oliveira",
         "sala": "DCOM",
-        "slot": 3
+        "slot": 8
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*1277",
+        "professor": "Ruy Oliveira",
+        "sala": "DCOM",
+        "slot": 10
       },
       {
         "diaSemana": 4,
-        "horaFim": "09:15",
-        "horaInicio": "07:45",
-        "materiaId": "*468",
-        "professor": "Livio Wogel",
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*781",
+        "professor": "Emerson Dutra",
         "sala": "D-014",
-        "slot": 1
+        "slot": 8
       },
       {
         "diaSemana": 4,
-        "horaFim": "11:05",
-        "horaInicio": "09:35",
-        "materiaId": "*468",
-        "professor": "Livio Wogel",
-        "sala": "D-014",
-        "slot": 3
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-80",
+        "professor": "Valtemir Nascimento",
+        "sala": "B-124",
+        "slot": 10
       }
     ],
-    "cursoId": "dcom-7441-tecnol-redes",
+    "cursoId": "dcom-7844-engenh-comput",
     "id": "t48",
     "materias": [
       {
-        "id": "*221",
-        "nome": "Data Center (Opt.)",
-        "nomeCurto": "Data Center",
-        "semestre": 5
+        "id": "-64",
+        "nome": "Banco de Dados",
+        "nomeCurto": "BdD",
+        "semestre": 4
       },
       {
-        "id": "*468",
-        "nome": "Filosofia, Ética e Sociedade",
-        "nomeCurto": "Filos., Éti. e Soc.",
-        "semestre": 5
+        "id": "-80",
+        "nome": "Cálculo Numérico",
+        "nomeCurto": "CN",
+        "semestre": 4
       },
       {
-        "id": "*849",
-        "nome": "Oficina de Implementação de Rede II",
-        "nomeCurto": "OdIdRI",
-        "semestre": 5
+        "id": "-215",
+        "nome": "Equações Diferenciais",
+        "nomeCurto": "Equações Diferenciais",
+        "semestre": 4
       },
       {
-        "id": "*1224",
-        "nome": "Tópicos Especiais",
-        "nomeCurto": "Tópicos Especiais",
-        "semestre": 5
+        "id": "-254",
+        "nome": "Física Geral e Experimental III",
+        "nomeCurto": "Fís G e E III",
+        "semestre": 4
+      },
+      {
+        "id": "*781",
+        "nome": "Matemática Discreta e Teoria dos Grafos",
+        "nomeCurto": "MDeTdG",
+        "semestre": 4
+      },
+      {
+        "id": "-529",
+        "nome": "Programação Orientada a Objetos",
+        "nomeCurto": "POaO",
+        "semestre": 4
+      },
+      {
+        "id": "*1277",
+        "nome": "Trasnmissão e Comunicação de Dados",
+        "nomeCurto": "TeCdD",
+        "semestre": 4
       }
     ],
-    "nome": "DCOM 7441.5M Tecnol. Redes",
-    "semestre": 5
+    "nome": "DCOM 7844.4 Engenh. Comput.",
+    "semestre": 4
   }
 }

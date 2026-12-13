@@ -1,136 +1,264 @@
 {
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-379",
-        "professor": "Jenniffer Santos",
-        "slot": 12
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "*569",
+        "professor": "Karen França",
+        "sala": "B-220",
+        "slot": 0
       },
       {
         "diaSemana": 0,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*579",
-        "professor": "Dejenana, Fabricio Moraes",
-        "slot": 14
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-329",
+        "professor": "Substituto HISTÓRIA",
+        "sala": "B-222",
+        "slot": 2
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "*616",
+        "professor": "Yasmim Rocha",
+        "sala": "B-220",
+        "slot": 4
       },
       {
         "diaSemana": 1,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*864",
-        "professor": "Marli Spolidoro",
-        "slot": 12
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "-435",
+        "professor": "Anderson Assuncao",
+        "sala": "B-220",
+        "slot": 0
       },
       {
         "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*864",
-        "professor": "Marli Spolidoro",
-        "slot": 14
+        "horaFim": "09:15",
+        "horaInicio": "08:30",
+        "materiaId": "*67",
+        "sala": "B-220",
+        "slot": 2
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "10:20",
+        "horaInicio": "09:35",
+        "materiaId": "*67",
+        "sala": "B-220",
+        "slot": 3
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-67",
+        "professor": "Rosane Segalla",
+        "sala": "B-220",
+        "slot": 4
       },
       {
         "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*907",
-        "professor": "Francielle Oliveira",
-        "slot": 12
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "-285",
+        "professor": "Stephanie Freire",
+        "sala": "B-222",
+        "slot": 0
       },
       {
         "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*579",
-        "professor": "Dejenana, Fabricio Moraes",
-        "slot": 14
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-569",
+        "professor": "Mônica Bidarra",
+        "sala": "B-222",
+        "slot": 2
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-256",
+        "professor": "Edson Ferreira",
+        "sala": "B-220",
+        "slot": 4
       },
       {
         "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*404",
-        "professor": "Marli Spolidoro",
-        "slot": 12
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "-435",
+        "professor": "Anderson Assuncao",
+        "sala": "B-220",
+        "slot": 0
       },
       {
         "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-706",
-        "professor": "Ana Monlevade",
-        "slot": 14
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-588",
+        "professor": "Érica Marques",
+        "sala": "B-220",
+        "slot": 2
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-400",
+        "professor": "Leisly Poletto",
+        "sala": "B-220",
+        "slot": 4
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "15:15",
+        "horaInicio": "13:45",
+        "materiaId": "-244",
+        "professor": "Luiz Torquato",
+        "sala": "B-220",
+        "slot": 7
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:05",
+        "horaInicio": "15:35",
+        "materiaId": "*344",
+        "professor": "Igor Joaquim Silva",
+        "sala": "B-220",
+        "slot": 9
       },
       {
         "diaSemana": 4,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-729",
-        "professor": "Julio Duarte",
-        "slot": 12
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "*1029",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "DCOM",
+        "slot": 0
       },
       {
         "diaSemana": 4,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-729",
-        "professor": "Julio Duarte",
-        "slot": 14
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-400",
+        "professor": "Leisly Poletto",
+        "sala": "B-220",
+        "slot": 2
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-381",
+        "professor": "Rosemary Mendes",
+        "sala": "B-220",
+        "slot": 4
       }
     ],
-    "cursoId": "dgh-7243-tur-bach",
+    "cursoId": "dgh-7531-even-integ",
     "id": "t115",
     "materias": [
       {
-        "id": "-729",
-        "nome": "Consultoria em Turismo",
-        "nomeCurto": "Consultoria Tur",
-        "semestre": 6
+        "id": "*67",
+        "nome": "Arte",
+        "nomeCurto": "Arte",
+        "semestre": 1
       },
       {
-        "id": "*404",
-        "nome": "Espaços de Laser e Entretenimento",
-        "nomeCurto": "EdLeE",
-        "semestre": 6
+        "id": "-67",
+        "nome": "Biologia I",
+        "nomeCurto": "BIO I",
+        "semestre": 1
       },
       {
-        "id": "*579",
-        "nome": "Gestão Financeira em Turismo",
-        "nomeCurto": "GFeT",
-        "semestre": 6
+        "id": "*344",
+        "nome": "Educação Física I",
+        "nomeCurto": "EFI",
+        "semestre": 1
       },
       {
-        "id": "-379",
-        "nome": "LIBRAS",
-        "nomeCurto": "L",
-        "semestre": 6
+        "id": "-244",
+        "nome": "Filosofia I",
+        "nomeCurto": "FIL I",
+        "semestre": 1
       },
       {
-        "id": "*864",
-        "nome": "Orientação de Estágio Supervisionado",
-        "nomeCurto": "OdES",
-        "semestre": 6
+        "id": "-256",
+        "nome": "Física I",
+        "nomeCurto": "Física I",
+        "semestre": 1
       },
       {
-        "id": "*907",
-        "nome": "Políticas Públicas em Turismo",
-        "nomeCurto": "PPeT",
-        "semestre": 6
+        "id": "-285",
+        "nome": "Geografia I",
+        "nomeCurto": "GEO I",
+        "semestre": 1
       },
       {
-        "id": "-706",
-        "nome": "Trabalho de Conclusão de Curso (TCC)",
-        "nomeCurto": "TCC",
-        "semestre": 6
+        "id": "*569",
+        "nome": "Gestão de Eventos I",
+        "nomeCurto": "Gest. Ev. I",
+        "semestre": 1
+      },
+      {
+        "id": "-329",
+        "nome": "Historia I",
+        "nomeCurto": "HIST I",
+        "semestre": 1
+      },
+      {
+        "id": "*616",
+        "nome": "Hospitalidade e Eventos",
+        "nomeCurto": "HeE",
+        "semestre": 1
+      },
+      {
+        "id": "-381",
+        "nome": "Língua Espanhola",
+        "nomeCurto": "LE",
+        "semestre": 1
+      },
+      {
+        "id": "-400",
+        "nome": "Língua Portuguesa I",
+        "nomeCurto": "Lingua Portuguesa I",
+        "semestre": 1
+      },
+      {
+        "id": "-435",
+        "nome": "Matemática I",
+        "nomeCurto": "Matemática I",
+        "semestre": 1
+      },
+      {
+        "id": "*1029",
+        "nome": "Projeto Integrador I",
+        "nomeCurto": "Proj. I",
+        "semestre": 1
+      },
+      {
+        "id": "-569",
+        "nome": "Química I",
+        "nomeCurto": "QUI I",
+        "semestre": 1
+      },
+      {
+        "id": "-588",
+        "nome": "Relações Interpessoais",
+        "nomeCurto": "RI",
+        "semestre": 1
       }
     ],
-    "nome": "DGH 7243.6N Tur. Bach.",
-    "semestre": 6
+    "nome": "DGH 7531.1BI Even. Integ.",
+    "semestre": 1
   }
 }

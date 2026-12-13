@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-12-13T16:01:26.207Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 4,
+        "horaFim": "16:20",
+        "horaInicio": "13:00",
+        "materiaId": "-456",
+        "professor": "José Vinicius, Jefferson Bento",
+        "slot": 6
+      }
+    ],
+    "cursoId": "profept-mestrado-02",
+    "id": "t177",
+    "materias": [
+      {
+        "id": "-456",
+        "nome": "Metodologia de Pesquisa",
+        "nomeCurto": "Metod de P."
+      }
+    ],
+    "nome": "ProfEPT - Mestrado - 02"
+  }
+}

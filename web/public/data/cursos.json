@@ -1,82 +1,46 @@
 {
   "cursos": [
     {
-      "id": "dabc",
-      "nome": "DABC",
+      "id": "dabc-licenc-em-educ-fis-1n",
+      "nome": "DABC - Licenc. em Educ. Fís. - 1N",
       "turmaIds": [
-        "t1"
+        "t19"
       ]
     },
     {
-      "id": "dabc-dep-bio-ii",
-      "nome": "DABC - DEP. BIO. II",
+      "id": "dabc-licenc-em-educ-fis-3n",
+      "nome": "DABC - Licenc. em Educ. Fís. - 3N",
       "turmaIds": [
-        "t2"
+        "t21"
       ]
     },
     {
-      "id": "dabc-dep-filo-i",
-      "nome": "DABC - DEP. FILO I",
+      "id": "dabc-licenc-em-educ-fis-5n",
+      "nome": "DABC - Licenc. em Educ. Fís. - 5N",
       "turmaIds": [
-        "t3"
+        "t23"
       ]
     },
     {
-      "id": "dabc-dep-filo-ii",
-      "nome": "DABC - DEP. FILO II",
+      "id": "dabc-licenc-em-educ-fis-7n",
+      "nome": "DABC - Licenc. em Educ. Fís. - 7N",
       "turmaIds": [
-        "t4"
-      ]
-    },
-    {
-      "id": "dabc-dep-fis-i",
-      "nome": "DABC - DEP. FÍS. I",
-      "turmaIds": [
-        "t5"
-      ]
-    },
-    {
-      "id": "dabc-dep-hist-i",
-      "nome": "DABC - DEP. HIST. I",
-      "turmaIds": [
-        "t8"
-      ]
-    },
-    {
-      "id": "dabc-dep-mat-i",
-      "nome": "DABC - DEP. MAT. I",
-      "turmaIds": [
-        "t12"
-      ]
-    },
-    {
-      "id": "dabc-dep-mat-iii",
-      "nome": "DABC - DEP. MAT. III",
-      "turmaIds": [
-        "t14"
-      ]
-    },
-    {
-      "id": "dabc-dep-mat-iv",
-      "nome": "DABC - DEP. MAT. IV",
-      "turmaIds": [
-        "t15"
-      ]
-    },
-    {
-      "id": "dabc-licenc-em-educ-fis",
-      "nome": "DABC - Licenc. em Educ. Fís.",
-      "turmaIds": [
-        "t-519",
-        "t21",
-        "t23",
         "t25"
+      ]
+    },
+    {
+      "id": "dcom-1013445-tecnico-em-redes-de-comp-ead",
+      "nome": "DCOM 1013445 Técnico em Redes de Comp. EaD",
+      "turmaIds": [
+        "t55",
+        "t56"
       ]
     },
     {
       "id": "dcom-7131-inform-integ",
       "nome": "DCOM 7131 Inform. Integ.",
       "turmaIds": [
+        "t27",
         "t28",
         "t29",
         "t30",
@@ -84,162 +48,165 @@
         "t32",
         "t33",
         "t34",
-        "t35",
-        "t36",
-        "t37"
+        "t35"
       ]
     },
     {
       "id": "dcom-7342-tecnol-sis-internet",
       "nome": "DCOM 7342 Tecnol. Sis. Internet.",
       "turmaIds": [
+        "t36",
+        "t37",
         "t38",
         "t39",
         "t40",
-        "t41",
-        "t42",
-        "t43"
+        "t41"
       ]
     },
     {
       "id": "dcom-7441-tecnol-redes",
       "nome": "DCOM 7441 Tecnol. Redes",
       "turmaIds": [
-        "t46",
-        "t47",
-        "t48"
+        "t42",
+        "t43"
       ]
     },
     {
       "id": "dcom-7844-engenh-comput",
       "nome": "DCOM 7844 Engenh. Comput.",
       "turmaIds": [
+        "t45",
+        "t46",
+        "t47",
+        "t48",
+        "t49",
         "t50",
         "t51",
         "t52",
-        "t53",
-        "t54",
-        "t55",
-        "t56",
-        "t57",
-        "t58"
-      ]
-    },
-    {
-      "id": "dcom-tecnico-em-redes-de-computadores-ead",
-      "nome": "DCOM Técnico em Redes de Computadores - EaD",
-      "turmaIds": [
-        "t60"
+        "t53"
       ]
     },
     {
       "id": "deea-atendimento-ao-aluno",
       "nome": "DEEA - Atendimento ao Aluno",
       "turmaIds": [
-        "t92"
-      ]
-    },
-    {
-      "id": "deea-dependencia",
-      "nome": "DEEA - Dependência",
-      "turmaIds": [
         "t93"
       ]
     },
     {
-      "id": "deea-1n-automacao-industrial-subsquente",
-      "nome": "DEEA .1N Automação Industrial Subsquente",
+      "id": "deea-1013225-automacao-industrial-subsequente",
+      "nome": "DEEA 1013225 Automação Industrial Subsequente",
       "turmaIds": [
-        "t94"
+        "t91",
+        "t92"
       ]
     },
     {
       "id": "deea-6144-engenharia-de-controle-e-automacao",
       "nome": "DEEA 6144 Engenharia de Controle e Automação",
       "turmaIds": [
+        "t58",
+        "t59",
+        "t60",
         "t61",
         "t62",
         "t63",
         "t64",
         "t65",
-        "t66",
         "t67",
-        "t68",
-        "t70",
-        "t71"
+        "t68"
       ]
     },
     {
       "id": "deea-6144-engenharia-de-controle-e-automacao-optativas",
       "nome": "DEEA 6144 Engenharia de Controle e Automação - OPTATIVAS",
       "turmaIds": [
-        "t72"
+        "t69"
       ]
     },
     {
       "id": "deea-6144-engenharia-de-controle-e-automacao-matriz-velha",
       "nome": "DEEA 6144 Engenharia de Controle e Automação (Matriz Velha)",
       "turmaIds": [
-        "t69"
+        "t66"
       ]
     },
     {
       "id": "deea-6531-eletrotecnica-integrado-a",
       "nome": "DEEA 6531 Eletrotécnica Integrado A",
       "turmaIds": [
-        "t73",
-        "t75",
-        "t77"
+        "t70",
+        "t72",
+        "t74"
       ]
     },
     {
       "id": "deea-6531-eletrotecnica-integrado-b",
       "nome": "DEEA 6531 Eletrotécnica Integrado B",
       "turmaIds": [
-        "t74",
-        "t76",
-        "t78"
+        "t73",
+        "t75"
       ]
     },
     {
       "id": "deea-6533-eletrotecnica-subsequente",
       "nome": "DEEA 6533 Eletrotécnica Subsequente",
       "turmaIds": [
-        "t79",
-        "t81"
+        "t76",
+        "t77"
       ]
     },
     {
       "id": "deea-6533-eletrotenica-subsequente",
       "nome": "DEEA 6533 Eletroténica Subsequente",
       "turmaIds": [
-        "t82"
+        "t79"
       ]
     },
     {
       "id": "deea-6631-eletronica-int",
       "nome": "DEEA 6631 Eletrônica Int.",
       "turmaIds": [
+        "t80",
+        "t82",
         "t83",
         "t84",
-        "t85",
-        "t86",
-        "t87",
-        "t88"
+        "t85"
       ]
     },
     {
       "id": "deea-6633-eletronica-subsquente",
       "nome": "DEEA 6633 Eletrônica Subsquente",
       "turmaIds": [
-        "t91"
+        "t88"
+      ]
+    },
+    {
+      "id": "deea-7777-mecatronica-integrado-a",
+      "nome": "DEEA 7777 Mecatrônica Integrado A",
+      "turmaIds": [
+        "t89"
+      ]
+    },
+    {
+      "id": "deea-7777-mecatronica-integrado-b",
+      "nome": "DEEA 7777 Mecatrônica Integrado B",
+      "turmaIds": [
+        "t90"
       ]
     },
     {
       "id": "deea-energife-1",
       "nome": "DEEA EnergIFE 1",
       "turmaIds": [
-        "t95"
+        "t96"
+      ]
+    },
+    {
+      "id": "deea-energife-2",
+      "nome": "DEEA EnergIFE 2",
+      "turmaIds": [
+        "t97"
       ]
     },
     {
@@ -252,156 +219,80 @@
         "t-523",
         "t100",
         "t101",
-        "t106",
-        "t97",
+        "t102",
+        "t107",
         "t98",
         "t99"
       ]
     },
     {
-      "id": "deea-tec-aut-ind",
-      "nome": "DEEA Tec. Aut. Ind.",
+      "id": "dgh-concomitante-liceu-administracao",
+      "nome": "DGH - Concomitante Liceu Administração",
       "turmaIds": [
-        "t109"
-      ]
-    },
-    {
-      "id": "dgh-001-even-concom",
-      "nome": "DGH 001 Even. Concom.",
-      "turmaIds": [
-        "t111"
+        "t134"
       ]
     },
     {
       "id": "dgh-013211-hospedagem-subsequente",
-      "nome": "DGH 013211 HOSPEDAGEM Subsequente",
+      "nome": "DGH 013211 - Hospedagem Subsequente",
       "turmaIds": [
-        "t135"
+        "t132",
+        "t133"
       ]
     },
     {
       "id": "dgh-7243-tur-bach",
       "nome": "DGH 7243 Tur. Bach.",
       "turmaIds": [
-        "t112",
-        "t113",
-        "t114",
-        "t115"
+        "t110",
+        "t111",
+        "t112"
       ]
     },
     {
       "id": "dgh-7531-even-integ",
       "nome": "DGH 7531 Even. Integ.",
       "turmaIds": [
+        "t114",
+        "t115",
+        "t116",
         "t117",
         "t118",
-        "t119",
-        "t120",
-        "t121",
-        "t122"
+        "t119"
       ]
     },
     {
       "id": "dgh-7631-secr-integ",
       "nome": "DGH 7631 Secr. Integ.",
       "turmaIds": [
+        "t120",
+        "t121",
+        "t122",
         "t123",
         "t124",
-        "t125",
-        "t126",
-        "t127",
-        "t128"
+        "t125"
       ]
     },
     {
       "id": "dgh-7643-secr-bach",
       "nome": "DGH 7643 Secr. Bach.",
       "turmaIds": [
+        "t126",
+        "t127",
+        "t128",
         "t129",
         "t130",
-        "t131",
-        "t132",
-        "t133",
-        "t134"
-      ]
-    },
-    {
-      "id": "dinfra-pronatec",
-      "nome": "DINFRA - PRONATEC",
-      "turmaIds": [
-        "t198"
-      ]
-    },
-    {
-      "id": "dinfra-0140063-a-eng-civil",
-      "nome": "DINFRA 0140063 A Eng. Civil",
-      "turmaIds": [
-        "t183"
-      ]
-    },
-    {
-      "id": "dinfra-0140063-b-eng-civil",
-      "nome": "DINFRA 0140063 B Eng. Civil",
-      "turmaIds": [
-        "t184"
+        "t131"
       ]
     },
     {
       "id": "dinfra-0140063-eng-civil",
       "nome": "DINFRA 0140063 Eng. Civil",
       "turmaIds": [
-        "t185",
-        "t186",
-        "t187",
-        "t188",
-        "t189",
-        "t190",
-        "t191"
-      ]
-    },
-    {
-      "id": "dinfra-10133113-edific-subs",
-      "nome": "DINFRA 10133113 Edific. Subs.",
-      "turmaIds": [
-        "t192"
-      ]
-    },
-    {
-      "id": "dinfra-1031-dependencias-edificacoes",
-      "nome": "DINFRA 1031 Dependências Edificações",
-      "turmaIds": [
-        "t146"
-      ]
-    },
-    {
-      "id": "dinfra-1031-edific-integ",
-      "nome": "DINFRA 1031 Edific. Integ.",
-      "turmaIds": [
-        "t138",
-        "t139",
-        "t140",
-        "t141",
-        "t142",
-        "t143",
-        "t144",
-        "t145"
-      ]
-    },
-    {
-      "id": "dinfra-1041-tecnol-const-edif",
-      "nome": "DINFRA 1041 Tecnol. Const. Edif.",
-      "turmaIds": [
-        "t153"
-      ]
-    },
-    {
-      "id": "dinfra-2631-agrim-integ",
-      "nome": "DINFRA 2631 Agrim. Integ.",
-      "turmaIds": [
-        "t155",
-        "t156",
+        "t157",
         "t158",
         "t159",
+        "t160",
         "t161",
         "t162",
         "t163",
@@ -409,105 +300,129 @@
       ]
     },
     {
-      "id": "dinfra-2631-dependencia-agrim-integ",
-      "nome": "DINFRA 2631 Dependencia Agrim. Integ.",
+      "id": "dinfra-0140063-eng-civil-eletivas",
+      "nome": "DINFRA 0140063 Eng. Civil - Eletivas",
       "turmaIds": [
-        "t157"
+        "t156"
+      ]
+    },
+    {
+      "id": "dinfra-10133113-edific-subs",
+      "nome": "DINFRA 10133113 Edific. Subs.",
+      "turmaIds": [
+        "t165",
+        "t166"
+      ]
+    },
+    {
+      "id": "dinfra-1031-edific-integ",
+      "nome": "DINFRA 1031 Edific. Integ.",
+      "turmaIds": [
+        "t135",
+        "t136",
+        "t137",
+        "t138",
+        "t139",
+        "t140"
+      ]
+    },
+    {
+      "id": "dinfra-2631-agrim-integ",
+      "nome": "DINFRA 2631 Agrim. Integ.",
+      "turmaIds": [
+        "t141",
+        "t142",
+        "t143",
+        "t144",
+        "t145",
+        "t146"
       ]
     },
     {
       "id": "dinfra-2633-agrim-subs",
       "nome": "DINFRA 2633 Agrim. Subs.",
       "turmaIds": [
-        "t165"
+        "t147",
+        "t148"
       ]
     },
     {
       "id": "dinfra-2641-tecnol-geop",
-      "nome": "DINFRA 2641 Tecnol. Geop",
+      "nome": "DINFRA 2641 Tecnol. Geop.",
       "turmaIds": [
-        "t169",
-        "t172",
-        "t174"
+        "t150",
+        "t151"
       ]
     },
     {
       "id": "dinfra-2841-tecnol-cont-obr",
       "nome": "DINFRA 2841 Tecnol. Cont. Obr.",
       "turmaIds": [
-        "t178",
-        "t179",
-        "t181"
-      ]
-    },
-    {
-      "id": "monitoria-matematica-1-ano-agrimensura",
-      "nome": "Monitoria - matemática - 1 ano - agrimensura",
-      "turmaIds": [
-        "t200"
+        "t153",
+        "t155"
       ]
     },
     {
       "id": "mulheres-mil-1",
       "nome": "Mulheres Mil 1",
       "turmaIds": [
-        "t201"
+        "t168"
       ]
     },
     {
       "id": "mulheres-mil-2",
       "nome": "Mulheres Mil 2",
       "turmaIds": [
-        "t202"
+        "t169"
       ]
     },
     {
       "id": "mulheres-mil-3",
       "nome": "Mulheres Mil 3",
       "turmaIds": [
-        "t203"
+        "t170"
       ]
     },
     {
       "id": "partiu-if-1",
       "nome": "Partiu IF 1",
       "turmaIds": [
-        "t204"
+        "t171"
       ]
     },
     {
       "id": "partiu-if-2",
       "nome": "Partiu IF 2",
       "turmaIds": [
-        "t205"
+        "t172"
       ]
     },
     {
       "id": "ppgen-mestrado-disciplinas-01",
       "nome": "PPGEn - Mestrado - Disciplinas 01",
       "turmaIds": [
-        "t206"
+        "t173"
       ]
     },
     {
       "id": "profept-mestrado-01",
       "nome": "ProfEPT - Mestrado - 01",
       "turmaIds": [
-        "t209"
+        "t176"
       ]
     },
     {
       "id": "profept-mestrado-02",
       "nome": "ProfEPT - Mestrado - 02",
       "turmaIds": [
-        "t210"
+        "t177"
       ]
     },
     {
       "id": "profept-mestrado-03",
       "nome": "ProfEPT - Mestrado - 03",
       "turmaIds": [
-        "t211"
+        "t178"
       ]
     },
     {
@@ -516,29 +431,8 @@
       "turmaIds": [
         "t-524"
       ]
-    },
-    {
-      "id": "profept-mestrado-05",
-      "nome": "ProfEPT - Mestrado - 05",
-      "turmaIds": [
-        "t-525"
-      ]
-    },
-    {
-      "id": "profept-mestrado-06",
-      "nome": "ProfEPT - Mestrado - 06",
-      "turmaIds": [
-        "t-517"
-      ]
-    },
-    {
-      "id": "pronatec-empreender",
-      "nome": "Pronatec/Empreender",
-      "turmaIds": [
-        "t215"
-      ]
     }
   ],
-  "generatedAt": "2026-07-10T12:51:58.929Z",
+  "generatedAt": "2026-12-13T16:01:26.207Z",
   "schemaVersion": 1
 }
