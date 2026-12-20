@@ -1,121 +1,62 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-129",
-        "professor": "Walterley Moura",
-        "sala": "DEEA E016",
-        "slot": 10
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-685",
+        "professor": "Carlos Henrique",
+        "sala": "DEEA E102 Lab. Eletrônica",
+        "slot": 12
       },
       {
-        "diaSemana": 2,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-129",
-        "professor": "Walterley Moura",
-        "sala": "DEEA E016",
-        "slot": 6
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-234",
-        "professor": "Marcos Vinicius",
-        "slot": 8
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-513",
-        "professor": "Paulo Lenço",
-        "sala": "B-216",
-        "slot": 10
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-56",
-        "professor": "Edilson Silva",
-        "sala": "DEEA E208 Lab. Automação Industrial",
-        "slot": 6
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-56",
-        "professor": "Edilson Silva",
-        "sala": "DEEA E208 Lab. Automação Industrial",
-        "slot": 8
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-579",
-        "professor": "Fabiano Pádua",
-        "sala": "DEEA E208 Lab. Automação Industrial",
-        "slot": 10
-      },
-      {
-        "diaSemana": 4,
+        "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*1248",
-        "professor": "Prof. Substituto ADM 1",
-        "sala": "B-124",
+        "materiaId": "-685",
+        "professor": "Carlos Henrique",
+        "sala": "DEEA E102 Lab. Eletrônica",
         "slot": 14
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-367",
+        "professor": "Juliana Antunes",
+        "sala": "DCOM",
+        "slot": 10
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "15:15",
+        "horaInicio": "13:45",
+        "materiaId": "-367",
+        "professor": "Juliana Antunes",
+        "sala": "DCOM",
+        "slot": 7
       }
     ],
-    "cursoId": "deea-6144-engenharia-de-controle-e-automacao",
+    "cursoId": "deea-6144-engenharia-de-controle-e-automacao-matriz-velha",
     "id": "t65",
     "materias": [
       {
-        "id": "-56",
-        "nome": "Automação Eletropneumática",
-        "nomeCurto": "AE",
+        "id": "-367",
+        "nome": "Inteligência Artificial",
+        "nomeCurto": "Intel. Artificial",
         "semestre": 8
       },
       {
-        "id": "-129",
-        "nome": "Controle de Sistemas Contínuos II",
-        "nomeCurto": "Controle II",
-        "semestre": 8
-      },
-      {
-        "id": "-234",
-        "nome": "Ética Profissional",
-        "nomeCurto": "ÉP",
-        "semestre": 8
-      },
-      {
-        "id": "-513",
-        "nome": "Processo de Fabricação Metal-mecânica",
-        "nomeCurto": "PdFM",
-        "semestre": 8
-      },
-      {
-        "id": "-579",
-        "nome": "Redes Industriais",
-        "nomeCurto": "RI",
-        "semestre": 8
-      },
-      {
-        "id": "*1248",
-        "nome": "Teoria das Organizações",
-        "nomeCurto": "TeoriaOrg.",
+        "id": "-685",
+        "nome": "Tecnologia de Comando Numérico",
+        "nomeCurto": "TdCN",
         "semestre": 8
       }
     ],
-    "nome": "DEEA 6144.8I Engenharia de Controle e Automação",
+    "nome": "DEEA 6144.8I Engenharia de Controle e Automação (Matriz Velha)",
     "semestre": 8
   }
 }

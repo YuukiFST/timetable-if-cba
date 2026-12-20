@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,9 +7,9 @@
         "diaSemana": 0,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-287",
-        "professor": "Roger Bartlo",
-        "sala": "B-204",
+        "materiaId": "-69",
+        "professor": "Liandra Cristine",
+        "sala": "B-205",
         "slot": 0
       },
       {
@@ -17,98 +17,106 @@
         "horaFim": "10:20",
         "horaInicio": "08:30",
         "materiaId": "-179",
-        "professor": "Edézio",
-        "sala": "DEEA B018 Lab. Redes Elétricas",
+        "professor": "Sebastião G da Silva",
         "slot": 2
       },
       {
         "diaSemana": 0,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-69",
-        "professor": "Liandra Cristine",
-        "sala": "B-204",
+        "materiaId": "-402",
+        "professor": "Soila Canam",
+        "sala": "B-205",
         "slot": 4
       },
       {
         "diaSemana": 1,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-258",
-        "professor": "William Jesus",
-        "sala": "DEEA E007 Lab. Física",
+        "materiaId": "-287",
+        "professor": "Roger Bartlo",
+        "sala": "B-205",
         "slot": 0
       },
       {
         "diaSemana": 1,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-331",
-        "professor": "Substituto HISTÓRIA",
-        "sala": "B-203",
+        "materiaId": "-571",
+        "professor": "Cláudia Nehme",
+        "sala": "B-205",
         "slot": 2
       },
       {
         "diaSemana": 1,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-571",
-        "professor": "Cláudia Nehme",
-        "sala": "B-201",
+        "materiaId": "-258",
+        "professor": "William Jesus",
+        "sala": "B-205",
         "slot": 4
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "15:15",
+        "horaInicio": "13:00",
+        "materiaId": "*99",
+        "professor": "Rafael Máximo",
+        "sala": "DEEA E201 Lab. Automação Predial",
+        "slot": 6
       },
       {
         "diaSemana": 2,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-437",
-        "professor": "Castelino Silva",
-        "sala": "B-204",
+        "materiaId": "-650",
+        "professor": "Marlene Renck",
+        "sala": "B-201",
         "slot": 0
       },
       {
         "diaSemana": 2,
         "horaFim": "09:15",
         "horaInicio": "08:30",
-        "materiaId": "-437",
-        "professor": "Castelino Silva",
-        "sala": "B-204",
+        "materiaId": "-402",
+        "professor": "Soila Canam",
+        "sala": "B-201",
         "slot": 2
       },
       {
         "diaSemana": 2,
-        "horaFim": "11:05",
+        "horaFim": "10:20",
         "horaInicio": "09:35",
-        "materiaId": "-402",
-        "professor": "Soila Canam",
-        "sala": "B-209",
+        "materiaId": "-437",
+        "professor": "Castelino Silva",
+        "sala": "B-201",
         "slot": 3
       },
       {
         "diaSemana": 2,
         "horaFim": "11:50",
-        "horaInicio": "11:05",
-        "materiaId": "-402",
-        "professor": "Soila Canam",
-        "sala": "B-204",
-        "slot": 5
+        "horaInicio": "10:20",
+        "materiaId": "-437",
+        "professor": "Castelino Silva",
+        "sala": "B-201",
+        "slot": 4
       },
       {
         "diaSemana": 3,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "*1058",
-        "professor": "José Martins",
-        "sala": "DEEA E118 Lab. Eletrônica",
+        "materiaId": "-331",
+        "professor": "Substituto HISTÓRIA",
+        "sala": "B-205",
         "slot": 0
       },
       {
         "diaSemana": 3,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "*725",
-        "professor": "Lucinéia Santos",
-        "sala": "B-202",
+        "materiaId": "*1058",
+        "professor": "Marco Castro",
+        "sala": "DEEA E118 Lab. Eletrônica",
         "slot": 2
       },
       {
@@ -117,34 +125,34 @@
         "horaInicio": "10:20",
         "materiaId": "*904",
         "professor": "Palmiro Rodrigues",
-        "sala": "B-204",
+        "sala": "DEEA E113 Lab. Informatica",
         "slot": 4
       },
       {
         "diaSemana": 4,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "*1035",
-        "professor": "Paulo Morais",
-        "sala": "DEEA E014 Lab. Inst. Elétricas",
+        "materiaId": "*1082",
+        "professor": "Palmiro Rodrigues",
+        "sala": "B-205",
         "slot": 0
       },
       {
         "diaSemana": 4,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "*1082",
-        "professor": "Palmiro Rodrigues",
-        "sala": "B-204",
+        "materiaId": "*725",
+        "professor": "Lucinéia Santos",
+        "sala": "B-205",
         "slot": 2
       },
       {
         "diaSemana": 4,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-650",
-        "professor": "Marlene Renck",
-        "sala": "B-203",
+        "materiaId": "*1035",
+        "professor": "Palmiro Rodrigues",
+        "sala": "B-205",
         "slot": 4
       },
       {
@@ -152,21 +160,12 @@
         "horaFim": "15:15",
         "horaInicio": "13:00",
         "materiaId": "*99",
-        "professor": "Marcelo Arruda",
-        "sala": "DEEA E204 Lab. CLP Avançado",
-        "slot": 6
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "15:15",
-        "horaInicio": "13:00",
-        "materiaId": "*99",
-        "professor": "Prof. Substituto DEEA",
+        "professor": "Paulo Morais",
         "sala": "DEEA E201 Lab. Automação Predial",
         "slot": 6
       }
     ],
-    "cursoId": "deea-6531-eletrotecnica-integrado-a",
+    "cursoId": "deea-6531-eletrotecnica-integrado-b",
     "id": "t74",
     "materias": [
       {
@@ -260,7 +259,7 @@
         "semestre": 3
       }
     ],
-    "nome": "DEEA 6531.3A Eletrotécnica Integrado A",
+    "nome": "DEEA 6531.3B Eletrotécnica Integrado B",
     "semestre": 3
   }
 }

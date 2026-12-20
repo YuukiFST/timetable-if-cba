@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 3,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-201",
-        "professor": "Edelson Duarte",
-        "sala": "B-007",
-        "slot": 10
+        "diaSemana": 4,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "*155",
+        "professor": "Roney Pinhoratti",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
+        "slot": 6
       },
       {
         "diaSemana": 4,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-201",
-        "professor": "Edelson Duarte",
-        "sala": "B-106",
+        "materiaId": "*155",
+        "professor": "Roney Pinhoratti",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
         "slot": 8
       }
     ],
@@ -26,13 +26,13 @@
     "id": "t59",
     "materias": [
       {
-        "id": "-201",
-        "nome": "Eletrônica Digital",
-        "nomeCurto": "Eletrônica Digital",
-        "semestre": 2
+        "id": "*155",
+        "nome": "Circuitos Elétricos I",
+        "nomeCurto": "CE-I",
+        "semestre": 3
       }
     ],
-    "nome": "DEEA 6144.2 Engenharia de Controle e Automação",
-    "semestre": 2
+    "nome": "DEEA 6144.3 Engenharia de Controle e Automação",
+    "semestre": 3
   }
 }

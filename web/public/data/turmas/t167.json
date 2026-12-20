@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-12-20T11:40:41.145Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "17:05",
+        "materiaId": "*850",
+        "slot": 11
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "17:05",
+        "materiaId": "*850",
+        "slot": 11
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*850",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "17:05",
+        "materiaId": "*850",
+        "slot": 11
+      }
+    ],
+    "cursoId": "mulheres-mil-1",
+    "id": "t167",
+    "materias": [
+      {
+        "id": "*850",
+        "nome": "Mulheres Mil 1",
+        "nomeCurto": "Mulheres Mil 1"
+      }
+    ],
+    "nome": "Mulheres Mil 1"
+  }
+}

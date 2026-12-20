@@ -1,0 +1,146 @@
+{
+  "generatedAt": "2026-12-20T11:40:41.145Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 0,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*129",
+        "professor": "Jefferson Bento",
+        "sala": "B-108",
+        "slot": 8
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*296",
+        "professor": "Paulo Lenço",
+        "sala": "B-110",
+        "slot": 10
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-167",
+        "professor": "Fabricio Moraes",
+        "sala": "B-211",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "*503",
+        "professor": "Lia Costa",
+        "sala": "B-007",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-22",
+        "professor": "Pedro Clarindo",
+        "sala": "B-205",
+        "slot": 8
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-22",
+        "professor": "Pedro Clarindo",
+        "sala": "DCOM",
+        "slot": 10
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "15:15",
+        "horaInicio": "13:45",
+        "materiaId": "*1068",
+        "professor": "Cláudia Nehme",
+        "sala": "B-007",
+        "slot": 7
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:05",
+        "horaInicio": "15:35",
+        "materiaId": "*503",
+        "professor": "Lia Costa",
+        "sala": "B-105",
+        "slot": 9
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*671",
+        "professor": "Valtemir Nascimento",
+        "sala": "DCOM",
+        "slot": 8
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*129",
+        "professor": "Jefferson Bento",
+        "sala": "B-003",
+        "slot": 10
+      }
+    ],
+    "cursoId": "dcom-7844-engenh-comput",
+    "id": "t44",
+    "materias": [
+      {
+        "id": "-22",
+        "nome": "Algoritmos I",
+        "nomeCurto": "AI",
+        "semestre": 1
+      },
+      {
+        "id": "*129",
+        "nome": "Calculo Vetorial e Geometria Analítica",
+        "nomeCurto": "Cal. VGA",
+        "semestre": 1
+      },
+      {
+        "id": "*296",
+        "nome": "Desenho Técnico em Ambiente Computacional",
+        "nomeCurto": "DTeAC",
+        "semestre": 1
+      },
+      {
+        "id": "-167",
+        "nome": "Economia ",
+        "nomeCurto": "ECON",
+        "semestre": 1
+      },
+      {
+        "id": "*503",
+        "nome": "Fundamentos da Matemática",
+        "nomeCurto": "FdM",
+        "semestre": 1
+      },
+      {
+        "id": "*671",
+        "nome": "Introdução à Engenharia da Computação",
+        "nomeCurto": "IàEdC",
+        "semestre": 1
+      },
+      {
+        "id": "*1068",
+        "nome": "Química Geral e Ciência dos Materiais",
+        "nomeCurto": "QGeCdM",
+        "semestre": 1
+      }
+    ],
+    "nome": "DCOM 7844.1 Engenh. Comput.",
+    "semestre": 1
+  }
+}

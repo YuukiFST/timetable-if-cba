@@ -1,95 +1,62 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 0,
+        "diaSemana": 1,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-561",
-        "professor": "Marco Castro",
-        "sala": "DEEA E105 Lab. Informática",
+        "materiaId": "*716",
+        "professor": "João Filho",
+        "sala": "B-201",
         "slot": 8
       },
       {
-        "diaSemana": 0,
+        "diaSemana": 1,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-561",
-        "professor": "Marco Castro",
-        "sala": "DEEA E105 Lab. Informática",
+        "materiaId": "*716",
+        "professor": "João Filho",
+        "sala": "B-201",
         "slot": 10
       },
       {
-        "diaSemana": 0,
+        "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*1200",
-        "professor": "Edilson Silva",
-        "sala": "DEEA E103 Lab. Microcontroladores",
+        "materiaId": "-638",
+        "professor": "Prof substituto DEEA 1",
+        "sala": "DCOM",
         "slot": 12
       },
       {
-        "diaSemana": 0,
+        "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*1200",
-        "professor": "Edilson Silva",
-        "sala": "DEEA E103 Lab. Microcontroladores",
+        "materiaId": "-638",
+        "professor": "Prof substituto DEEA 1",
+        "sala": "DCOM",
         "slot": 14
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-55",
-        "professor": "Edilson Silva",
-        "sala": "DEEA E208 Lab. Automação Industrial",
-        "slot": 6
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-55",
-        "professor": "Edilson Silva",
-        "sala": "DEEA E208 Lab. Automação Industrial",
-        "slot": 8
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*1200",
-        "professor": "Edilson Silva",
-        "sala": "DEEA E105 Lab. Informática",
-        "slot": 10
       }
     ],
-    "cursoId": "deea-6144-engenharia-de-controle-e-automacao",
+    "cursoId": "deea-6144-engenharia-de-controle-e-automacao-optativas",
     "id": "t68",
     "materias": [
       {
-        "id": "-55",
-        "nome": "Automação e Supervisão de Processos II",
-        "nomeCurto": "Aut.Sup.Processos II",
-        "semestre": 10
+        "id": "*716",
+        "nome": "Lingua Estrangeira",
+        "nomeCurto": "Lingua Estr.",
+        "semestre": 11
       },
       {
-        "id": "-561",
-        "nome": "Qualidade e Eficiência da Energia",
-        "nomeCurto": "QeEdE",
-        "semestre": 10
-      },
-      {
-        "id": "*1200",
-        "nome": "TCC I",
-        "nomeCurto": "T",
-        "semestre": 10
+        "id": "-638",
+        "nome": "Sistemas Embarcados",
+        "nomeCurto": "Sist. Embarcados",
+        "semestre": 11
       }
     ],
-    "nome": "DEEA 6144.10I Engenharia de Controle e Automação",
-    "semestre": 10
+    "nome": "DEEA 6144.11 Engenharia de Controle e Automação - OPTATIVAS",
+    "semestre": 11
   }
 }

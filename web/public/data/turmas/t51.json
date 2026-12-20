@@ -1,149 +1,97 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-460",
-        "professor": "Alberto Mascarenhas",
-        "sala": "DCOM",
-        "slot": 8
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-460",
-        "professor": "Alberto Mascarenhas",
-        "sala": "B-004",
-        "slot": 10
-      },
-      {
-        "diaSemana": 1,
+        "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-198",
-        "professor": "Prof. Substituto DEEA",
-        "sala": "B-002",
+        "materiaId": "-379",
+        "professor": "Jenniffer Santos",
         "slot": 12
       },
       {
-        "diaSemana": 1,
+        "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-198",
-        "professor": "Prof. Substituto DEEA",
-        "sala": "B-004",
+        "materiaId": "*1248",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "B-204",
         "slot": 14
       },
       {
         "diaSemana": 2,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-128",
-        "professor": "Alberto Mascarenhas",
-        "sala": "DEEA E113 Lab. Informatica",
+        "materiaId": "*1016",
+        "professor": "Ruy Oliveira",
+        "sala": "DCOM",
         "slot": 6
       },
       {
         "diaSemana": 2,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-128",
-        "professor": "Alberto Mascarenhas",
-        "sala": "DEEA E113 Lab. Informatica",
+        "materiaId": "*1016",
+        "professor": "Ruy Oliveira",
+        "sala": "DCOM",
         "slot": 8
       },
       {
         "diaSemana": 2,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "*1120",
-        "professor": "Ruy Oliveira",
-        "sala": "DCOM",
+        "materiaId": "-512",
+        "professor": "Walterley Moura",
+        "sala": "B-002",
         "slot": 10
       },
       {
-        "diaSemana": 3,
-        "horaFim": "15:15",
-        "horaInicio": "13:00",
-        "materiaId": "*464",
-        "professor": "Pedro Clarindo",
-        "sala": "B-004",
-        "slot": 6
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "17:50",
-        "horaInicio": "15:35",
-        "materiaId": "*464",
-        "professor": "Pedro Clarindo",
-        "sala": "DCOM",
-        "slot": 9
-      },
-      {
         "diaSemana": 4,
-        "horaFim": "15:15",
-        "horaInicio": "13:45",
-        "materiaId": "*827",
-        "professor": "Orlando Júnior",
-        "sala": "DCOM",
-        "slot": 7
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "17:05",
-        "horaInicio": "15:35",
-        "materiaId": "*827",
-        "professor": "Orlando Júnior",
-        "sala": "DCOM",
-        "slot": 9
+        "horaFim": "11:05",
+        "horaInicio": "09:35",
+        "materiaId": "*1200",
+        "professor": "Monica Crispim",
+        "sala": "B-101",
+        "slot": 3
       }
     ],
     "cursoId": "dcom-7844-engenh-comput",
     "id": "t51",
     "materias": [
       {
-        "id": "-128",
-        "nome": "Controle de Sistemas Contínuos I",
-        "nomeCurto": "Controle i",
-        "semestre": 7
+        "id": "-379",
+        "nome": "LIBRAS",
+        "nomeCurto": "L",
+        "semestre": 8
       },
       {
-        "id": "-198",
-        "nome": "Eletrônica Analógica II",
-        "nomeCurto": "EA II",
-        "semestre": 7
+        "id": "-512",
+        "nome": "Processamento Digital de Sinais",
+        "nomeCurto": "PDdS",
+        "semestre": 8
       },
       {
-        "id": "*464",
-        "nome": "Extensão II",
-        "nomeCurto": "EII",
-        "semestre": 7
+        "id": "*1016",
+        "nome": "Projeto de Sistemas Inteligentes",
+        "nomeCurto": "PdSI",
+        "semestre": 8
       },
       {
-        "id": "-460",
-        "nome": "Microcontroladores",
-        "nomeCurto": "Microcontroladores",
-        "semestre": 7
+        "id": "*1200",
+        "nome": "TCC I",
+        "nomeCurto": "T",
+        "semestre": 8
       },
       {
-        "id": "*827",
-        "nome": "Mineração de Dados",
-        "nomeCurto": "MdD",
-        "semestre": 7
-      },
-      {
-        "id": "*1120",
-        "nome": "Segurança de Sistemas de Computação",
-        "nomeCurto": "SdSdC",
-        "semestre": 7
+        "id": "*1248",
+        "nome": "Teoria das Organizações",
+        "nomeCurto": "TeoriaOrg.",
+        "semestre": 8
       }
     ],
-    "nome": "DCOM 7844.7 Engenh. Comput.",
-    "semestre": 7
+    "nome": "DCOM 7844.8 Engenh. Comput.",
+    "semestre": 8
   }
 }

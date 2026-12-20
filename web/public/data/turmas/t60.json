@@ -1,38 +1,131 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 4,
+        "diaSemana": 0,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "*155",
-        "professor": "Prof Subs DEEA 2",
+        "materiaId": "*684",
+        "professor": "Ronan Martins",
         "sala": "DEEA E107 Lab. Circuitos Elétricos",
         "slot": 6
       },
       {
-        "diaSemana": 4,
+        "diaSemana": 1,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-79",
+        "professor": "Willian Pereira",
+        "sala": "B-106",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "*155",
-        "professor": "Prof Subs DEEA 2",
+        "materiaId": "*296",
+        "professor": "Armindo Neto",
+        "sala": "DEEA E114 Lab. Informatica",
+        "slot": 8
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*296",
+        "professor": "Armindo Neto",
+        "sala": "DEEA E114 Lab. Informatica",
+        "slot": 10
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-453",
+        "professor": "Carlos Henrique",
+        "sala": "B-104",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "*156",
+        "professor": "Ronan Martins",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
+        "slot": 6
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*156",
+        "professor": "Ronan Martins",
         "sala": "DEEA E107 Lab. Circuitos Elétricos",
         "slot": 8
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-79",
+        "professor": "Willian Pereira",
+        "sala": "B-210",
+        "slot": 10
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-508",
+        "professor": "Luis Paoli",
+        "sala": "B-207",
+        "slot": 12
       }
     ],
     "cursoId": "deea-6144-engenharia-de-controle-e-automacao",
     "id": "t60",
     "materias": [
       {
-        "id": "*155",
-        "nome": "Circuitos Elétricos I",
-        "nomeCurto": "CE-I",
-        "semestre": 3
+        "id": "-79",
+        "nome": "Cálculo Diferencial e Integral IV",
+        "nomeCurto": "Cálculo IV",
+        "semestre": 4
+      },
+      {
+        "id": "*156",
+        "nome": "Circuitos Elétricos II",
+        "nomeCurto": "CE-II",
+        "semestre": 4
+      },
+      {
+        "id": "*296",
+        "nome": "Desenho Técnico em Ambiente Computacional",
+        "nomeCurto": "DTeAC",
+        "semestre": 4
+      },
+      {
+        "id": "*684",
+        "nome": "Laboratório de Circuitos Elétricos II",
+        "nomeCurto": "Lab.C.Eletr.II",
+        "semestre": 4
+      },
+      {
+        "id": "-453",
+        "nome": "Mecânica Geral",
+        "nomeCurto": "Mec.Geral",
+        "semestre": 4
+      },
+      {
+        "id": "-508",
+        "nome": "Probabilidade e Estatística",
+        "nomeCurto": "Probabilidade e Estatística",
+        "semestre": 4
       }
     ],
-    "nome": "DEEA 6144.3 Engenharia de Controle e Automação",
-    "semestre": 3
+    "nome": "DEEA 6144.4 Engenharia de Controle e Automação",
+    "semestre": 4
   }
 }

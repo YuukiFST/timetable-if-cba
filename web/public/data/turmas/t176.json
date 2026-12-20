@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,20 +7,20 @@
         "diaSemana": 4,
         "horaFim": "16:20",
         "horaInicio": "13:00",
-        "materiaId": "*109",
-        "professor": "Lúcio Vidal, Leonam Silva",
+        "materiaId": "-456",
+        "professor": "José Vinicius, Jefferson Bento",
         "slot": 6
       }
     ],
-    "cursoId": "profept-mestrado-01",
+    "cursoId": "profept-mestrado-02",
     "id": "t176",
     "materias": [
       {
-        "id": "*109",
-        "nome": "Bases Conceituais da EPT",
-        "nomeCurto": "BCdE"
+        "id": "-456",
+        "nome": "Metodologia de Pesquisa",
+        "nomeCurto": "Metod de P."
       }
     ],
-    "nome": "ProfEPT - Mestrado - 01"
+    "nome": "ProfEPT - Mestrado - 02"
   }
 }

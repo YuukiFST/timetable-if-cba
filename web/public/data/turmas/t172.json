@@ -1,53 +1,26 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 0,
-        "horaFim": "17:05",
-        "horaInicio": "13:00",
-        "materiaId": "*890",
-        "slot": 6
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "22:25",
-        "horaInicio": "17:05",
-        "materiaId": "*890",
-        "slot": 11
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:05",
-        "horaInicio": "13:00",
-        "materiaId": "*890",
-        "slot": 6
-      },
-      {
         "diaSemana": 4,
-        "horaFim": "17:05",
-        "horaInicio": "13:00",
-        "materiaId": "*890",
-        "slot": 6
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "22:25",
-        "horaInicio": "17:05",
-        "materiaId": "*890",
-        "slot": 11
+        "horaFim": "10:20",
+        "horaInicio": "09:35",
+        "materiaId": "*1132",
+        "professor": "Epaminondas",
+        "slot": 3
       }
     ],
-    "cursoId": "partiu-if-2",
+    "cursoId": "ppgen-mestrado-disciplinas-01",
     "id": "t172",
     "materias": [
       {
-        "id": "*890",
-        "nome": "Partiu IF 2",
-        "nomeCurto": "Partiu IF 2"
+        "id": "*1132",
+        "nome": "Seminário de Pesquisa",
+        "nomeCurto": "SdP"
       }
     ],
-    "nome": "Partiu IF 2"
+    "nome": "PPGEn - Mestrado - Disciplinas 01"
   }
 }

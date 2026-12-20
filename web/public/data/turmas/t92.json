@@ -1,155 +1,26 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 0,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-460",
-        "professor": "Ernany Silva",
-        "sala": "B-104",
-        "slot": 12
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-460",
-        "professor": "Ernany Silva",
-        "sala": "B-124",
-        "slot": 14
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*6",
-        "professor": "Matheus Silveira",
-        "sala": "B-104",
-        "slot": 12
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*6",
-        "professor": "Matheus Silveira",
-        "sala": "B-104",
-        "slot": 14
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-365",
-        "professor": "Robson Pereira",
-        "sala": "B-105",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-365",
-        "professor": "Robson Pereira",
-        "sala": "B-105",
-        "slot": 14
-      },
-      {
         "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-421",
-        "professor": "Rupert Pereira",
-        "sala": "B-105",
-        "slot": 12
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*100",
-        "professor": "Rafael Máximo",
-        "sala": "B-203",
-        "slot": 12
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*100",
-        "professor": "Rafael Máximo",
-        "sala": "B-105",
-        "slot": 14
-      },
-      {
-        "diaSemana": 5,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
-        "materiaId": "-59",
-        "professor": "Elzio Metello",
-        "sala": "B-220",
-        "slot": 2
-      },
-      {
-        "diaSemana": 5,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
-        "materiaId": "-601",
-        "professor": "Valentino Corrêa",
-        "sala": "B-220",
-        "slot": 4
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-755",
+        "professor": "José Cândido",
+        "slot": 8
       }
     ],
-    "cursoId": "deea-1013225-automacao-industrial-subsequente",
+    "cursoId": "deea-atendimento-ao-aluno",
     "id": "t92",
     "materias": [
       {
-        "id": "*6",
-        "nome": "Acionamentos Elétricos I",
-        "nomeCurto": "AE I",
-        "semestre": 2
-      },
-      {
-        "id": "*100",
-        "nome": "Automação Industrial I",
-        "nomeCurto": "Autom. Ind. I",
-        "semestre": 2
-      },
-      {
-        "id": "-59",
-        "nome": "Automação Residencial e Predial ",
-        "nomeCurto": "Aut. Res. Predial",
-        "semestre": 2
-      },
-      {
-        "id": "-365",
-        "nome": "Instrumentação Industrial",
-        "nomeCurto": "Instr. Industrial",
-        "semestre": 2
-      },
-      {
-        "id": "-421",
-        "nome": "Máquinas Eletricas",
-        "nomeCurto": "Maq Ele",
-        "semestre": 2
-      },
-      {
-        "id": "-460",
-        "nome": "Microcontroladores",
-        "nomeCurto": "Microcontroladores",
-        "semestre": 2
-      },
-      {
-        "id": "-601",
-        "nome": "Segurança do Trabalho",
-        "nomeCurto": "Seg-Trab",
-        "semestre": 2
+        "id": "-755",
+        "nome": "Atendimento ao Aluno - DAEE",
+        "nomeCurto": "Atendimento ao Aluno - DAEE"
       }
     ],
-    "nome": "DEEA 1013225.2N Automação Industrial Subsequente",
-    "semestre": 2
+    "nome": "DEEA - Atendimento ao Aluno"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -9,7 +9,7 @@
         "horaInicio": "13:00",
         "materiaId": "-156",
         "professor": "José Vinicius",
-        "sala": "B-213",
+        "sala": "B-215",
         "slot": 6
       },
       {
@@ -18,7 +18,7 @@
         "horaInicio": "14:30",
         "materiaId": "-257",
         "professor": "William Jesus",
-        "sala": "B-213",
+        "sala": "B-215",
         "slot": 8
       },
       {
@@ -27,98 +27,71 @@
         "horaInicio": "16:20",
         "materiaId": "-330",
         "professor": "Leonam Silva",
-        "sala": "B-213",
+        "sala": "B-215",
         "slot": 10
       },
       {
         "diaSemana": 1,
-        "horaFim": "14:30",
+        "horaFim": "13:45",
         "horaInicio": "13:00",
+        "materiaId": "-401",
+        "professor": "Maristela Guimarães",
+        "sala": "B-215",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "14:30",
+        "horaInicio": "13:45",
+        "materiaId": "-436",
+        "professor": "Leonardo Santos",
+        "sala": "B-215",
+        "slot": 7
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
         "materiaId": "-673",
         "professor": "Tatiane de Oliveira",
-        "sala": "B-213",
-        "slot": 6
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "15:15",
-        "horaInicio": "14:30",
-        "materiaId": "-436",
-        "professor": "Leonardo Santos",
-        "sala": "B-213",
+        "sala": "B-215",
         "slot": 8
       },
       {
         "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "15:35",
-        "materiaId": "-436",
-        "professor": "Leonardo Santos",
-        "sala": "B-213",
-        "slot": 9
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:05",
+        "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-436",
-        "professor": "Leonardo Santos",
-        "sala": "B-213",
+        "materiaId": "-649",
+        "professor": "Marlene Renck",
+        "sala": "B-215",
         "slot": 10
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "08:30",
-        "horaInicio": "07:00",
-        "materiaId": "-570",
-        "professor": "Sonia Biaggi",
-        "sala": "B-213",
-        "slot": 0
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
-        "materiaId": "-391",
-        "professor": "Arivan",
-        "sala": "B-213",
-        "slot": 2
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
-        "materiaId": "-245",
-        "professor": "Luiz Torquato",
-        "sala": "B-213",
-        "slot": 4
       },
       {
         "diaSemana": 2,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-649",
-        "professor": "Marlene Renck",
-        "sala": "B-213",
+        "materiaId": "-245",
+        "professor": "Luiz Torquato",
+        "sala": "B-215",
         "slot": 6
       },
       {
         "diaSemana": 2,
-        "horaFim": "15:15",
+        "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-401",
-        "professor": "Maristela Guimarães",
-        "sala": "B-213",
+        "materiaId": "-570",
+        "professor": "Eduardo Maciel",
+        "sala": "B-215",
         "slot": 8
       },
       {
         "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "15:35",
-        "materiaId": "-401",
-        "professor": "Maristela Guimarães",
-        "sala": "B-213",
-        "slot": 9
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-391",
+        "professor": "Arivan Silva",
+        "sala": "B-215",
+        "slot": 10
       },
       {
         "diaSemana": 3,
@@ -126,62 +99,87 @@
         "horaInicio": "08:30",
         "materiaId": "-178",
         "professor": "Larissa Kawashima",
-        "sala": "B-213",
         "slot": 2
       },
       {
         "diaSemana": 3,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-68",
-        "professor": "Hérica Nabuco",
-        "sala": "B-213",
+        "materiaId": "-432",
+        "professor": "Leandro Ferreira",
         "slot": 4
       },
       {
         "diaSemana": 3,
-        "horaFim": "15:15",
-        "horaInicio": "13:45",
-        "materiaId": "-432",
-        "professor": "Leonardo Santos",
-        "sala": "B-213",
-        "slot": 7
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-286",
+        "professor": "Paulo Daniel Curti de Almeida",
+        "sala": "B-215",
+        "slot": 6
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-68",
+        "professor": "Hérica Nabuco",
+        "sala": "DINFRA",
+        "slot": 8
       },
       {
         "diaSemana": 3,
         "horaFim": "17:05",
-        "horaInicio": "15:35",
-        "materiaId": "-206",
-        "professor": "Arthur Farias",
-        "sala": "B-213",
-        "slot": 9
+        "horaInicio": "16:20",
+        "materiaId": "-436",
+        "professor": "Leonardo Santos",
+        "sala": "B-215",
+        "slot": 10
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "17:05",
+        "materiaId": "-436",
+        "professor": "Leonardo Santos",
+        "sala": "B-215",
+        "slot": 11
       },
       {
         "diaSemana": 4,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-546",
-        "professor": "Cláudia Marcele",
-        "sala": "B-213",
+        "materiaId": "-206",
+        "professor": "Arthur Farias",
+        "sala": "B-215",
         "slot": 6
       },
       {
         "diaSemana": 4,
-        "horaFim": "15:15",
+        "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-401",
-        "professor": "Maristela Guimarães",
-        "sala": "B-213",
+        "materiaId": "-546",
+        "professor": "Cláudia Marcele",
+        "sala": "B-215",
         "slot": 8
       },
       {
         "diaSemana": 4,
         "horaFim": "17:05",
-        "horaInicio": "15:35",
-        "materiaId": "-286",
-        "professor": "Paulo Daniel Curti de Almeida",
-        "sala": "B-213",
-        "slot": 9
+        "horaInicio": "16:20",
+        "materiaId": "-401",
+        "professor": "Maristela Guimarães",
+        "sala": "B-215",
+        "slot": 10
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "17:50",
+        "horaInicio": "17:05",
+        "materiaId": "-401",
+        "professor": "Maristela Guimarães",
+        "sala": "B-215",
+        "slot": 11
       }
     ],
     "cursoId": "dgh-7631-secr-integ",
@@ -284,7 +282,7 @@
         "semestre": 2
       }
     ],
-    "nome": "DGH 7631.2AI Secr. Integ.",
+    "nome": "DGH 7631.2BI Secr. Integ.",
     "semestre": 2
   }
 }

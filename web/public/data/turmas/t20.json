@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -95,25 +95,25 @@
       },
       {
         "diaSemana": 5,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
+        "horaFim": "11:05",
+        "horaInicio": "09:35",
         "materiaId": "*82",
         "professor": "José Mauricio",
         "sala": "B-209",
-        "slot": 2
+        "slot": 3
       },
       {
         "diaSemana": 5,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
+        "horaFim": "13:45",
+        "horaInicio": "11:05",
         "materiaId": "*82",
         "professor": "José Mauricio",
         "sala": "B-209",
-        "slot": 4
+        "slot": 5
       }
     ],
     "cursoId": "dabc-licenc-em-educ-fis-3n",
-    "id": "t21",
+    "id": "t20",
     "materias": [
       {
         "id": "*82",

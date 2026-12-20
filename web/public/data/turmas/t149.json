@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-20T11:40:41.145Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 4,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*528",
+        "professor": "Fernanda Santos",
+        "sala": "B-003",
+        "slot": 12
+      },
+      {
+        "diaSemana": 5,
+        "horaFim": "10:20",
+        "horaInicio": "07:00",
+        "materiaId": "*694",
+        "professor": "Otavio Carvalho",
+        "slot": 0
+      }
+    ],
+    "cursoId": "dinfra-2641-tecnol-geop",
+    "id": "t149",
+    "materias": [
+      {
+        "id": "*528",
+        "nome": "Geociências EAD",
+        "nomeCurto": "Geociências EAD",
+        "semestre": 4
+      },
+      {
+        "id": "*694",
+        "nome": "Legislação Fundiária EAD",
+        "nomeCurto": "Legislação Fundiária EAD",
+        "semestre": 4
+      }
+    ],
+    "nome": "DINFRA 2641.4N Tecnol. Geop.",
+    "semestre": 4
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,63 +7,59 @@
         "diaSemana": 0,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "*1029",
-        "professor": "Cláudia Marcele",
-        "sala": "B-207",
+        "materiaId": "-400",
+        "professor": "Leisly Poletto",
         "slot": 0
       },
       {
         "diaSemana": 0,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-400",
-        "professor": "Marli Walker",
-        "sala": "B-007",
+        "materiaId": "*1029",
+        "professor": "Cláudia Marcele",
+        "sala": "B-218",
         "slot": 2
       },
       {
         "diaSemana": 0,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-67",
-        "professor": "Lucimar Rodrigues",
-        "sala": "B-107",
+        "materiaId": "-588",
+        "professor": "Érica Marques",
+        "sala": "B-218",
         "slot": 4
       },
       {
         "diaSemana": 0,
         "horaFim": "15:15",
         "horaInicio": "13:45",
-        "materiaId": "-719",
-        "professor": "Tatiane de Oliveira",
-        "sala": "B-124",
+        "materiaId": "-244",
+        "professor": "Luiz Torquato",
         "slot": 7
       },
       {
         "diaSemana": 0,
         "horaFim": "17:05",
         "horaInicio": "15:35",
-        "materiaId": "-435",
-        "professor": "Ana Paula",
-        "sala": "B-101",
+        "materiaId": "-718",
+        "professor": "Tatiane de Oliveira",
         "slot": 9
       },
       {
         "diaSemana": 1,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-381",
-        "professor": "Rosemary Mendes",
-        "sala": "B-004",
+        "materiaId": "-435",
+        "professor": "Ana Paula Truzzi",
+        "sala": "B-218",
         "slot": 0
       },
       {
         "diaSemana": 1,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-400",
-        "professor": "Marli Walker",
-        "sala": "B-215",
+        "materiaId": "-256",
+        "professor": "Luis Otávio",
         "slot": 2
       },
       {
@@ -84,46 +80,44 @@
         "diaSemana": 1,
         "horaFim": "15:15",
         "horaInicio": "13:45",
-        "materiaId": "-588",
-        "professor": "Érica Marques",
-        "sala": "B-124",
+        "materiaId": "-381",
+        "professor": "Rosemary Mendes",
         "slot": 7
       },
       {
         "diaSemana": 1,
         "horaFim": "17:05",
         "horaInicio": "15:35",
-        "materiaId": "-256",
-        "professor": "Luis Otávio",
-        "sala": "B-003",
+        "materiaId": "*344",
+        "professor": "Mauricio Razeira",
         "slot": 9
       },
       {
         "diaSemana": 2,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-435",
-        "professor": "Ana Paula",
-        "sala": "B-004",
+        "materiaId": "-329",
+        "professor": "Kleber Corbalan",
+        "sala": "B-218",
         "slot": 0
       },
       {
         "diaSemana": 2,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-244",
-        "professor": "Luiz Torquato",
-        "sala": "B-002",
+        "materiaId": "-285",
+        "professor": "Alessandra Fagundes",
+        "sala": "B-218",
         "slot": 2
       },
       {
-        "diaSemana": 2,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
+        "diaSemana": 3,
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
         "materiaId": "-569",
         "professor": "Dirce Silva",
-        "sala": "B-210",
-        "slot": 4
+        "sala": "B-218",
+        "slot": 0
       },
       {
         "diaSemana": 3,
@@ -131,43 +125,41 @@
         "horaInicio": "08:30",
         "materiaId": "-343",
         "professor": "Monica Crispim",
-        "sala": "B-223",
         "slot": 2
       },
       {
         "diaSemana": 3,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "*344",
-        "professor": "Mauricio Razeira",
-        "sala": "B-217",
+        "materiaId": "-435",
+        "professor": "Ana Paula Truzzi",
         "slot": 4
       },
       {
         "diaSemana": 4,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-329",
-        "professor": "Kleber Corbalan",
-        "sala": "B-215",
+        "materiaId": "-67",
+        "professor": "Rhavena Liotti",
+        "sala": "B-218",
         "slot": 0
       },
       {
         "diaSemana": 4,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-285",
-        "professor": "Alessandra Fagundes",
-        "sala": "B-217",
+        "materiaId": "-2",
+        "professor": "Arthur Farias",
+        "sala": "B-218",
         "slot": 2
       },
       {
         "diaSemana": 4,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-2",
-        "professor": "Arthur Farias",
-        "sala": "B-217",
+        "materiaId": "-400",
+        "professor": "Leisly Poletto",
+        "sala": "B-218",
         "slot": 4
       }
     ],
@@ -265,13 +257,13 @@
         "semestre": 1
       },
       {
-        "id": "-719",
+        "id": "-718",
         "nome": "Técnicas Profissionais I",
         "nomeCurto": "TP I",
         "semestre": 1
       }
     ],
-    "nome": "DGH 7631.1AI Secr. Integ.",
+    "nome": "DGH 7631.1BI Secr. Integ.",
     "semestre": 1
   }
 }

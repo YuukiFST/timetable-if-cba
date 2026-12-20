@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -13,7 +13,7 @@
       }
     ],
     "cursoId": "dinfra-2841-tecnol-cont-obr",
-    "id": "t153",
+    "id": "t152",
     "materias": [
       {
         "id": "*1199",

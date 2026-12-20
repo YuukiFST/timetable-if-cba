@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -27,7 +27,7 @@
         "horaInicio": "18:50",
         "materiaId": "*52",
         "professor": "Saulo Piereti",
-        "sala": "DEEA E111 Lab. Acion. Elétricos",
+        "sala": "DEEA E112 Lab. Acion. Elétricos",
         "slot": 12
       },
       {
@@ -36,7 +36,7 @@
         "horaInicio": "20:45",
         "materiaId": "*52",
         "professor": "Saulo Piereti",
-        "sala": "DEEA E111 Lab. Acion. Elétricos",
+        "sala": "DEEA E112 Lab. Acion. Elétricos",
         "slot": 14
       },
       {
@@ -45,7 +45,7 @@
         "horaInicio": "20:45",
         "materiaId": "*1261",
         "professor": "Marcos Vinicius",
-        "sala": "DEEA E208 Lab. Automação Industrial",
+        "sala": "B-202",
         "slot": 14
       },
       {
@@ -63,7 +63,7 @@
         "horaInicio": "18:50",
         "materiaId": "*1010",
         "professor": "Matheus Silveira",
-        "sala": "DEEA E208 Lab. Automação Industrial",
+        "sala": "DEEA E111 Lab. Acion. Elétricos",
         "slot": 12
       },
       {
@@ -72,7 +72,7 @@
         "horaInicio": "20:45",
         "materiaId": "*1010",
         "professor": "Matheus Silveira",
-        "sala": "DEEA E208 Lab. Automação Industrial",
+        "sala": "DEEA E111 Lab. Acion. Elétricos",
         "slot": 14
       },
       {
@@ -81,7 +81,7 @@
         "horaInicio": "18:50",
         "materiaId": "*816",
         "professor": "Marcelo Arruda",
-        "sala": "DEEA E112 Lab. Acion. Elétricos",
+        "sala": "DEEA E014 Lab. Inst. Elétricas",
         "slot": 12
       },
       {
@@ -90,7 +90,7 @@
         "horaInicio": "20:45",
         "materiaId": "*1000",
         "professor": "Marcelo Arruda",
-        "sala": "DEEA E115 Lab. Elepot",
+        "sala": "DEEA E014 Lab. Inst. Elétricas",
         "slot": 14
       }
     ],

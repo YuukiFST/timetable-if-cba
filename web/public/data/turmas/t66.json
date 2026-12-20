@@ -1,62 +1,136 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-685",
-        "professor": "Carlos Henrique",
-        "sala": "DEEA E102 Lab. Eletrônica",
-        "slot": 12
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-130",
+        "professor": "Walterley Moura",
+        "slot": 8
       },
       {
         "diaSemana": 0,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-685",
-        "professor": "Carlos Henrique",
-        "sala": "DEEA E102 Lab. Eletrônica",
-        "slot": 14
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-596",
+        "professor": "Ronan Martins",
+        "sala": "DEEA E207 Lab. Robótica",
+        "slot": 10
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-95",
+        "professor": "Simone Raquel",
+        "sala": "B-004",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*213",
+        "professor": "Marco Castro",
+        "slot": 8
       },
       {
         "diaSemana": 1,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-367",
-        "professor": "Juliana Antunes",
-        "sala": "DCOM",
+        "materiaId": "*213",
+        "professor": "Marco Castro",
         "slot": 10
       },
       {
+        "diaSemana": 2,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-130",
+        "professor": "Walterley Moura",
+        "slot": 8
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-596",
+        "professor": "Ronan Martins",
+        "sala": "DEEA E207 Lab. Robótica",
+        "slot": 10
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*668",
+        "professor": "Fabricio Moraes",
+        "sala": "B-208",
+        "slot": 12
+      },
+      {
         "diaSemana": 3,
-        "horaFim": "15:15",
-        "horaInicio": "13:45",
-        "materiaId": "-367",
-        "professor": "Juliana Antunes",
-        "sala": "DCOM",
-        "slot": 7
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-54",
+        "professor": "Edilson Silva",
+        "sala": "DEEA E208 Lab. Automação Industrial",
+        "slot": 8
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-54",
+        "professor": "Edilson Silva",
+        "sala": "DEEA E208 Lab. Automação Industrial",
+        "slot": 10
       }
     ],
-    "cursoId": "deea-6144-engenharia-de-controle-e-automacao-matriz-velha",
+    "cursoId": "deea-6144-engenharia-de-controle-e-automacao",
     "id": "t66",
     "materias": [
       {
-        "id": "-367",
-        "nome": "Inteligência Artificial",
-        "nomeCurto": "Intel. Artificial",
-        "semestre": 8
+        "id": "-54",
+        "nome": "Automação e Supervisão de Processos I",
+        "nomeCurto": "Aut.Sup.Processos I",
+        "semestre": 9
       },
       {
-        "id": "-685",
-        "nome": "Tecnologia de Comando Numérico",
-        "nomeCurto": "TdCN",
-        "semestre": 8
+        "id": "-95",
+        "nome": "Ciências do Ambiente",
+        "nomeCurto": "Ciên Amb",
+        "semestre": 9
+      },
+      {
+        "id": "-130",
+        "nome": "Controle de Sistemas Discretos",
+        "nomeCurto": "Contr. Discretos",
+        "semestre": 9
+      },
+      {
+        "id": "*213",
+        "nome": "Curricularização da Extensão II",
+        "nomeCurto": "CdEII",
+        "semestre": 9
+      },
+      {
+        "id": "*668",
+        "nome": "Introdução à Economia para Engenharia",
+        "nomeCurto": "Int.Economia",
+        "semestre": 9
+      },
+      {
+        "id": "-596",
+        "nome": "Robótica",
+        "nomeCurto": "Robótica",
+        "semestre": 9
       }
     ],
-    "nome": "DEEA 6144.8I Engenharia de Controle e Automação (Matriz Velha)",
-    "semestre": 8
+    "nome": "DEEA 6144.9I Engenharia de Controle e Automação",
+    "semestre": 9
   }
 }

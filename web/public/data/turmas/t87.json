@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-20T11:40:41.145Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 0,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-460",
+        "professor": "Ernany Silva",
+        "sala": "DEEA E105 Lab. Informática",
+        "slot": 12
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-460",
+        "professor": "Ernany Silva",
+        "sala": "DEEA E105 Lab. Informática",
+        "slot": 14
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-132",
+        "professor": "Gilmarcos Correa",
+        "sala": "DEEA E115 Lab. Elepot",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-132",
+        "professor": "Gilmarcos Correa",
+        "sala": "DEEA E118 Lab. Eletrônica",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-59",
+        "professor": "Elzio Metello",
+        "sala": "DEEA E201 Lab. Automação Predial",
+        "slot": 14
+      },
+      {
+        "diaSemana": 5,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-59",
+        "professor": "Elzio Metello",
+        "slot": 2
+      }
+    ],
+    "cursoId": "deea-6633-eletronica-subsquente",
+    "id": "t87",
+    "materias": [
+      {
+        "id": "-59",
+        "nome": "Automação Residencial e Predial ",
+        "nomeCurto": "Aut. Res. Predial",
+        "semestre": 4
+      },
+      {
+        "id": "-132",
+        "nome": "Conversores de Energia",
+        "nomeCurto": "Conv Ene",
+        "semestre": 4
+      },
+      {
+        "id": "-460",
+        "nome": "Microcontroladores",
+        "nomeCurto": "Microcontroladores",
+        "semestre": 4
+      }
+    ],
+    "nome": "DEEA 6633.4N Eletrônica Subsquente",
+    "semestre": 4
+  }
+}

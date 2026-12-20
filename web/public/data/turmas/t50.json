@@ -1,122 +1,104 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "*56",
-        "professor": "Evandro Freiberger",
-        "sala": "DCOM",
-        "slot": 8
-      },
-      {
-        "diaSemana": 0,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "*56",
-        "professor": "Evandro Freiberger",
-        "sala": "B-003",
+        "materiaId": "-198",
+        "professor": "Elzio Metello",
+        "sala": "DEEA E201 Lab. Automação Predial",
         "slot": 10
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-613",
-        "professor": "Fabiano Pádua",
-        "sala": "DEEA E116 Lab. Telecomunicações",
-        "slot": 12
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-613",
-        "professor": "Fabiano Pádua",
-        "sala": "DEEA E116 Lab. Telecomunicações",
-        "slot": 14
       },
       {
         "diaSemana": 1,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "*684",
-        "professor": "Prof Subs DEEA 2",
-        "sala": "DEEA E107 Lab. Circuitos Elétricos",
-        "slot": 6
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-574",
-        "professor": "Juliana Antunes",
-        "sala": "DCOM",
-        "slot": 8
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-367",
-        "professor": "Juliana Antunes",
-        "sala": "DCOM",
-        "slot": 10
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-204",
+        "materiaId": "-460",
         "professor": "Alberto Mascarenhas",
         "sala": "DEEA E101 Lab. Eletrônica",
-        "slot": 12
+        "slot": 6
       },
       {
         "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-204",
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-460",
         "professor": "Alberto Mascarenhas",
-        "sala": "B-003",
-        "slot": 14
+        "sala": "DEEA E101 Lab. Eletrônica",
+        "slot": 8
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-198",
+        "professor": "Elzio Metello",
+        "sala": "DEEA E201 Lab. Automação Predial",
+        "slot": 10
       },
       {
         "diaSemana": 2,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "*156",
-        "professor": "Ronan Martins",
-        "sala": "DEEA E107 Lab. Circuitos Elétricos",
+        "materiaId": "-128",
+        "professor": "Alberto Mascarenhas",
+        "sala": "DEEA E102 Lab. Eletrônica",
         "slot": 6
       },
       {
         "diaSemana": 2,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "*156",
-        "professor": "Ronan Martins",
-        "sala": "DEEA E107 Lab. Circuitos Elétricos",
+        "materiaId": "-128",
+        "professor": "Alberto Mascarenhas",
+        "sala": "DEEA E102 Lab. Eletrônica",
         "slot": 8
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*1120",
+        "professor": "Ruy Oliveira",
+        "sala": "DCOM",
+        "slot": 10
       },
       {
         "diaSemana": 3,
         "horaFim": "15:15",
+        "horaInicio": "13:00",
+        "materiaId": "*464",
+        "professor": "Pedro Clarindo",
+        "sala": "B-004",
+        "slot": 6
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "15:35",
+        "materiaId": "*464",
+        "professor": "Pedro Clarindo",
+        "sala": "DCOM",
+        "slot": 9
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "15:15",
         "horaInicio": "13:45",
-        "materiaId": "-367",
-        "professor": "Juliana Antunes",
+        "materiaId": "*827",
+        "professor": "Orlando Júnior",
         "sala": "DCOM",
         "slot": 7
       },
       {
-        "diaSemana": 3,
+        "diaSemana": 4,
         "horaFim": "17:05",
         "horaInicio": "15:35",
-        "materiaId": "-574",
-        "professor": "Juliana Antunes",
+        "materiaId": "*827",
+        "professor": "Orlando Júnior",
         "sala": "DCOM",
         "slot": 9
       }
@@ -125,49 +107,43 @@
     "id": "t50",
     "materias": [
       {
-        "id": "*56",
-        "nome": "Análise e Projeto de Sistemas",
-        "nomeCurto": "AePdS",
-        "semestre": 6
+        "id": "-128",
+        "nome": "Controle de Sistemas Contínuos I",
+        "nomeCurto": "Controle i",
+        "semestre": 7
       },
       {
-        "id": "*156",
-        "nome": "Circuitos Elétricos II",
-        "nomeCurto": "CE-II",
-        "semestre": 6
+        "id": "-198",
+        "nome": "Eletrônica Analógica II",
+        "nomeCurto": "EA II",
+        "semestre": 7
       },
       {
-        "id": "-204",
-        "nome": "Eletrônica I",
-        "nomeCurto": "Elet I",
-        "semestre": 6
+        "id": "*464",
+        "nome": "Extensão II",
+        "nomeCurto": "EII",
+        "semestre": 7
       },
       {
-        "id": "-367",
-        "nome": "Inteligência Artificial",
-        "nomeCurto": "Intel. Artificial",
-        "semestre": 6
+        "id": "-460",
+        "nome": "Microcontroladores",
+        "nomeCurto": "Microcontroladores",
+        "semestre": 7
       },
       {
-        "id": "*684",
-        "nome": "Laboratório de Circuitos Elétricos II",
-        "nomeCurto": "Lab.C.Eletr.II",
-        "semestre": 6
+        "id": "*827",
+        "nome": "Mineração de Dados",
+        "nomeCurto": "MdD",
+        "semestre": 7
       },
       {
-        "id": "-574",
-        "nome": "Redes de Computadores",
-        "nomeCurto": "RdC",
-        "semestre": 6
-      },
-      {
-        "id": "-613",
-        "nome": "Sinais e Sistemas Lineares",
-        "nomeCurto": "SeSL",
-        "semestre": 6
+        "id": "*1120",
+        "nome": "Segurança de Sistemas de Computação",
+        "nomeCurto": "SdSdC",
+        "semestre": 7
       }
     ],
-    "nome": "DCOM 7844.6 Engenh. Comput.",
-    "semestre": 6
+    "nome": "DCOM 7844.7 Engenh. Comput.",
+    "semestre": 7
   }
 }

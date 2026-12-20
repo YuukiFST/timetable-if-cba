@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-20T11:40:41.145Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*1201",
+        "professor": "Eloísa Azeredo",
+        "sala": "B-204",
+        "slot": 12
+      }
+    ],
+    "cursoId": "dinfra-2841-tecnol-cont-obr",
+    "id": "t154",
+    "materias": [
+      {
+        "id": "*1201",
+        "nome": "TCC II",
+        "nomeCurto": "TCC II",
+        "semestre": 7
+      }
+    ],
+    "nome": "DINFRA 2841.7N Tecnol. Cont. Obr.",
+    "semestre": 7
+  }
+}

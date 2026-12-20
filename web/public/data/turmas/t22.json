@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -106,22 +106,22 @@
         "horaFim": "11:05",
         "horaInicio": "08:30",
         "materiaId": "*422",
-        "professor": "Fernando Cruz",
-        "sala": "B-205",
+        "professor": "Kleber Bignarde",
+        "sala": "B-206",
         "slot": 2
       },
       {
         "diaSemana": 5,
-        "horaFim": "11:05",
-        "horaInicio": "08:30",
+        "horaFim": "11:50",
+        "horaInicio": "09:35",
         "materiaId": "*422",
-        "professor": "Kleber Bignarde",
-        "sala": "B-206",
-        "slot": 2
+        "professor": "Fernando Cruz",
+        "sala": "B-205",
+        "slot": 3
       }
     ],
     "cursoId": "dabc-licenc-em-educ-fis-5n",
-    "id": "t23",
+    "id": "t22",
     "materias": [
       {
         "id": "*307",

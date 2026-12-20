@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,72 +7,72 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*615",
-        "professor": "Yasmim Rocha",
-        "sala": "B-222",
+        "materiaId": "-601",
+        "professor": "Adelson Ribeiro",
         "slot": 12
       },
       {
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-344",
-        "professor": "Érica Figueiredo",
-        "sala": "B-007",
+        "materiaId": "*1284",
+        "professor": "Yasmim Rocha",
         "slot": 14
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "15:15",
+        "horaInicio": "13:45",
+        "materiaId": "-309",
+        "professor": "Danilo Herbert",
+        "slot": 7
       },
       {
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-234",
-        "professor": "Otavio Carvalho",
-        "sala": "B-222",
-        "slot": 12
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*520",
-        "professor": "Ana Monlevade",
-        "sala": "B-222",
-        "slot": 14
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*815",
-        "professor": "Prof. Substituto TURISMO",
-        "sala": "B-222",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*815",
-        "professor": "Prof. Substituto TURISMO",
-        "sala": "B-222",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-588",
-        "professor": "Érica Marques",
-        "sala": "B-222",
-        "slot": 12
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-263",
+        "materiaId": "*1208",
         "professor": "Substituto ADM 2",
-        "sala": "B-222",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*1220",
+        "professor": "Yasmim Rocha",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*1219",
+        "professor": "Marli Spolidoro",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*1219",
+        "professor": "Marli Spolidoro",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*1217",
+        "professor": "Prof. Substituto TURISMO",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*707",
+        "professor": "Rosária Silva",
         "slot": 14
       }
     ],
@@ -80,49 +80,55 @@
     "id": "t132",
     "materias": [
       {
-        "id": "-234",
-        "nome": "Ética Profissional",
-        "nomeCurto": "ÉP",
-        "semestre": 1
+        "id": "-309",
+        "nome": "Gestão de Pessoas",
+        "nomeCurto": "GP",
+        "semestre": 2
       },
       {
-        "id": "-263",
-        "nome": "Fundamentos de Administração",
-        "nomeCurto": "FdA",
-        "semestre": 1
+        "id": "*707",
+        "nome": "Língua Espanhola Aplicada",
+        "nomeCurto": "LEA",
+        "semestre": 2
       },
       {
-        "id": "*520",
-        "nome": "Fundamentos do Turismo",
-        "nomeCurto": "FT",
-        "semestre": 1
+        "id": "-601",
+        "nome": "Segurança do Trabalho",
+        "nomeCurto": "Seg-Trab",
+        "semestre": 2
       },
       {
-        "id": "*615",
-        "nome": "Hospitalidade",
-        "nomeCurto": "H",
-        "semestre": 1
+        "id": "*1208",
+        "nome": "Técnicas Administrativas para meios de hospedagem",
+        "nomeCurto": "TApmdh",
+        "semestre": 2
       },
       {
-        "id": "-344",
-        "nome": "Informática Básica",
-        "nomeCurto": "Informática Básica",
-        "semestre": 1
+        "id": "*1217",
+        "nome": "Técnicas de Reserva e Recepção",
+        "nomeCurto": "TdReR",
+        "semestre": 2
       },
       {
-        "id": "*815",
-        "nome": "Meios de Hospedagem",
-        "nomeCurto": "MdH",
-        "semestre": 1
+        "id": "*1219",
+        "nome": "Técnicas em Alimentos e Bebidas",
+        "nomeCurto": "TeAeB",
+        "semestre": 2
       },
       {
-        "id": "-588",
-        "nome": "Relações Interpessoais",
-        "nomeCurto": "RI",
-        "semestre": 1
+        "id": "*1220",
+        "nome": "Técnicas Operacionais em Eventos",
+        "nomeCurto": "TOeE",
+        "semestre": 2
+      },
+      {
+        "id": "*1284",
+        "nome": "Turismo em Mato Grosso",
+        "nomeCurto": "TeMG",
+        "semestre": 2
       }
     ],
-    "nome": "DGH 013211.1N - Hospedagem Subsequente",
-    "semestre": 1
+    "nome": "DGH 013211.2N - Hospedagem Subsequente",
+    "semestre": 2
   }
 }

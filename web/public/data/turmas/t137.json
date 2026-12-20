@@ -1,204 +1,203 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "15:15",
+        "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-446",
-        "professor": "Juzélia Santos",
-        "sala": "B-104",
-        "slot": 6
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "15:15",
-        "horaInicio": "13:00",
-        "materiaId": "*997",
-        "professor": "Héllyda Sacal",
+        "materiaId": "-68",
+        "professor": "Hérica Nabuco",
         "sala": "DINFRA",
         "slot": 6
       },
       {
         "diaSemana": 0,
-        "horaFim": "17:50",
-        "horaInicio": "15:35",
-        "materiaId": "-451",
-        "professor": "Luiz Figueiredo",
-        "sala": "B-105",
-        "slot": 9
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "17:50",
-        "horaInicio": "15:35",
-        "materiaId": "*997",
-        "professor": "Héllyda Sacal",
-        "sala": "DINFRA",
-        "slot": 9
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "08:30",
-        "horaInicio": "07:00",
-        "materiaId": "*346",
-        "professor": "Wagner Ribeiro",
-        "sala": "B-111",
-        "slot": 0
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "11:05",
-        "horaInicio": "08:30",
-        "materiaId": "-546",
+        "horaFim": "17:05",
+        "horaInicio": "14:30",
+        "materiaId": "-545",
         "professor": "Washington Souza Nery, Valery Pires",
         "sala": "DINFRA",
-        "slot": 2
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-649",
-        "professor": "Sandro Santos",
-        "sala": "B-101",
-        "slot": 6
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-330",
-        "professor": "Leonam Silva",
-        "sala": "B-101",
         "slot": 8
       },
       {
         "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-257",
-        "professor": "Luciano Schlaucher",
-        "sala": "B-101",
-        "slot": 10
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "*1026",
-        "professor": "Calina Barros",
-        "sala": "B-101",
-        "slot": 6
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "*433",
-        "professor": "Alan Sato",
-        "sala": "B-106",
-        "slot": 6
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "*1026",
-        "professor": "Calina Barros",
-        "sala": "B-101",
-        "slot": 8
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "*433",
-        "professor": "André Abreu",
-        "sala": "B-106",
-        "slot": 8
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-570",
-        "professor": "Eduardo Maciel",
-        "sala": "B-101",
-        "slot": 10
-      },
-      {
-        "diaSemana": 3,
         "horaFim": "09:15",
         "horaInicio": "07:00",
         "materiaId": "-436",
         "professor": "Adriano Sales",
-        "sala": "B-101",
+        "sala": "DINFRA",
+        "slot": 0
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "11:05",
+        "horaInicio": "09:35",
+        "materiaId": "-177",
+        "professor": "Igor Joaquim Silva",
+        "sala": "DINFRA",
+        "slot": 3
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-570",
+        "professor": "Eduardo Maciel",
+        "sala": "B-103",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-649",
+        "professor": "Christiany Fonseca",
+        "sala": "B-103",
+        "slot": 8
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-330",
+        "professor": "Leonam Silva",
+        "sala": "B-104",
+        "slot": 10
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "15:15",
+        "horaInicio": "13:00",
+        "materiaId": "-451",
+        "professor": "Silvana Marchezini",
+        "sala": "B-103",
+        "slot": 6
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "15:15",
+        "horaInicio": "13:00",
+        "materiaId": "*997",
+        "professor": "Héllyda Sacal",
+        "sala": "DINFRA",
+        "slot": 6
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "15:35",
+        "materiaId": "-446",
+        "professor": "Juzélia Santos",
+        "sala": "B-103",
+        "slot": 9
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "15:35",
+        "materiaId": "*997",
+        "professor": "Héllyda Sacal",
+        "sala": "DINFRA",
+        "slot": 9
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "-245",
+        "professor": "Josadaque Martins",
+        "sala": "B-105",
         "slot": 0
       },
       {
         "diaSemana": 3,
-        "horaFim": "11:05",
-        "horaInicio": "09:35",
-        "materiaId": "-245",
-        "professor": "Josadaque Martins",
-        "sala": "B-101",
-        "slot": 3
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "*1026",
+        "professor": "Calina Barros",
+        "sala": "B-004",
+        "slot": 2
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "*433",
+        "professor": "André Abreu",
+        "sala": "B-105",
+        "slot": 2
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "*1026",
+        "professor": "Calina Barros",
+        "sala": "DINFRA",
+        "slot": 4
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "*433",
+        "professor": "André Abreu",
+        "sala": "B-105",
+        "slot": 4
       },
       {
         "diaSemana": 3,
         "horaFim": "15:15",
         "horaInicio": "13:00",
-        "materiaId": "-446",
-        "professor": "Juzélia Santos",
-        "sala": "B-106",
-        "slot": 6
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "15:15",
-        "horaInicio": "13:00",
-        "materiaId": "-451",
-        "professor": "Luiz Figueiredo",
-        "sala": "B-101",
+        "materiaId": "-401",
+        "professor": "Nadir Bittencour",
+        "sala": "B-103",
         "slot": 6
       },
       {
         "diaSemana": 3,
         "horaFim": "17:50",
         "horaInicio": "15:35",
-        "materiaId": "-401",
-        "professor": "Nadir Bittencour",
-        "sala": "B-101",
+        "materiaId": "-446",
+        "professor": "Juzélia Santos",
+        "sala": "B-103",
+        "slot": 9
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "15:35",
+        "materiaId": "-451",
+        "professor": "Silvana Marchezini",
+        "sala": "B-105",
         "slot": 9
       },
       {
         "diaSemana": 4,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-391",
-        "professor": "Weslley Siqueira",
-        "sala": "B-101",
+        "materiaId": "-286",
+        "professor": "Stephanie Freire",
         "slot": 6
       },
       {
         "diaSemana": 4,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-68",
-        "professor": "Roberto Campos",
-        "sala": "B-101",
+        "materiaId": "-257",
+        "professor": "Luciano Schlaucher",
+        "sala": "B-103",
         "slot": 8
       },
       {
         "diaSemana": 4,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-286",
-        "professor": "Stephanie Freire",
-        "sala": "B-101",
+        "materiaId": "-391",
+        "professor": "Weslley Siqueira",
+        "sala": "B-104",
         "slot": 10
       }
     ],
@@ -212,9 +211,9 @@
         "semestre": 2
       },
       {
-        "id": "*346",
-        "nome": "Educação Física II e III",
-        "nomeCurto": "EFIeI",
+        "id": "-177",
+        "nome": "Educação Física",
+        "nomeCurto": "EF",
         "semestre": 2
       },
       {
@@ -290,9 +289,9 @@
         "semestre": 2
       },
       {
-        "id": "-546",
-        "nome": "Projeto Integrador II",
-        "nomeCurto": "Proj.Int. II",
+        "id": "-545",
+        "nome": "Projeto Integrador",
+        "nomeCurto": "Proj.Int.",
         "semestre": 2
       },
       {
@@ -308,7 +307,7 @@
         "semestre": 2
       }
     ],
-    "nome": "DINFRA 1031.2AV Edific. Integ.",
+    "nome": "DINFRA 1031.2BV Edific. Integ.",
     "semestre": 2
   }
 }

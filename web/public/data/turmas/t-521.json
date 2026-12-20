@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -9,7 +9,7 @@
         "horaInicio": "18:50",
         "materiaId": "-421",
         "professor": "Rupert Pereira",
-        "sala": "DEEA E014 Lab. Inst. Elétricas",
+        "sala": "DEEA E006 Lab. Máquinas Elétricas",
         "slot": 12
       },
       {
@@ -50,15 +50,6 @@
       },
       {
         "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-460",
-        "professor": "Alberto Mascarenhas",
-        "sala": "DEEA E105 Lab. Informática",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
         "materiaId": "-460",
@@ -67,21 +58,12 @@
         "slot": 14
       },
       {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-460",
-        "professor": "Alberto Mascarenhas",
-        "sala": "DEEA E105 Lab. Informática",
-        "slot": 14
-      },
-      {
         "diaSemana": 3,
         "horaFim": "17:50",
         "horaInicio": "16:20",
         "materiaId": "*212",
-        "professor": "Cristovam Junior",
-        "sala": "B-203",
+        "professor": "Guilherme Seixas",
+        "sala": "DEEA E103 Lab. Microcontroladores",
         "slot": 10
       },
       {
@@ -98,8 +80,8 @@
         "horaFim": "20:30",
         "horaInicio": "18:50",
         "materiaId": "*212",
-        "professor": "Cristovam Junior",
-        "sala": "DEEA E113 Lab. Informatica",
+        "professor": "Guilherme Seixas",
+        "sala": "DEEA E103 Lab. Microcontroladores",
         "slot": 12
       },
       {

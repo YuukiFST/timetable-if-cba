@@ -1,29 +1,50 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
+        "diaSemana": 0,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-215",
+        "professor": "João Vallim",
+        "sala": "B-103",
+        "slot": 10
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-215",
+        "professor": "João Vallim",
+        "sala": "B-104",
+        "slot": 10
+      },
+      {
         "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*1201",
-        "professor": "Eloísa Azeredo",
-        "sala": "B-204",
-        "slot": 12
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-140",
+        "professor": "Angela Oliveira",
+        "sala": "DINFRA",
+        "slot": 10
       }
     ],
-    "cursoId": "dinfra-2841-tecnol-cont-obr",
+    "cursoId": "dinfra-0140063-eng-civil-eletivas",
     "id": "t155",
     "materias": [
       {
-        "id": "*1201",
-        "nome": "TCC II",
-        "nomeCurto": "TCC II",
-        "semestre": 7
+        "id": "-140",
+        "nome": "Desenho Assistido por Computador(CAD)",
+        "nomeCurto": "Desenho CAD"
+      },
+      {
+        "id": "-215",
+        "nome": "Equações Diferenciais",
+        "nomeCurto": "Equações Diferenciais"
       }
     ],
-    "nome": "DINFRA 2841.7N Tecnol. Cont. Obr.",
-    "semestre": 7
+    "nome": "DINFRA 0140063 Eng. Civil - Eletivas"
   }
 }

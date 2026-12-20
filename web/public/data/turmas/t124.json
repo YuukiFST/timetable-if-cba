@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,72 +7,72 @@
         "diaSemana": 0,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-650",
-        "professor": "Marlene Renck",
-        "sala": "B-219",
-        "slot": 0
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
         "materiaId": "-69",
         "professor": "Lucimar Rodrigues",
-        "sala": "B-219",
+        "sala": "B-213",
+        "slot": 0
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "*1034",
+        "professor": "Leisly Poletto",
+        "sala": "B-111",
         "slot": 2
       },
       {
         "diaSemana": 0,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "*1034",
-        "professor": "Leisly Poletto",
-        "sala": "B-219",
+        "materiaId": "-331",
+        "professor": "Leonam Silva",
+        "sala": "B-002",
         "slot": 4
       },
       {
         "diaSemana": 1,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-299",
-        "professor": "Dejenana",
-        "sala": "B-219",
+        "materiaId": "-258",
+        "professor": "Luis Otávio",
+        "sala": "B-214",
         "slot": 0
       },
       {
         "diaSemana": 1,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-720",
-        "professor": "Marcia Fernandes",
-        "sala": "B-219",
+        "materiaId": "-299",
+        "professor": "Dejenana",
+        "sala": "B-214",
         "slot": 2
       },
       {
         "diaSemana": 1,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-258",
-        "professor": "Luis Otávio",
-        "sala": "B-219",
+        "materiaId": "-720",
+        "professor": "Marcia Fernandes",
+        "sala": "B-215",
         "slot": 4
       },
       {
         "diaSemana": 2,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-392",
-        "professor": "Arivan",
-        "sala": "B-219",
+        "materiaId": "-571",
+        "professor": "Danilo Flumignan",
+        "sala": "B-214",
         "slot": 0
       },
       {
         "diaSemana": 2,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-331",
-        "professor": "Leonam Silva",
-        "sala": "B-105",
+        "materiaId": "-167",
+        "professor": "Fabricio Moraes",
+        "sala": "B-214",
         "slot": 2
       },
       {
@@ -81,88 +81,87 @@
         "horaInicio": "10:20",
         "materiaId": "-287",
         "professor": "Alessandra Fagundes",
-        "sala": "B-219",
+        "sala": "B-215",
         "slot": 4
       },
       {
         "diaSemana": 3,
         "horaFim": "07:45",
         "horaInicio": "07:00",
-        "materiaId": "-402",
-        "professor": "Edilson Serra",
-        "sala": "B-219",
+        "materiaId": "-437",
+        "professor": "Vicente Filho",
+        "sala": "B-215",
         "slot": 0
       },
       {
         "diaSemana": 3,
         "horaFim": "08:30",
         "horaInicio": "07:45",
-        "materiaId": "-402",
-        "professor": "Edilson Serra",
-        "sala": "B-219",
+        "materiaId": "-437",
+        "professor": "Vicente Filho",
+        "sala": "B-215",
         "slot": 1
       },
       {
         "diaSemana": 3,
         "horaFim": "09:15",
         "horaInicio": "08:30",
-        "materiaId": "-402",
-        "professor": "Edilson Serra",
-        "sala": "B-219",
+        "materiaId": "-437",
+        "professor": "Vicente Filho",
+        "sala": "B-215",
         "slot": 2
       },
       {
         "diaSemana": 3,
         "horaFim": "10:20",
         "horaInicio": "09:35",
-        "materiaId": "-437",
-        "professor": "Vicente Filho",
-        "sala": "B-217",
+        "materiaId": "-402",
+        "professor": "Edilson Serra",
+        "sala": "B-215",
         "slot": 3
       },
       {
         "diaSemana": 3,
         "horaFim": "11:05",
         "horaInicio": "10:20",
-        "materiaId": "-437",
-        "professor": "Vicente Filho",
-        "sala": "B-219",
+        "materiaId": "-402",
+        "professor": "Edilson Serra",
+        "sala": "B-215",
         "slot": 4
       },
       {
         "diaSemana": 3,
         "horaFim": "11:50",
         "horaInicio": "11:05",
-        "materiaId": "-437",
-        "professor": "Vicente Filho",
-        "sala": "B-219",
+        "materiaId": "-402",
+        "professor": "Edilson Serra",
+        "sala": "B-215",
         "slot": 5
       },
       {
         "diaSemana": 4,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-167",
-        "professor": "Fabricio Moraes",
-        "sala": "B-004",
+        "materiaId": "-650",
+        "professor": "Christiany Fonseca",
         "slot": 0
       },
       {
         "diaSemana": 4,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-179",
-        "professor": "Mauricio Razeira",
-        "sala": "B-219",
+        "materiaId": "-392",
+        "professor": "Arivan Silva",
+        "sala": "B-215",
         "slot": 2
       },
       {
         "diaSemana": 4,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-571",
-        "professor": "Dario Perna",
-        "sala": "B-219",
+        "materiaId": "-179",
+        "professor": "Mauricio Razeira",
+        "sala": "B-215",
         "slot": 4
       }
     ],
@@ -254,7 +253,7 @@
         "semestre": 3
       }
     ],
-    "nome": "DGH 7631.3AI Secr. Integ.",
+    "nome": "DGH 7631.3BI Secr. Integ.",
     "semestre": 3
   }
 }

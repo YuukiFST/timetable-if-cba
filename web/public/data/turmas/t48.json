@@ -1,95 +1,77 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "14:30",
+        "horaFim": "15:15",
         "horaInicio": "13:00",
-        "materiaId": "-215",
-        "professor": "Jorge Monsalve",
-        "sala": "D-014",
+        "materiaId": "*463",
+        "professor": "Pedro Clarindo",
+        "sala": "B-004",
         "slot": 6
       },
       {
         "diaSemana": 0,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-254",
-        "professor": "Cléia Neves",
-        "sala": "B-211",
-        "slot": 8
-      },
-      {
-        "diaSemana": 0,
         "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-254",
-        "professor": "Cléia Neves",
-        "sala": "B-211",
-        "slot": 10
+        "horaInicio": "15:35",
+        "materiaId": "*463",
+        "professor": "Pedro Clarindo",
+        "sala": "B-004",
+        "slot": 9
       },
       {
         "diaSemana": 1,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-215",
-        "professor": "Jorge Monsalve",
-        "sala": "D-014",
-        "slot": 6
+        "horaFim": "15:15",
+        "horaInicio": "13:45",
+        "materiaId": "*987",
+        "professor": "Alberto Sales",
+        "sala": "B-004",
+        "slot": 7
       },
       {
         "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-64",
-        "professor": "João Preti",
-        "sala": "DCOM",
-        "slot": 8
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-64",
-        "professor": "João Preti",
-        "sala": "B-105",
-        "slot": 10
+        "horaFim": "17:05",
+        "horaInicio": "15:35",
+        "materiaId": "*987",
+        "professor": "Alberto Sales",
+        "sala": "B-106",
+        "slot": 9
       },
       {
         "diaSemana": 2,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-529",
-        "professor": "Evandro Freiberger",
-        "sala": "DCOM",
+        "materiaId": "-209",
+        "professor": "João Preti",
+        "sala": "B-004",
         "slot": 6
       },
       {
         "diaSemana": 2,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-529",
-        "professor": "Evandro Freiberger",
-        "sala": "DCOM",
+        "materiaId": "-209",
+        "professor": "João Preti",
+        "sala": "B-004",
         "slot": 8
       },
       {
         "diaSemana": 3,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-80",
-        "professor": "Valtemir Nascimento",
-        "sala": "B-124",
+        "materiaId": "-110",
+        "professor": "Evandro Freiberger",
+        "sala": "B-007",
         "slot": 6
       },
       {
         "diaSemana": 3,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "*1277",
-        "professor": "Ruy Oliveira",
+        "materiaId": "-110",
+        "professor": "Evandro Freiberger",
         "sala": "DCOM",
         "slot": 8
       },
@@ -97,27 +79,36 @@
         "diaSemana": 3,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "*1277",
-        "professor": "Ruy Oliveira",
-        "sala": "DCOM",
+        "materiaId": "-234",
+        "professor": "Marcos Vinicius",
+        "sala": "D-014",
         "slot": 10
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "*155",
+        "professor": "Roney Pinhoratti",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
+        "slot": 6
       },
       {
         "diaSemana": 4,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "*781",
-        "professor": "Emerson Dutra",
-        "sala": "D-014",
+        "materiaId": "*155",
+        "professor": "Roney Pinhoratti",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
         "slot": 8
       },
       {
         "diaSemana": 4,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-80",
-        "professor": "Valtemir Nascimento",
-        "sala": "B-124",
+        "materiaId": "*683",
+        "professor": "Roney Pinhoratti",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
         "slot": 10
       }
     ],
@@ -125,49 +116,49 @@
     "id": "t48",
     "materias": [
       {
-        "id": "-64",
-        "nome": "Banco de Dados",
-        "nomeCurto": "BdD",
-        "semestre": 4
+        "id": "*155",
+        "nome": "Circuitos Elétricos I",
+        "nomeCurto": "CE-I",
+        "semestre": 5
       },
       {
-        "id": "-80",
-        "nome": "Cálculo Numérico",
-        "nomeCurto": "CN",
-        "semestre": 4
+        "id": "-110",
+        "nome": "Compiladores",
+        "nomeCurto": "C",
+        "semestre": 5
       },
       {
-        "id": "-215",
-        "nome": "Equações Diferenciais",
-        "nomeCurto": "Equações Diferenciais",
-        "semestre": 4
+        "id": "-209",
+        "nome": "Engenharia de Software",
+        "nomeCurto": "EdS",
+        "semestre": 5
       },
       {
-        "id": "-254",
-        "nome": "Física Geral e Experimental III",
-        "nomeCurto": "Fís G e E III",
-        "semestre": 4
+        "id": "-234",
+        "nome": "Ética Profissional",
+        "nomeCurto": "ÉP",
+        "semestre": 5
       },
       {
-        "id": "*781",
-        "nome": "Matemática Discreta e Teoria dos Grafos",
-        "nomeCurto": "MDeTdG",
-        "semestre": 4
+        "id": "*463",
+        "nome": "Extensão I",
+        "nomeCurto": "EI",
+        "semestre": 5
       },
       {
-        "id": "-529",
-        "nome": "Programação Orientada a Objetos",
-        "nomeCurto": "POaO",
-        "semestre": 4
+        "id": "*683",
+        "nome": "Laboratório de Circuitos Elétricos I",
+        "nomeCurto": "Lab.Circ.Ele.I",
+        "semestre": 5
       },
       {
-        "id": "*1277",
-        "nome": "Trasnmissão e Comunicação de Dados",
-        "nomeCurto": "TeCdD",
-        "semestre": 4
+        "id": "*987",
+        "nome": "Programação Web",
+        "nomeCurto": "PW",
+        "semestre": 5
       }
     ],
-    "nome": "DCOM 7844.4 Engenh. Comput.",
-    "semestre": 4
+    "nome": "DCOM 7844.5 Engenh. Comput.",
+    "semestre": 5
   }
 }

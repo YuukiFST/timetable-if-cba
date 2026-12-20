@@ -1,28 +1,103 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "-510",
+        "professor": "Raquel Louzada",
+        "sala": "DINFRA",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "-545",
+        "professor": "Raquel Louzada, Weverton Costa",
+        "sala": "DINFRA",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "-369",
+        "professor": "Luiz Canto",
+        "sala": "DINFRA",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "-496",
+        "professor": "Geraldo Almeida",
+        "sala": "DINFRA",
+        "slot": 12
+      },
+      {
         "diaSemana": 5,
-        "horaFim": "10:20",
-        "horaInicio": "07:00",
-        "materiaId": "*694",
-        "professor": "Otavio Carvalho",
-        "slot": 0
+        "horaFim": "13:45",
+        "horaInicio": "09:35",
+        "materiaId": "*1288",
+        "professor": "Orlando Júnior",
+        "sala": "DINFRA",
+        "slot": 3
+      },
+      {
+        "diaSemana": 5,
+        "horaFim": "17:50",
+        "horaInicio": "14:30",
+        "materiaId": "*829",
+        "professor": "Orlando Júnior",
+        "slot": 8
       }
     ],
     "cursoId": "dinfra-2641-tecnol-geop",
     "id": "t150",
     "materias": [
       {
-        "id": "*694",
-        "nome": "Legislação Fundiária EAD",
-        "nomeCurto": "Legislação Fundiária EAD",
-        "semestre": 4
+        "id": "-369",
+        "nome": "Interpretação de Imagem",
+        "nomeCurto": "Interpretação de Imagem",
+        "semestre": 5
+      },
+      {
+        "id": "*829",
+        "nome": "Modelagem de Banco de Dados Espacial EAD",
+        "nomeCurto": "Modelagem de Banco de Dados Espacial EAD",
+        "semestre": 5
+      },
+      {
+        "id": "-496",
+        "nome": "Planejamento Espacial",
+        "nomeCurto": "Planejamento Espacial",
+        "semestre": 5
+      },
+      {
+        "id": "-510",
+        "nome": "Processamento Digital de Imagens",
+        "nomeCurto": "Processamento Digital de Imagens",
+        "semestre": 5
+      },
+      {
+        "id": "-545",
+        "nome": "Projeto Integrador",
+        "nomeCurto": "Proj.Int.",
+        "semestre": 5
+      },
+      {
+        "id": "*1288",
+        "nome": "WEB GIS EAD",
+        "nomeCurto": "WEB GIS EAD",
+        "semestre": 5
       }
     ],
-    "nome": "DINFRA 2641.4N Tecnol. Geop.",
-    "semestre": 4
+    "nome": "DINFRA 2641.5N Tecnol. Geop.",
+    "semestre": 5
   }
 }

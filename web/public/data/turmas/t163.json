@@ -1,104 +1,158 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "20:30",
+        "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*459",
-        "professor": "Angela Rocha",
-        "sala": "B-111",
+        "materiaId": "*446",
+        "professor": "Vinicius Barros",
+        "sala": "B-110",
         "slot": 12
       },
       {
-        "diaSemana": 0,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*1170",
-        "professor": "Angela Rocha",
+        "diaSemana": 1,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*802",
+        "professor": "Ilço Júnior",
         "sala": "B-111",
-        "slot": 14
+        "slot": 10
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-312",
+        "professor": "Alan Sato",
+        "sala": "B-110",
+        "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*447",
+        "professor": "Hugo Cedro",
+        "sala": "B-110",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*802",
+        "professor": "Ilço Júnior",
+        "sala": "B-110",
+        "slot": 10
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*444",
-        "professor": "Clóvis Junior",
-        "sala": "B-111",
+        "materiaId": "-454",
+        "professor": "Eloísa Azeredo",
+        "sala": "B-110",
         "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
-        "horaInicio": "18:50",
-        "materiaId": "-451",
-        "professor": "Ilço Júnior",
-        "sala": "B-108",
-        "slot": 12
+        "horaInicio": "20:45",
+        "materiaId": "*663",
+        "professor": "Marcos Valin",
+        "sala": "B-110",
+        "slot": 14
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*445",
-        "professor": "Vinicius Barros",
-        "sala": "B-111",
+        "materiaId": "*896",
+        "professor": "Douglas Carvalho",
+        "sala": "B-110",
+        "slot": 12
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*925",
+        "professor": "Alan Sato",
+        "sala": "B-110",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
-        "horaInicio": "18:50",
-        "materiaId": "*1005",
-        "professor": "Noelto Teixeira",
-        "sala": "B-111",
-        "slot": 12
+        "horaInicio": "20:45",
+        "materiaId": "*926",
+        "professor": "Alan Sato",
+        "sala": "B-110",
+        "slot": 14
       }
     ],
     "cursoId": "dinfra-0140063-eng-civil",
     "id": "t163",
     "materias": [
       {
-        "id": "*444",
-        "nome": "Estruturas de Aço",
-        "nomeCurto": "Estruturas de Aço",
-        "semestre": 7
+        "id": "*446",
+        "nome": "Estruturas de Concreto Armado II",
+        "nomeCurto": "Estruturas de Concreto Armado II",
+        "semestre": 8
       },
       {
-        "id": "*445",
-        "nome": "Estruturas de Concreto Armado I",
-        "nomeCurto": "Estruturas de Concreto Armado I",
-        "semestre": 7
+        "id": "*447",
+        "nome": "Estruturas de Madeira",
+        "nomeCurto": "Estruturas de Madeira",
+        "semestre": 8
       },
       {
-        "id": "*459",
-        "nome": "Execução de Instalações Prediais",
-        "nomeCurto": "Execução de Instalações Prediais",
-        "semestre": 7
+        "id": "-312",
+        "nome": "Gestão de Projetos",
+        "nomeCurto": "Gest. Proj.",
+        "semestre": 8
       },
       {
-        "id": "-451",
-        "nome": "Mecânica dos Solos",
-        "nomeCurto": "Mecânica dos Solos",
-        "semestre": 7
+        "id": "*663",
+        "nome": "Integração de Sistemas Construtivos I",
+        "nomeCurto": "Integração de Sistemas Construtivos I",
+        "semestre": 8
       },
       {
-        "id": "*1005",
-        "nome": "Projeto de Estradas e Infraestrutura Viária",
-        "nomeCurto": "Projeto de Estradas e Infraestrutura Viária",
-        "semestre": 7
+        "id": "*802",
+        "nome": "Mecânica do Solos Aplicada",
+        "nomeCurto": "Mecânica do Solos Aplicada",
+        "semestre": 8
       },
       {
-        "id": "*1170",
-        "nome": "Sistemas de Proteção",
-        "nomeCurto": "Sistemas de Proteção",
-        "semestre": 7
+        "id": "-454",
+        "nome": "Metodologia Científica",
+        "nomeCurto": "Metodologia Científica",
+        "semestre": 8
+      },
+      {
+        "id": "*896",
+        "nome": "Pavimentação",
+        "nomeCurto": "Pavimentação",
+        "semestre": 8
+      },
+      {
+        "id": "*925",
+        "nome": "Planejamento Financeiro da Obra",
+        "nomeCurto": "Planejamento Financeiro da Obra",
+        "semestre": 8
+      },
+      {
+        "id": "*926",
+        "nome": "Planejamento Físico da Obra",
+        "nomeCurto": "Planejamento Físico da Obra",
+        "semestre": 8
       }
     ],
-    "nome": "DINFRA 0140063.7N Eng. Civil",
-    "semestre": 7
+    "nome": "DINFRA 0140063.8N Eng. Civil",
+    "semestre": 8
   }
 }

@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-20T11:40:41.145Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 0,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*485",
+        "professor": "Wescley Souza",
+        "slot": 10
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "15:15",
+        "horaInicio": "13:45",
+        "materiaId": "-76",
+        "professor": "Marcos Paulo",
+        "sala": "B-003",
+        "slot": 7
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*485",
+        "professor": "Wescley Souza",
+        "sala": "DEEA E007 Lab. Física",
+        "slot": 8
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-76",
+        "professor": "Marcos Paulo",
+        "sala": "B-201",
+        "slot": 6
+      }
+    ],
+    "cursoId": "deea-6144-engenharia-de-controle-e-automacao",
+    "id": "t57",
+    "materias": [
+      {
+        "id": "-76",
+        "nome": "Cálculo Diferencial e Integral I",
+        "nomeCurto": "Cálculo I",
+        "semestre": 1
+      },
+      {
+        "id": "*485",
+        "nome": "Física Geral e Experimental I",
+        "nomeCurto": "FGeEI",
+        "semestre": 1
+      }
+    ],
+    "nome": "DEEA 6144.1 Engenharia de Controle e Automação",
+    "semestre": 1
+  }
+}

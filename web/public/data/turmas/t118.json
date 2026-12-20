@@ -1,158 +1,177 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "09:15",
+        "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-437",
-        "professor": "Vicente Filho",
-        "sala": "B-124",
+        "materiaId": "-258",
+        "professor": "Haline Josefa",
+        "sala": "B-212",
         "slot": 0
       },
       {
         "diaSemana": 0,
-        "horaFim": "11:05",
-        "horaInicio": "09:35",
-        "materiaId": "-258",
-        "professor": "Haline Josefa",
-        "sala": "B-124",
-        "slot": 3
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-650",
+        "professor": "Marlene Renck",
+        "sala": "B-212",
+        "slot": 2
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-331",
+        "professor": "Manuela Arruda",
+        "sala": "B-212",
+        "slot": 4
       },
       {
         "diaSemana": 1,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-392",
-        "professor": "Arivan",
-        "sala": "B-124",
+        "materiaId": "-287",
+        "professor": "Alessandra Fagundes",
+        "sala": "B-212",
         "slot": 0
       },
       {
         "diaSemana": 1,
-        "horaFim": "10:20",
+        "horaFim": "09:15",
         "horaInicio": "08:30",
-        "materiaId": "*691",
-        "professor": "José Vinicius",
-        "sala": "B-124",
+        "materiaId": "-402",
+        "professor": "Walkyria Mandu",
+        "sala": "B-212",
         "slot": 2
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "10:20",
+        "horaInicio": "09:35",
+        "materiaId": "-402",
+        "professor": "Walkyria Mandu",
+        "sala": "B-212",
+        "slot": 3
       },
       {
         "diaSemana": 1,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-331",
-        "professor": "Manuela Arruda",
-        "sala": "B-124",
+        "materiaId": "*691",
+        "professor": "José Vinicius",
+        "sala": "B-212",
         "slot": 4
       },
       {
         "diaSemana": 2,
-        "horaFim": "09:15",
-        "horaInicio": "07:45",
-        "materiaId": "-69",
-        "professor": "Liandra Cristine",
-        "sala": "B-124",
-        "slot": 1
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-571",
+        "professor": "Danilo Flumignan",
+        "sala": "B-212",
+        "slot": 2
       },
       {
         "diaSemana": 2,
-        "horaFim": "11:05",
-        "horaInicio": "09:35",
-        "materiaId": "*571",
-        "professor": "Yasmim Rocha",
-        "sala": "B-124",
-        "slot": 3
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-69",
+        "professor": "Liandra Cristine",
+        "sala": "B-212",
+        "slot": 4
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "13:45",
+        "horaInicio": "13:00",
+        "materiaId": "-402",
+        "professor": "Walkyria Mandu",
+        "sala": "B-212",
+        "slot": 6
       },
       {
         "diaSemana": 2,
         "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-206",
-        "professor": "Arthur Farias",
-        "sala": "B-124",
-        "slot": 6
+        "horaInicio": "13:45",
+        "materiaId": "-437",
+        "professor": "Vicente Filho",
+        "sala": "B-212",
+        "slot": 7
       },
       {
         "diaSemana": 2,
         "horaFim": "15:15",
         "horaInicio": "14:30",
-        "materiaId": "-402",
-        "professor": "Walkyria Mandu",
-        "sala": "B-124",
+        "materiaId": "-437",
+        "professor": "Vicente Filho",
+        "sala": "B-212",
         "slot": 8
       },
       {
         "diaSemana": 2,
         "horaFim": "16:20",
         "horaInicio": "15:35",
-        "materiaId": "-402",
-        "professor": "Walkyria Mandu",
-        "sala": "B-124",
+        "materiaId": "-437",
+        "professor": "Vicente Filho",
+        "sala": "B-212",
         "slot": 9
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "17:05",
-        "horaInicio": "16:20",
-        "materiaId": "-402",
-        "professor": "Walkyria Mandu",
-        "slot": 10
       },
       {
         "diaSemana": 3,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-571",
-        "professor": "Danilo Flumignan",
-        "sala": "B-124",
+        "materiaId": "*1034",
+        "professor": "Rafael Simões",
+        "sala": "B-212",
         "slot": 0
       },
       {
         "diaSemana": 3,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-650",
-        "professor": "Claudyanne Almeida",
-        "sala": "B-124",
+        "materiaId": "-179",
+        "professor": "Igor Joaquim Silva",
+        "sala": "B-212",
         "slot": 2
       },
       {
         "diaSemana": 3,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-179",
-        "professor": "Igor Joaquim Silva",
-        "sala": "B-124",
+        "materiaId": "*571",
+        "professor": "Yasmim Rocha",
+        "sala": "B-212",
         "slot": 4
       },
       {
         "diaSemana": 4,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-287",
-        "professor": "Alessandra Fagundes",
-        "sala": "B-124",
+        "materiaId": "-206",
+        "professor": "Arthur Farias",
+        "sala": "B-212",
         "slot": 0
       },
       {
         "diaSemana": 4,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "*1034",
-        "professor": "Antonio Gonçalves",
-        "sala": "DCOM",
+        "materiaId": "*43",
+        "professor": "Marli Spolidoro",
+        "sala": "B-212",
         "slot": 2
       },
       {
         "diaSemana": 4,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "*43",
-        "professor": "Marli Spolidoro",
-        "sala": "B-124",
+        "materiaId": "-392",
+        "professor": "Arivan Silva",
+        "sala": "B-212",
         "slot": 4
       }
     ],
@@ -250,7 +269,7 @@
         "semestre": 3
       }
     ],
-    "nome": "DGH 7531.3AI Even. Integ.",
+    "nome": "DGH 7531.3BI Even. Integ.",
     "semestre": 3
   }
 }

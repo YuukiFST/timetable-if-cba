@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,26 +7,44 @@
         "diaSemana": 0,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-330",
-        "professor": "Marcos de Melo",
-        "sala": "B-110",
+        "materiaId": "-624",
+        "professor": "Hérida Reis",
+        "sala": "DINFRA",
+        "slot": 6
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-630",
+        "professor": "Moises Santiago Ribeiro",
+        "sala": "DINFRA",
         "slot": 6
       },
       {
         "diaSemana": 0,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-649",
-        "professor": "Christiany Fonseca",
-        "sala": "B-110",
+        "materiaId": "-68",
+        "professor": "Hérica Nabuco",
+        "sala": "DINFRA",
         "slot": 8
       },
       {
         "diaSemana": 0,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-68",
-        "professor": "Hérica Nabuco",
+        "materiaId": "-631",
+        "professor": "Moises Santiago Ribeiro",
+        "sala": "DINFRA",
+        "slot": 10
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-633",
+        "professor": "Hérida Reis",
         "sala": "DINFRA",
         "slot": 10
       },
@@ -34,54 +52,45 @@
         "diaSemana": 1,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-257",
-        "professor": "Luciano Schlaucher",
-        "sala": "B-110",
+        "materiaId": "-570",
+        "professor": "Mônica Bidarra",
+        "sala": "B-107",
         "slot": 6
       },
       {
         "diaSemana": 1,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-244",
-        "professor": "Hilda Regina Olea",
-        "sala": "B-110",
+        "materiaId": "-391",
+        "professor": "Weslley Siqueira",
+        "sala": "B-107",
         "slot": 8
       },
       {
         "diaSemana": 1,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-570",
-        "professor": "Mônica Bidarra",
-        "sala": "B-110",
+        "materiaId": "-244",
+        "professor": "Regina Olea",
+        "sala": "B-107",
         "slot": 10
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "08:30",
-        "horaInicio": "07:00",
-        "materiaId": "-178",
-        "professor": "Edézio",
-        "sala": "B-110",
-        "slot": 0
       },
       {
         "diaSemana": 2,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-286",
-        "professor": "Alessandra Fagundes",
-        "sala": "B-110",
+        "materiaId": "-178",
+        "professor": "Edézio Moreira",
+        "sala": "B-107",
         "slot": 2
       },
       {
         "diaSemana": 2,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-608",
-        "professor": "Roberto Souto",
-        "sala": "DINFRA",
+        "materiaId": "-330",
+        "professor": "Substituto HISTÓRIA",
+        "sala": "B-107",
         "slot": 4
       },
       {
@@ -97,82 +106,73 @@
         "diaSemana": 2,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-478",
-        "professor": "Marcio Antunes",
-        "sala": "DINFRA",
+        "materiaId": "-286",
+        "professor": "Stephanie Freire",
+        "sala": "B-107",
         "slot": 8
       },
       {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-478",
+        "professor": "Patricia Rausch",
+        "sala": "DINFRA",
+        "slot": 10
+      },
+      {
         "diaSemana": 3,
-        "horaFim": "15:15",
+        "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-401",
-        "professor": "Edsonia de Souza Oliveira Melo",
-        "sala": "B-110",
+        "materiaId": "-608",
+        "professor": "Roberto Souto",
+        "sala": "DINFRA",
         "slot": 6
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:05",
+        "horaInicio": "14:30",
+        "materiaId": "-401",
+        "professor": "Maristela Guimarães",
+        "sala": "B-107",
+        "slot": 8
       },
       {
         "diaSemana": 4,
         "horaFim": "09:15",
-        "horaInicio": "07:00",
-        "materiaId": "-436",
-        "professor": "Adriano Sales",
-        "sala": "B-104",
-        "slot": 0
+        "horaInicio": "07:45",
+        "materiaId": "-741",
+        "professor": "Luiz Canto",
+        "sala": "B-211",
+        "slot": 1
       },
       {
         "diaSemana": 4,
-        "horaFim": "11:05",
+        "horaFim": "11:50",
         "horaInicio": "09:35",
-        "materiaId": "-391",
-        "professor": "Weslley Siqueira",
-        "sala": "B-104",
+        "materiaId": "-436",
+        "professor": "Adriano Sales",
+        "sala": "B-107",
         "slot": 3
       },
       {
         "diaSemana": 4,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-741",
-        "professor": "Luiz Canto",
-        "sala": "B-110",
+        "materiaId": "-257",
+        "professor": "Luciano Schlaucher",
+        "sala": "B-107",
         "slot": 6
       },
       {
         "diaSemana": 4,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-624",
-        "professor": "Hérida Reis",
-        "sala": "DINFRA",
+        "materiaId": "-649",
+        "professor": "Christiany Fonseca",
+        "sala": "B-107",
         "slot": 8
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-631",
-        "professor": "Moises Santiago Ribeiro",
-        "sala": "DINFRA",
-        "slot": 8
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-631",
-        "professor": "Moises Santiago Ribeiro",
-        "sala": "DINFRA",
-        "slot": 10
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-633",
-        "professor": "Hérida Reis",
-        "sala": "DINFRA",
-        "slot": 10
       }
     ],
     "cursoId": "dinfra-2631-agrim-integ",
@@ -269,6 +269,12 @@
         "semestre": 2
       },
       {
+        "id": "-630",
+        "nome": "Sistemas de informações Geográficas",
+        "nomeCurto": "Sistemas de informações Geográficas",
+        "semestre": 2
+      },
+      {
         "id": "-631",
         "nome": "Sistemas de Informações Geográficas",
         "nomeCurto": "Sistemas de Informações Geográficas",
@@ -287,7 +293,7 @@
         "semestre": 2
       }
     ],
-    "nome": "DINFRA 2631.2AV Agrim. Integ.",
+    "nome": "DINFRA 2631.2BV Agrim. Integ.",
     "semestre": 2
   }
 }

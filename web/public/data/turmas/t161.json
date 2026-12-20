@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,112 +7,98 @@
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*1108",
-        "professor": "Clóvis Junior",
+        "materiaId": "-535",
+        "professor": "Rafael Máximo",
+        "sala": "B-108",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*541",
+        "professor": "Ilço Júnior",
         "sala": "B-108",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
-        "horaInicio": "18:50",
-        "materiaId": "-684",
-        "professor": "Angela Rocha",
-        "slot": 12
+        "horaInicio": "20:45",
+        "materiaId": "*601",
+        "professor": "Kamila Oliveira",
+        "sala": "B-108",
+        "slot": 14
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*997",
-        "professor": "Héllyda Sacal",
-        "sala": "DINFRA",
-        "slot": 12
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*828",
+        "materiaId": "*1026",
         "professor": "Kamila Oliveira",
-        "sala": "DINFRA",
+        "sala": "B-108",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-432",
-        "professor": "Luis Paoli",
-        "sala": "B-101",
-        "slot": 14
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*600",
-        "professor": "Calina Barros",
+        "materiaId": "*603",
+        "professor": "André Abreu",
         "sala": "B-108",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-597",
-        "professor": "Adelson Ribeiro",
+        "horaInicio": "18:50",
+        "materiaId": "*1110",
+        "professor": "Hugo Cedro",
         "sala": "B-108",
-        "slot": 14
+        "slot": 12
       }
     ],
     "cursoId": "dinfra-0140063-eng-civil",
     "id": "t161",
     "materias": [
       {
-        "id": "*600",
-        "nome": "Hidráulica Geral",
-        "nomeCurto": "Hidráulica Geral",
-        "semestre": 5
+        "id": "*541",
+        "nome": "Geologia para engenharia",
+        "nomeCurto": "GpE",
+        "semestre": 6
       },
       {
-        "id": "-432",
-        "nome": "Matemática Financeira",
-        "nomeCurto": "MAT F",
-        "semestre": 5
+        "id": "*601",
+        "nome": "Hidrologia aplicada à Eng. Civil",
+        "nomeCurto": "Hidrologia",
+        "semestre": 6
       },
       {
-        "id": "*828",
-        "nome": "Modelagem da Informação da Construção",
-        "nomeCurto": "Modelagem da Informação da Construção",
-        "semestre": 5
+        "id": "*603",
+        "nome": "Hiperestática",
+        "nomeCurto": "HipEst",
+        "semestre": 6
       },
       {
-        "id": "*997",
-        "nome": "Projeto de Arquitetura",
-        "nomeCurto": "ProjArq",
-        "semestre": 5
+        "id": "-535",
+        "nome": "Projeto de Instalações Elétricas",
+        "nomeCurto": "ProjIEletr",
+        "semestre": 6
       },
       {
-        "id": "*1108",
-        "nome": "Resistência dos Materiais I",
-        "nomeCurto": "RMI",
-        "semestre": 5
+        "id": "*1026",
+        "nome": "Projeto Hidrossanitário",
+        "nomeCurto": "ProjHidro",
+        "semestre": 6
       },
       {
-        "id": "-597",
-        "nome": "Saúde e Segurança no Trabalho",
-        "nomeCurto": "Saúde e Segurança no Trabalho",
-        "semestre": 5
-      },
-      {
-        "id": "-684",
-        "nome": "Tecnologia das Construções II",
-        "nomeCurto": "Tecnologia das Construções II",
-        "semestre": 5
+        "id": "*1110",
+        "nome": "Resistência dos Materiais II",
+        "nomeCurto": "RMII",
+        "semestre": 6
       }
     ],
-    "nome": "DINFRA 0140063.5N Eng. Civil",
-    "semestre": 5
+    "nome": "DINFRA 0140063.6N Eng. Civil",
+    "semestre": 6
   }
 }

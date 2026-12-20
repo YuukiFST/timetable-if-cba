@@ -1,96 +1,113 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-39",
+        "professor": "Ruy Oliveira",
+        "sala": "B-007",
+        "slot": 6
+      },
+      {
+        "diaSemana": 0,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "*129",
-        "professor": "Jefferson Bento",
-        "sala": "B-003",
+        "materiaId": "-39",
+        "professor": "Ruy Oliveira",
+        "sala": "B-201",
         "slot": 8
       },
       {
         "diaSemana": 0,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "*296",
-        "professor": "Paulo Lenço",
-        "sala": "B-110",
+        "materiaId": "*485",
+        "professor": "Wescley Souza",
         "slot": 10
       },
       {
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-167",
-        "professor": "Fabricio Moraes",
-        "sala": "B-211",
+        "materiaId": "-95",
+        "professor": "Simone Raquel",
+        "sala": "B-004",
         "slot": 12
       },
       {
         "diaSemana": 1,
+        "horaFim": "15:15",
+        "horaInicio": "13:45",
+        "materiaId": "-76",
+        "professor": "Marcos Paulo",
+        "sala": "B-003",
+        "slot": 7
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:05",
+        "horaInicio": "15:35",
+        "materiaId": "-23",
+        "professor": "Paulo Lopes",
+        "sala": "DCOM",
+        "slot": 9
+      },
+      {
+        "diaSemana": 2,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "*503",
-        "professor": "Lia Costa",
-        "sala": "B-007",
+        "materiaId": "-17",
+        "professor": "Willian Pereira",
+        "sala": "B-003",
         "slot": 6
       },
       {
-        "diaSemana": 1,
+        "diaSemana": 2,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-22",
-        "professor": "Pedro Clarindo",
-        "sala": "B-205",
+        "materiaId": "*485",
+        "professor": "Wescley Souza",
+        "sala": "DEEA E007 Lab. Física",
         "slot": 8
       },
       {
-        "diaSemana": 1,
+        "diaSemana": 2,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-22",
-        "professor": "Pedro Clarindo",
+        "materiaId": "-23",
+        "professor": "Paulo Lopes",
         "sala": "DCOM",
         "slot": 10
       },
       {
         "diaSemana": 2,
-        "horaFim": "15:15",
-        "horaInicio": "13:45",
-        "materiaId": "*1068",
-        "professor": "Cláudia Nehme",
-        "sala": "B-007",
-        "slot": 7
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "17:05",
-        "horaInicio": "15:35",
-        "materiaId": "*129",
-        "professor": "Jefferson Bento",
-        "sala": "B-104",
-        "slot": 9
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-454",
+        "professor": "Juliana Silva",
+        "sala": "DCOM",
+        "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "*671",
-        "professor": "Valtemir Nascimento",
-        "sala": "DCOM",
+        "materiaId": "-76",
+        "professor": "Marcos Paulo",
+        "sala": "B-201",
         "slot": 6
       },
       {
         "diaSemana": 4,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "*503",
-        "professor": "Lia Costa",
-        "sala": "B-105",
+        "materiaId": "-17",
+        "professor": "Willian Pereira",
+        "sala": "B-201",
         "slot": 8
       }
     ],
@@ -98,49 +115,49 @@
     "id": "t45",
     "materias": [
       {
-        "id": "-22",
-        "nome": "Algoritmos I",
-        "nomeCurto": "AI",
-        "semestre": 1
+        "id": "-17",
+        "nome": "Álgebra Linear",
+        "nomeCurto": "AL",
+        "semestre": 2
       },
       {
-        "id": "*129",
-        "nome": "Calculo Vetorial e Geometria Analítica",
-        "nomeCurto": "Cal. VGA",
-        "semestre": 1
+        "id": "-23",
+        "nome": "Algoritmos II",
+        "nomeCurto": "Algorit. II",
+        "semestre": 2
       },
       {
-        "id": "*296",
-        "nome": "Desenho Técnico em Ambiente Computacional",
-        "nomeCurto": "DTeAC",
-        "semestre": 1
+        "id": "-39",
+        "nome": "Arquitetura e Organização de Computadores",
+        "nomeCurto": "Arq Org",
+        "semestre": 2
       },
       {
-        "id": "-167",
-        "nome": "Economia ",
-        "nomeCurto": "ECON",
-        "semestre": 1
+        "id": "-76",
+        "nome": "Cálculo Diferencial e Integral I",
+        "nomeCurto": "Cálculo I",
+        "semestre": 2
       },
       {
-        "id": "*503",
-        "nome": "Fundamentos da Matemática",
-        "nomeCurto": "FdM",
-        "semestre": 1
+        "id": "-95",
+        "nome": "Ciências do Ambiente",
+        "nomeCurto": "Ciên Amb",
+        "semestre": 2
       },
       {
-        "id": "*671",
-        "nome": "Introdução à Engenharia da Computação",
-        "nomeCurto": "IàEdC",
-        "semestre": 1
+        "id": "*485",
+        "nome": "Física Geral e Experimental I",
+        "nomeCurto": "FGeEI",
+        "semestre": 2
       },
       {
-        "id": "*1068",
-        "nome": "Química Geral e Ciência dos Materiais",
-        "nomeCurto": "QGeCdM",
-        "semestre": 1
+        "id": "-454",
+        "nome": "Metodologia Científica",
+        "nomeCurto": "Metodologia Científica",
+        "semestre": 2
       }
     ],
-    "nome": "DCOM 7844.1 Engenh. Comput.",
-    "semestre": 1
+    "nome": "DCOM 7844.2 Engenh. Comput.",
+    "semestre": 2
   }
 }

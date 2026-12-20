@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,42 +7,40 @@
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*993",
-        "professor": "Prof. Substituto DCOM",
-        "sala": "B-208",
+        "materiaId": "*1117",
+        "professor": "Guilherme Almeida",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*392",
-        "professor": "Ed Wilson Ferreira",
+        "materiaId": "*515",
+        "professor": "André Couto",
         "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*885",
-        "professor": "Constantino Dias",
-        "sala": "B-004",
+        "materiaId": "*455",
+        "professor": "Gerson Kida",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*523",
-        "professor": "Gerson Kida",
+        "materiaId": "*886",
+        "professor": "Ed Wilson Ferreira",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*181",
-        "professor": "André Couto",
+        "materiaId": "*994",
+        "professor": "Rafael Simões",
         "slot": 12
       }
     ],
@@ -50,37 +48,37 @@
     "id": "t55",
     "materias": [
       {
-        "id": "*181",
-        "nome": "Conectividade e Protocolo de Enlace",
-        "nomeCurto": "CePdE",
-        "semestre": 1
+        "id": "*455",
+        "nome": "Ética, Responsabilidade Profissional e Legislação de Dados",
+        "nomeCurto": "ÉRPeLdD",
+        "semestre": 2
       },
       {
-        "id": "*392",
-        "nome": "Endereçamento IP e Configuração Básica",
-        "nomeCurto": "EIeCB",
-        "semestre": 1
+        "id": "*515",
+        "nome": "Fundamentos de Roteamento IP",
+        "nomeCurto": "FdRI",
+        "semestre": 2
       },
       {
-        "id": "*523",
-        "nome": "Fundamentos e Arquitetura de Redes",
-        "nomeCurto": "FeAdR",
-        "semestre": 1
+        "id": "*886",
+        "nome": "Otimização e Segurança de Switch",
+        "nomeCurto": "OeSdS",
+        "semestre": 2
       },
       {
-        "id": "*885",
-        "nome": "Orientação e Acompanhamento",
-        "nomeCurto": "OeA",
-        "semestre": 1
+        "id": "*994",
+        "nome": "Projeto Aplicado 2",
+        "nomeCurto": "PA2",
+        "semestre": 2
       },
       {
-        "id": "*993",
-        "nome": "Projeto Aplicado 1",
-        "nomeCurto": "PA1",
-        "semestre": 1
+        "id": "*1117",
+        "nome": "Segmentação de Redes e Roteamento Inter-VLAN",
+        "nomeCurto": "SdReRI",
+        "semestre": 2
       }
     ],
-    "nome": "DCOM 1013445.1 Técnico em Redes de Comp. EaD",
-    "semestre": 1
+    "nome": "DCOM 1013445.2 Técnico em Redes de Comp. EaD",
+    "semestre": 2
   }
 }

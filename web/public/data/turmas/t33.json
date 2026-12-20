@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -8,16 +8,17 @@
         "horaFim": "08:30",
         "horaInicio": "07:00",
         "materiaId": "-177",
-        "professor": "Wagner Ribeiro",
+        "professor": "Sebastião G da Silva",
+        "sala": "B-002",
         "slot": 0
       },
       {
         "diaSemana": 0,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-248",
-        "professor": "Cristiano Cunha",
-        "sala": "B-205",
+        "materiaId": "-206",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "B-107",
         "slot": 2
       },
       {
@@ -25,116 +26,116 @@
         "horaFim": "11:50",
         "horaInicio": "10:20",
         "materiaId": "*1033",
-        "professor": "Rafael Rocha",
-        "sala": "B-201",
+        "professor": "Antonio Gonçalves",
+        "sala": "B-007",
         "slot": 4
       },
       {
         "diaSemana": 1,
         "horaFim": "09:15",
-        "horaInicio": "07:45",
-        "materiaId": "-206",
-        "professor": "Diogo Leite",
-        "sala": "D-015",
-        "slot": 1
+        "horaInicio": "07:00",
+        "materiaId": "*303",
+        "professor": "Antonio Gonçalves",
+        "sala": "B-003",
+        "slot": 0
       },
       {
         "diaSemana": 1,
         "horaFim": "11:50",
         "horaInicio": "09:35",
-        "materiaId": "*302",
-        "professor": "Samuel Bianch",
-        "sala": "B-211",
+        "materiaId": "-525",
+        "professor": "Custódio Junior",
+        "sala": "B-003",
         "slot": 3
       },
       {
         "diaSemana": 1,
         "horaFim": "15:15",
         "horaInicio": "13:00",
-        "materiaId": "-525",
-        "professor": "Custódio Junior",
-        "sala": "B-109",
+        "materiaId": "-428",
+        "professor": "Marcos Gonçalves",
+        "sala": "B-108",
         "slot": 6
       },
       {
         "diaSemana": 1,
-        "horaFim": "17:50",
+        "horaFim": "17:05",
         "horaInicio": "15:35",
-        "materiaId": "-428",
-        "professor": "Marcos Gonçalves",
-        "sala": "B-108",
+        "materiaId": "-248",
+        "professor": "Wescley Souza",
+        "sala": "B-004",
         "slot": 9
       },
       {
         "diaSemana": 2,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-565",
-        "professor": "Cláudia Nehme",
-        "sala": "D-015",
+        "materiaId": "-66",
+        "professor": "Lucimar Rodrigues",
+        "sala": "B-205",
         "slot": 0
       },
       {
         "diaSemana": 2,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-66",
-        "professor": "Lucimar Rodrigues",
-        "sala": "D-015",
+        "materiaId": "-392",
+        "professor": "João Freitas",
+        "sala": "DCOM",
         "slot": 2
       },
       {
         "diaSemana": 2,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-392",
-        "professor": "João Freitas",
-        "sala": "DCOM",
+        "materiaId": "-565",
+        "professor": "Cláudia Nehme",
+        "sala": "B-205",
         "slot": 4
       },
       {
         "diaSemana": 3,
         "horaFim": "09:15",
         "horaInicio": "07:00",
-        "materiaId": "*303",
-        "professor": "Érica Figueiredo",
-        "sala": "DCOM",
+        "materiaId": "-398",
+        "professor": "Soila Canam",
+        "sala": "B-003",
         "slot": 0
       },
       {
         "diaSemana": 3,
         "horaFim": "11:50",
         "horaInicio": "09:35",
-        "materiaId": "-398",
-        "professor": "Soila Canam",
-        "sala": "D-015",
+        "materiaId": "*302",
+        "professor": "Samuel Bianch",
+        "sala": "B-201",
         "slot": 3
       },
       {
         "diaSemana": 4,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-283",
-        "professor": "Marcelo Barbosa",
-        "sala": "D-015",
+        "materiaId": "-326",
+        "professor": "Cátia Cristina de Almeida",
+        "sala": "B-106",
         "slot": 0
       },
       {
         "diaSemana": 4,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-326",
-        "professor": "Cátia Cristina de Almeida",
-        "sala": "B-106",
+        "materiaId": "-646",
+        "professor": "Claudyanne Almeida",
+        "sala": "B-213",
         "slot": 2
       },
       {
         "diaSemana": 4,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-646",
-        "professor": "Claudyanne Almeida",
-        "sala": "D-015",
+        "materiaId": "-283",
+        "professor": "Marcelo Barbosa",
+        "sala": "B-004",
         "slot": 4
       }
     ],
@@ -232,7 +233,7 @@
         "semestre": 3
       }
     ],
-    "nome": "DCOM 7131.3A Inform. Integ.",
+    "nome": "DCOM 7131.3B Inform. Integ.",
     "semestre": 3
   }
 }

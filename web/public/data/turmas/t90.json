@@ -1,291 +1,190 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
-        "materiaId": "-285",
-        "professor": "Stephanie Freire",
-        "slot": 4
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-150",
+        "professor": "José Martins",
+        "sala": "DEEA E113 Lab. Informatica",
+        "slot": 12
       },
       {
         "diaSemana": 0,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-329",
-        "sala": "B-222",
-        "slot": 6
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-400",
-        "professor": "Dagoberto",
-        "sala": "B-106",
-        "slot": 8
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*344",
-        "professor": "Carlos Eduardo",
-        "sala": "B-210",
-        "slot": 10
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-150",
+        "professor": "José Martins",
+        "sala": "DEEA E113 Lab. Informatica",
+        "slot": 14
       },
       {
         "diaSemana": 1,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*386",
+        "professor": "João Lira",
+        "sala": "DEEA E102 Lab. Eletrônica",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*386",
+        "professor": "Flavilene Souza",
+        "sala": "DEEA E113 Lab. Informatica",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*386",
+        "professor": "João Lira",
+        "sala": "DEEA E102 Lab. Eletrônica",
+        "slot": 14
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*386",
+        "professor": "Flavilene Souza",
+        "sala": "DEEA E113 Lab. Informatica",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-411",
+        "professor": "Fabiano Pádua",
+        "sala": "DEEA E105 Lab. Informática",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-201",
+        "professor": "Edelson Duarte",
+        "sala": "DEEA E105 Lab. Informática",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*153",
+        "professor": "João Lira",
+        "sala": "DEEA E102 Lab. Eletrônica",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*153",
+        "professor": "Robson Pereira",
+        "sala": "DEEA E113 Lab. Informatica",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*153",
+        "professor": "João Lira",
+        "sala": "DEEA E102 Lab. Eletrônica",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*153",
+        "professor": "Robson Pereira",
+        "sala": "DEEA E113 Lab. Informatica",
+        "slot": 14
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*650",
+        "professor": "Eudinei Silva",
+        "sala": "DEEA E111 Lab. Acion. Elétricos",
+        "slot": 12
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*650",
+        "professor": "Eudinei Silva",
+        "sala": "DEEA E111 Lab. Acion. Elétricos",
+        "slot": 14
+      },
+      {
+        "diaSemana": 5,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-435",
-        "professor": "Anderson Assuncao",
-        "sala": "B-107",
+        "materiaId": "*962",
+        "professor": "Elzio Metello",
         "slot": 4
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-400",
-        "professor": "Dagoberto",
-        "sala": "B-106",
-        "slot": 6
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-256",
-        "professor": "Edson Ferreira",
-        "sala": "B-222",
-        "slot": 8
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-244",
-        "professor": "Livio Wogel",
-        "sala": "B-103",
-        "slot": 10
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "13:45",
-        "materiaId": "-192",
-        "professor": "Djalma Campos",
-        "sala": "DEEA E118 Lab. Eletrônica",
-        "slot": 7
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "13:45",
-        "materiaId": "*1030",
-        "professor": "Andrei Coimbra",
-        "sala": "B-109",
-        "slot": 7
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*295",
-        "professor": "Armindo Neto",
-        "sala": "DEEA E101 Lab. Eletrônica",
-        "slot": 10
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*373",
-        "professor": "Djalma Campos",
-        "sala": "B-124",
-        "slot": 10
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "08:30",
-        "horaInicio": "07:00",
-        "materiaId": "-381",
-        "professor": "Rosemary Mendes",
-        "sala": "B-222",
-        "slot": 0
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
-        "materiaId": "-67",
-        "professor": "Fabiane Batista",
-        "sala": "B-222",
-        "slot": 2
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
-        "materiaId": "-435",
-        "professor": "Anderson Assuncao",
-        "sala": "B-107",
-        "slot": 4
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-569",
-        "professor": "Dirce Silva",
-        "sala": "B-201",
-        "slot": 6
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "*295",
-        "professor": "Prof. Substituto DEEA",
-        "sala": "DEEA E101 Lab. Eletrônica",
-        "slot": 8
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "*373",
-        "professor": "Djalma Campos",
-        "sala": "B-212",
-        "slot": 8
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "15:15",
-        "horaInicio": "13:00",
-        "materiaId": "-192",
-        "professor": "Luis Pedroso",
-        "sala": "DEEA E101 Lab. Eletrônica",
-        "slot": 6
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "15:15",
-        "horaInicio": "13:00",
-        "materiaId": "*1030",
-        "professor": "Andrei Coimbra",
-        "sala": "B-108",
-        "slot": 6
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "17:50",
-        "horaInicio": "15:35",
-        "materiaId": "-407",
-        "professor": "Constantino Dias",
-        "sala": "B-004",
-        "slot": 9
       }
     ],
-    "cursoId": "deea-7777-mecatronica-integrado-b",
+    "cursoId": "deea-1013225-automacao-industrial-subsequente",
     "id": "t90",
     "materias": [
       {
-        "id": "-67",
-        "nome": "Biologia I",
-        "nomeCurto": "BIO I",
+        "id": "*153",
+        "nome": "Circuitos Elétricos CC e CA",
+        "nomeCurto": "Circ. CC/CA",
         "semestre": 1
       },
       {
-        "id": "*295",
-        "nome": "Desenho Técnico e CAD",
-        "nomeCurto": "Des.Téc. CAD",
+        "id": "-150",
+        "nome": "Desenho Técnico",
+        "nomeCurto": "Desenho Técnico",
         "semestre": 1
       },
       {
-        "id": "*344",
-        "nome": "Educação Física I",
-        "nomeCurto": "EFI",
+        "id": "-201",
+        "nome": "Eletrônica Digital",
+        "nomeCurto": "Eletrônica Digital",
         "semestre": 1
       },
       {
-        "id": "-192",
-        "nome": "Eletricidade Básica",
-        "nomeCurto": "EB",
+        "id": "*386",
+        "nome": "Eletrônica Industrial",
+        "nomeCurto": "Eletr. Ind.",
         "semestre": 1
       },
       {
-        "id": "*373",
-        "nome": "Eletrônica Analógica",
-        "nomeCurto": "Eletr. A.",
+        "id": "*650",
+        "nome": "Instalação Elétrica Residencial e Predial",
+        "nomeCurto": "IEReP",
         "semestre": 1
       },
       {
-        "id": "-244",
-        "nome": "Filosofia I",
-        "nomeCurto": "FIL I",
-        "semestre": 1
-      },
-      {
-        "id": "-256",
-        "nome": "Física I",
-        "nomeCurto": "Física I",
-        "semestre": 1
-      },
-      {
-        "id": "-285",
-        "nome": "Geografia I",
-        "nomeCurto": "GEO I",
-        "semestre": 1
-      },
-      {
-        "id": "-329",
-        "nome": "Historia I",
-        "nomeCurto": "HIST I",
-        "semestre": 1
-      },
-      {
-        "id": "-381",
-        "nome": "Língua Espanhola",
-        "nomeCurto": "LE",
-        "semestre": 1
-      },
-      {
-        "id": "-400",
-        "nome": "Língua Portuguesa I",
-        "nomeCurto": "Lingua Portuguesa I",
-        "semestre": 1
-      },
-      {
-        "id": "-407",
-        "nome": "Linguagem de Programação",
+        "id": "-411",
+        "nome": "Lógica de Programação ",
         "nomeCurto": "LdP",
         "semestre": 1
       },
       {
-        "id": "-435",
-        "nome": "Matemática I",
-        "nomeCurto": "Matemática I",
-        "semestre": 1
-      },
-      {
-        "id": "*1030",
-        "nome": "Projeto Integrador I - Desenho PCI",
-        "nomeCurto": "PI1-DesPCI",
-        "semestre": 1
-      },
-      {
-        "id": "-569",
-        "nome": "Química I",
-        "nomeCurto": "QUI I",
+        "id": "*962",
+        "nome": "Processos Industriais – (EaD)",
+        "nomeCurto": "Proc. Ind. (EaD)",
         "semestre": 1
       }
     ],
-    "nome": "DEEA 7777.1B Mecatrônica Integrado B",
+    "nome": "DEEA 1013225.1N Automação Industrial Subsequente",
     "semestre": 1
   }
 }

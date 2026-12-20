@@ -1,134 +1,65 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 0,
+        "diaSemana": 2,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-601",
-        "professor": "Adelson Ribeiro",
+        "materiaId": "*693",
+        "sala": "B-211",
         "slot": 12
       },
       {
-        "diaSemana": 0,
+        "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*1284",
-        "professor": "Yasmim Rocha",
-        "slot": 14
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "15:15",
-        "horaInicio": "13:45",
         "materiaId": "-309",
-        "professor": "Danilo Herbert",
-        "slot": 7
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*1220",
-        "professor": "Yasmim Rocha",
-        "slot": 12
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*1208",
-        "professor": "Substituto ADM 2",
+        "sala": "B-211",
         "slot": 14
       },
       {
-        "diaSemana": 2,
+        "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*1219",
-        "professor": "Marli Spolidoro",
+        "materiaId": "*11",
+        "sala": "B-211",
         "slot": 12
       },
       {
-        "diaSemana": 2,
+        "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*1219",
-        "professor": "Marli Spolidoro",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*1217",
-        "professor": "Prof. Substituto TURISMO",
-        "slot": 12
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*707",
-        "professor": "Rosária Silva",
+        "materiaId": "*769",
+        "sala": "B-211",
         "slot": 14
       }
     ],
-    "cursoId": "dgh-013211-hospedagem-subsequente",
+    "cursoId": "dgh-concomitante-liceu-administracao",
     "id": "t133",
     "materias": [
       {
+        "id": "*11",
+        "nome": "Administração da Produção e Qualidade",
+        "nomeCurto": "AdPeQ"
+      },
+      {
         "id": "-309",
         "nome": "Gestão de Pessoas",
-        "nomeCurto": "GP",
-        "semestre": 2
+        "nomeCurto": "GP"
       },
       {
-        "id": "*707",
-        "nome": "Língua Espanhola Aplicada",
-        "nomeCurto": "LEA",
-        "semestre": 2
+        "id": "*693",
+        "nome": "Legislação Empresarial e Trabalhista",
+        "nomeCurto": "LEeT"
       },
       {
-        "id": "-601",
-        "nome": "Segurança do Trabalho",
-        "nomeCurto": "Seg-Trab",
-        "semestre": 2
-      },
-      {
-        "id": "*1208",
-        "nome": "Técnicas Administrativas para meios de hospedagem",
-        "nomeCurto": "TApmdh",
-        "semestre": 2
-      },
-      {
-        "id": "*1217",
-        "nome": "Técnicas de Reserva e Recepção",
-        "nomeCurto": "TdReR",
-        "semestre": 2
-      },
-      {
-        "id": "*1219",
-        "nome": "Técnicas em Alimentos e Bebidas",
-        "nomeCurto": "TeAeB",
-        "semestre": 2
-      },
-      {
-        "id": "*1220",
-        "nome": "Técnicas Operacionais em Eventos",
-        "nomeCurto": "TOeE",
-        "semestre": 2
-      },
-      {
-        "id": "*1284",
-        "nome": "Turismo em Mato Grosso",
-        "nomeCurto": "TeMG",
-        "semestre": 2
+        "id": "*769",
+        "nome": "Marketing e Vendas",
+        "nomeCurto": "MeV"
       }
     ],
-    "nome": "DGH 013211.2N - Hospedagem Subsequente",
-    "semestre": 2
+    "nome": "DGH - Concomitante Liceu Administração"
   }
 }

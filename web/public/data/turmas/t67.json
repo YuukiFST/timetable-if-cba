@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,132 +7,111 @@
         "diaSemana": 0,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-130",
-        "professor": "Walterley Moura",
-        "sala": "B-202",
+        "materiaId": "-561",
+        "professor": "Marco Castro",
+        "sala": "DEEA E105 Lab. Informática",
         "slot": 8
       },
       {
         "diaSemana": 0,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-596",
-        "professor": "Ronan Martins",
-        "sala": "DEEA E207 Lab. Robótica",
+        "materiaId": "-561",
+        "professor": "Marco Castro",
+        "sala": "DEEA E105 Lab. Informática",
         "slot": 10
       },
       {
-        "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-130",
-        "professor": "Walterley Moura",
-        "sala": "B-202",
-        "slot": 8
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-596",
-        "professor": "Ronan Martins",
-        "sala": "DEEA E207 Lab. Robótica",
-        "slot": 10
-      },
-      {
-        "diaSemana": 2,
+        "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*668",
-        "professor": "Fabricio Moraes",
-        "sala": "B-208",
+        "materiaId": "*1200",
+        "professor": "Edilson Silva",
+        "sala": "DEEA E103 Lab. Microcontroladores",
         "slot": 12
       },
       {
-        "diaSemana": 3,
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*1200",
+        "professor": "Edilson Silva",
+        "sala": "DEEA E103 Lab. Microcontroladores",
+        "slot": 14
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-55",
+        "professor": "Edilson Silva",
+        "sala": "DEEA E208 Lab. Automação Industrial",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-54",
+        "materiaId": "-55",
         "professor": "Edilson Silva",
         "sala": "DEEA E208 Lab. Automação Industrial",
         "slot": 8
       },
       {
-        "diaSemana": 3,
+        "diaSemana": 1,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-54",
+        "materiaId": "*1200",
         "professor": "Edilson Silva",
-        "sala": "DEEA E208 Lab. Automação Industrial",
+        "sala": "DEEA E105 Lab. Informática",
         "slot": 10
       },
       {
-        "diaSemana": 3,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*213",
-        "professor": "Ruan Carlos",
-        "slot": 10
-      },
-      {
-        "diaSemana": 3,
+        "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*213",
-        "professor": "Ruan Carlos",
+        "materiaId": "-601",
+        "professor": "Ademar Silva",
         "slot": 12
       },
       {
-        "diaSemana": 4,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-95",
-        "professor": "Simone Raquel",
-        "sala": "B-002",
-        "slot": 8
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-601",
+        "professor": "Ademar Silva",
+        "slot": 14
       }
     ],
     "cursoId": "deea-6144-engenharia-de-controle-e-automacao",
     "id": "t67",
     "materias": [
       {
-        "id": "-54",
-        "nome": "Automação e Supervisão de Processos I",
-        "nomeCurto": "Aut.Sup.Processos I",
-        "semestre": 9
+        "id": "-55",
+        "nome": "Automação e Supervisão de Processos II",
+        "nomeCurto": "Aut.Sup.Processos II",
+        "semestre": 10
       },
       {
-        "id": "-95",
-        "nome": "Ciências do Ambiente",
-        "nomeCurto": "Ciên Amb",
-        "semestre": 9
+        "id": "-561",
+        "nome": "Qualidade e Eficiência da Energia",
+        "nomeCurto": "QeEdE",
+        "semestre": 10
       },
       {
-        "id": "-130",
-        "nome": "Controle de Sistemas Discretos",
-        "nomeCurto": "Contr. Discretos",
-        "semestre": 9
+        "id": "-601",
+        "nome": "Segurança do Trabalho",
+        "nomeCurto": "Seg-Trab",
+        "semestre": 10
       },
       {
-        "id": "*213",
-        "nome": "Curricularização da Extensão II",
-        "nomeCurto": "CdEII",
-        "semestre": 9
-      },
-      {
-        "id": "*668",
-        "nome": "Introdução à Economia para Engenharia",
-        "nomeCurto": "Int.Economia",
-        "semestre": 9
-      },
-      {
-        "id": "-596",
-        "nome": "Robótica",
-        "nomeCurto": "Robótica",
-        "semestre": 9
+        "id": "*1200",
+        "nome": "TCC I",
+        "nomeCurto": "T",
+        "semestre": 10
       }
     ],
-    "nome": "DEEA 6144.9I Engenharia de Controle e Automação",
-    "semestre": 9
+    "nome": "DEEA 6144.10I Engenharia de Controle e Automação",
+    "semestre": 10
   }
 }

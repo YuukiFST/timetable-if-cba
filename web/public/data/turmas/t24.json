@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -111,7 +111,7 @@
       }
     ],
     "cursoId": "dabc-licenc-em-educ-fis-7n",
-    "id": "t25",
+    "id": "t24",
     "materias": [
       {
         "id": "*7",

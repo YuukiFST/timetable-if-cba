@@ -1,77 +1,39 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*395",
-        "slot": 10
-      },
-      {
-        "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "18:50",
         "materiaId": "*395",
+        "sala": "DEEA E111 Lab. Acion. Elétricos",
         "slot": 12
       },
       {
         "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*395",
-        "slot": 10
-      },
-      {
-        "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "18:50",
         "materiaId": "*395",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*395",
-        "slot": 10
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*395",
+        "sala": "B-202",
         "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
-        "horaInicio": "20:45",
+        "horaInicio": "18:50",
         "materiaId": "*395",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*395",
-        "slot": 10
+        "sala": "B-203",
+        "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "18:50",
         "materiaId": "*395",
+        "sala": "B-203",
         "slot": 12
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*395",
-        "slot": 10
       },
       {
         "diaSemana": 4,
@@ -79,17 +41,9 @@
         "horaInicio": "18:50",
         "materiaId": "*395",
         "slot": 12
-      },
-      {
-        "diaSemana": 5,
-        "horaFim": "11:50",
-        "horaInicio": "08:30",
-        "materiaId": "*395",
-        "sala": "DEEA E014 Lab. Inst. Elétricas",
-        "slot": 2
       }
     ],
-    "cursoId": "deea-energife-1",
+    "cursoId": "deea-energife-2",
     "id": "t96",
     "materias": [
       {
@@ -98,6 +52,6 @@
         "nomeCurto": "EnergIF"
       }
     ],
-    "nome": "DEEA EnergIFE 1"
+    "nome": "DEEA EnergIFE 2"
   }
 }

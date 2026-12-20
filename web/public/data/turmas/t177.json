@@ -1,26 +1,39 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
+        "diaSemana": 3,
+        "horaFim": "15:15",
+        "horaInicio": "13:45",
+        "materiaId": "*1132",
+        "professor": "José Vinicius, Larissa Kawashima, Lia Costa",
+        "slot": 7
+      },
+      {
         "diaSemana": 4,
-        "horaFim": "16:20",
+        "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-456",
-        "professor": "José Vinicius, Jefferson Bento",
+        "materiaId": "*681",
+        "professor": "Danilo Herbert",
         "slot": 6
       }
     ],
-    "cursoId": "profept-mestrado-02",
+    "cursoId": "profept-mestrado-03",
     "id": "t177",
     "materias": [
       {
-        "id": "-456",
-        "nome": "Metodologia de Pesquisa",
-        "nomeCurto": "Metod de P."
+        "id": "*681",
+        "nome": "Juventude, Trabalho e Escola",
+        "nomeCurto": "JTeE"
+      },
+      {
+        "id": "*1132",
+        "nome": "Seminário de Pesquisa",
+        "nomeCurto": "SdP"
       }
     ],
-    "nome": "ProfEPT - Mestrado - 02"
+    "nome": "ProfEPT - Mestrado - 03"
   }
 }

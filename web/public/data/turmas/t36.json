@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,8 +7,8 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*513",
-        "professor": "Alexandre Torrezam",
+        "materiaId": "-641",
+        "professor": "Gerson Kida",
         "sala": "DCOM",
         "slot": 12
       },
@@ -16,8 +16,8 @@
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*513",
-        "professor": "Alexandre Torrezam",
+        "materiaId": "-641",
+        "professor": "Gerson Kida",
         "sala": "DCOM",
         "slot": 14
       },
@@ -25,8 +25,8 @@
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*989",
-        "professor": "Paulo Lopes",
+        "materiaId": "-264",
+        "professor": "Juliana Silva",
         "sala": "DCOM",
         "slot": 12
       },
@@ -34,8 +34,8 @@
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*989",
-        "professor": "Paulo Lopes",
+        "materiaId": "-264",
+        "professor": "Juliana Silva",
         "sala": "DCOM",
         "slot": 14
       },
@@ -43,8 +43,8 @@
         "diaSemana": 2,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*509",
-        "professor": "Waldinei Bispo",
+        "materiaId": "-529",
+        "professor": "Prof. Substituto DCOM",
         "sala": "DCOM",
         "slot": 12
       },
@@ -52,8 +52,8 @@
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*509",
-        "professor": "Waldinei Bispo",
+        "materiaId": "-529",
+        "professor": "Prof. Substituto DCOM",
         "sala": "DCOM",
         "slot": 14
       },
@@ -61,8 +61,8 @@
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-262",
-        "professor": "Aldo Silva",
+        "materiaId": "*387",
+        "professor": "Monica Crispim",
         "sala": "DCOM",
         "slot": 12
       },
@@ -70,8 +70,8 @@
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-262",
-        "professor": "Aldo Silva",
+        "materiaId": "*387",
+        "professor": "Monica Crispim",
         "sala": "DCOM",
         "slot": 14
       },
@@ -79,18 +79,18 @@
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*779",
-        "professor": "Jeferson Júnior",
-        "sala": "D-015",
+        "materiaId": "-398",
+        "professor": "José Silva",
+        "sala": "D-014",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*779",
-        "professor": "Jeferson Júnior",
-        "sala": "D-015",
+        "materiaId": "-398",
+        "professor": "José Silva",
+        "sala": "D-014",
         "slot": 14
       }
     ],
@@ -98,37 +98,37 @@
     "id": "t36",
     "materias": [
       {
-        "id": "-262",
-        "nome": "Fundamentos da Computação",
-        "nomeCurto": "FdC",
-        "semestre": 1
+        "id": "*387",
+        "nome": "Elicitação e Análise de Requesitos",
+        "nomeCurto": "EeAdR",
+        "semestre": 2
       },
       {
-        "id": "*509",
-        "nome": "Fundamentos de Engenharia de Software",
-        "nomeCurto": "FdEdS",
-        "semestre": 1
+        "id": "-264",
+        "nome": "Fundamentos de Banco de Dados",
+        "nomeCurto": "FdBdD",
+        "semestre": 2
       },
       {
-        "id": "*513",
-        "nome": "Fundamentos de Programação",
-        "nomeCurto": "Fund. de Progr.",
-        "semestre": 1
+        "id": "-398",
+        "nome": "Lingua Portuguesa",
+        "nomeCurto": "LP",
+        "semestre": 2
       },
       {
-        "id": "*779",
-        "nome": "Matemática Computacional",
-        "nomeCurto": "Mat. Comp.",
-        "semestre": 1
+        "id": "-529",
+        "nome": "Programação Orientada a Objetos",
+        "nomeCurto": "POaO",
+        "semestre": 2
       },
       {
-        "id": "*989",
-        "nome": "Programação Web Front-End",
-        "nomeCurto": "PWF",
-        "semestre": 1
+        "id": "-641",
+        "nome": "Sistemas Operacionais",
+        "nomeCurto": "SO",
+        "semestre": 2
       }
     ],
-    "nome": "DCOM 7342.1N Tecnol. Sis. Internet.",
-    "semestre": 1
+    "nome": "DCOM 7342.2N Tecnol. Sis. Internet.",
+    "semestre": 2
   }
 }

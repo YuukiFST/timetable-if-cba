@@ -1,0 +1,304 @@
+{
+  "generatedAt": "2026-12-20T11:40:41.145Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 0,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-649",
+        "professor": "Marlene Renck",
+        "sala": "B-202",
+        "slot": 6
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-245",
+        "professor": "Livio Wogel",
+        "sala": "B-202",
+        "slot": 8
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*562",
+        "professor": "Substituto ADM 2",
+        "sala": "B-202",
+        "slot": 10
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-570",
+        "professor": "Mônica Bidarra",
+        "sala": "B-213",
+        "slot": 2
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "*724",
+        "professor": "Lucinéia Santos",
+        "sala": "B-206",
+        "slot": 4
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "15:15",
+        "horaInicio": "13:00",
+        "materiaId": "-401",
+        "professor": "Edsonia de Souza Oliveira Melo",
+        "sala": "B-202",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:05",
+        "horaInicio": "15:35",
+        "materiaId": "-68",
+        "professor": "Rosane Segalla",
+        "sala": "B-202",
+        "slot": 9
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "-257",
+        "professor": "Luciano Schlaucher",
+        "sala": "B-202",
+        "slot": 0
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-178",
+        "professor": "Wagner Ribeiro",
+        "slot": 2
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "*907",
+        "professor": "Letícia Rodrigues",
+        "sala": "DEEA E113 Lab. Informatica",
+        "slot": 4
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "*907",
+        "professor": "João Lucas",
+        "sala": "DEEA E103 Lab. Microcontroladores",
+        "slot": 4
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "15:15",
+        "horaInicio": "13:00",
+        "materiaId": "-436",
+        "professor": "Daniel Cintra",
+        "sala": "B-202",
+        "slot": 6
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "15:35",
+        "materiaId": "*4",
+        "professor": "Matheus Silveira",
+        "sala": "DEEA E111 Lab. Acion. Elétricos",
+        "slot": 9
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "15:35",
+        "materiaId": "*4",
+        "professor": "Roney Pinhoratti",
+        "sala": "DEEA E014 Lab. Inst. Elétricas",
+        "slot": 9
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "15:15",
+        "horaInicio": "13:00",
+        "materiaId": "-359",
+        "professor": "Gilmarcos Correa",
+        "sala": "DEEA E014 Lab. Inst. Elétricas",
+        "slot": 6
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "15:15",
+        "horaInicio": "13:00",
+        "materiaId": "*1032",
+        "professor": "Noel Costa",
+        "sala": "DEEA E006 Lab. Máquinas Elétricas",
+        "slot": 6
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "15:35",
+        "materiaId": "-359",
+        "professor": "Gilmarcos Correa",
+        "sala": "DEEA E014 Lab. Inst. Elétricas",
+        "slot": 9
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "15:35",
+        "materiaId": "*1032",
+        "professor": "Noel Costa",
+        "sala": "DEEA E006 Lab. Máquinas Elétricas",
+        "slot": 9
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-330",
+        "professor": "Lucas Café",
+        "sala": "B-202",
+        "slot": 6
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-286",
+        "professor": "Stephanie Freire",
+        "sala": "B-202",
+        "slot": 8
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*393",
+        "professor": "Marcelo Arruda",
+        "sala": "DEEA E014 Lab. Inst. Elétricas",
+        "slot": 10
+      }
+    ],
+    "cursoId": "deea-6531-eletrotecnica-integrado-a",
+    "id": "t71",
+    "materias": [
+      {
+        "id": "*4",
+        "nome": "Acionamentos Elétricos",
+        "nomeCurto": "AE",
+        "semestre": 2
+      },
+      {
+        "id": "-68",
+        "nome": "Biologia II",
+        "nomeCurto": "BIO II",
+        "semestre": 2
+      },
+      {
+        "id": "-178",
+        "nome": "Educação Fisica II",
+        "nomeCurto": "EF II",
+        "semestre": 2
+      },
+      {
+        "id": "*393",
+        "nome": "Energias Renováveis",
+        "nomeCurto": "ER",
+        "semestre": 2
+      },
+      {
+        "id": "-245",
+        "nome": "Filosofia II",
+        "nomeCurto": "FIL II",
+        "semestre": 2
+      },
+      {
+        "id": "-257",
+        "nome": "Física II",
+        "nomeCurto": "Física II",
+        "semestre": 2
+      },
+      {
+        "id": "-286",
+        "nome": "Geografia II",
+        "nomeCurto": "GEO II",
+        "semestre": 2
+      },
+      {
+        "id": "*562",
+        "nome": "Gestão da Qualidade e Empreendedorismo",
+        "nomeCurto": "GdQeE",
+        "semestre": 2
+      },
+      {
+        "id": "-330",
+        "nome": "História II",
+        "nomeCurto": "HIST II",
+        "semestre": 2
+      },
+      {
+        "id": "-359",
+        "nome": "Instalações Elétricas",
+        "nomeCurto": "Instalações Elétricas",
+        "semestre": 2
+      },
+      {
+        "id": "*724",
+        "nome": "Lingua Inglesa Aplicada I",
+        "nomeCurto": "L.Ing.Apl.I",
+        "semestre": 2
+      },
+      {
+        "id": "-401",
+        "nome": "Língua Portuguesa II",
+        "nomeCurto": "Língua Portuguesa II",
+        "semestre": 2
+      },
+      {
+        "id": "-436",
+        "nome": "Matemática II",
+        "nomeCurto": "Matemática II",
+        "semestre": 2
+      },
+      {
+        "id": "*907",
+        "nome": "PIE Res/Pred/Ind",
+        "nomeCurto": "PIE RPInd.",
+        "semestre": 2
+      },
+      {
+        "id": "*1032",
+        "nome": "Projeto Integrador II - Eletromagnetismo e Máquinas Elétricas",
+        "nomeCurto": "PII-EeME",
+        "semestre": 2
+      },
+      {
+        "id": "-570",
+        "nome": "Química II",
+        "nomeCurto": "QUI II",
+        "semestre": 2
+      },
+      {
+        "id": "-649",
+        "nome": "Sociologia I",
+        "nomeCurto": "SOC I",
+        "semestre": 2
+      }
+    ],
+    "nome": "DEEA 6531.2A Eletrotécnica Integrado A",
+    "semestre": 2
+  }
+}

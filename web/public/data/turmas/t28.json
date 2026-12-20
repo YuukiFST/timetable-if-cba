@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,8 +7,8 @@
         "diaSemana": 0,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "*751",
-        "professor": "Maurício Catharino",
+        "materiaId": "-283",
+        "professor": "Mauro França",
         "sala": "DCOM",
         "slot": 0
       },
@@ -16,62 +16,53 @@
         "diaSemana": 0,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-565",
-        "professor": "Sonia Biaggi",
-        "sala": "B-207",
+        "materiaId": "*751",
+        "professor": "Maurício Catharino",
+        "sala": "DCOM",
         "slot": 2
       },
       {
         "diaSemana": 0,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-283",
-        "professor": "Mauro França",
-        "sala": "B-207",
+        "materiaId": "-565",
+        "professor": "Sonia Biaggi",
+        "sala": "B-208",
         "slot": 4
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "15:15",
-        "horaInicio": "13:45",
-        "materiaId": "-381",
-        "professor": "Jussara Silva",
-        "sala": "B-105",
-        "slot": 7
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "17:05",
-        "horaInicio": "15:35",
-        "materiaId": "-248",
-        "professor": "Edson Ferreira",
-        "sala": "DCOM",
-        "slot": 9
       },
       {
         "diaSemana": 1,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-428",
-        "professor": "Marcos Paulo",
-        "sala": "B-206",
+        "materiaId": "-248",
+        "professor": "Edson Ferreira",
+        "sala": "DCOM",
         "slot": 0
       },
       {
         "diaSemana": 1,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-262",
-        "professor": "Aldo Silva",
-        "sala": "DCOM",
+        "materiaId": "-428",
+        "professor": "Marcos Paulo",
+        "sala": "B-208",
         "slot": 2
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-381",
+        "professor": "Jussara Silva",
+        "sala": "B-106",
+        "slot": 4
       },
       {
         "diaSemana": 2,
         "horaFim": "09:15",
         "horaInicio": "07:00",
         "materiaId": "*467",
-        "professor": "Aldo Silva",
+        "professor": "Érica Figueiredo",
         "sala": "DCOM",
         "slot": 0
       },
@@ -79,9 +70,9 @@
         "diaSemana": 2,
         "horaFim": "11:05",
         "horaInicio": "09:35",
-        "materiaId": "*1029",
-        "professor": "Gerson Kida",
-        "sala": "B-004",
+        "materiaId": "-262",
+        "professor": "Aldo Silva",
+        "sala": "DCOM",
         "slot": 3
       },
       {
@@ -89,7 +80,7 @@
         "horaFim": "14:30",
         "horaInicio": "13:00",
         "materiaId": "*67",
-        "professor": "Claudio Dias",
+        "professor": "Cristiane Puertas",
         "slot": 6
       },
       {
@@ -97,80 +88,89 @@
         "horaFim": "16:20",
         "horaInicio": "14:30",
         "materiaId": "-177",
-        "professor": "Sebastião G da Silva",
+        "professor": "Edézio Moreira",
         "slot": 8
       },
       {
         "diaSemana": 3,
         "horaFim": "09:15",
-        "horaInicio": "07:00",
-        "materiaId": "*1012",
-        "professor": "Custódio Junior",
-        "sala": "DCOM",
-        "slot": 0
+        "horaInicio": "07:45",
+        "materiaId": "-326",
+        "professor": "Kleber Corbalan",
+        "sala": "B-208",
+        "slot": 1
       },
       {
         "diaSemana": 3,
         "horaFim": "11:05",
         "horaInicio": "09:35",
-        "materiaId": "-326",
-        "professor": "Kleber Corbalan",
-        "sala": "B-207",
+        "materiaId": "*1029",
+        "professor": "Inara Ferrer",
+        "sala": "B-003",
         "slot": 3
       },
       {
         "diaSemana": 3,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-243",
-        "professor": "Juliano Santos",
-        "sala": "B-207",
+        "materiaId": "-398",
+        "professor": "Raimone Fagundes",
+        "sala": "D-015",
         "slot": 6
       },
       {
         "diaSemana": 3,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-398",
-        "professor": "Raimone Fagundes",
-        "sala": "D-015",
+        "materiaId": "-66",
+        "professor": "Roberto Campos",
+        "sala": "B-208",
         "slot": 8
       },
       {
         "diaSemana": 3,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-66",
-        "professor": "Roberto Campos",
-        "sala": "B-207",
+        "materiaId": "-243",
+        "professor": "Juliano Santos",
+        "sala": "B-208",
         "slot": 10
       },
       {
         "diaSemana": 4,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "*751",
-        "professor": "Maurício Catharino",
-        "sala": "B-105",
+        "materiaId": "-428",
+        "professor": "Marcos Paulo",
+        "sala": "B-208",
         "slot": 0
       },
       {
         "diaSemana": 4,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-428",
-        "professor": "Marcos Paulo",
-        "sala": "B-207",
+        "materiaId": "-398",
+        "professor": "Raimone Fagundes",
+        "sala": "DCOM",
         "slot": 2
       },
       {
         "diaSemana": 4,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-398",
-        "professor": "Raimone Fagundes",
-        "sala": "DCOM",
+        "materiaId": "*751",
+        "professor": "Maurício Catharino",
+        "sala": "B-003",
         "slot": 4
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "15:15",
+        "horaInicio": "13:00",
+        "materiaId": "*1012",
+        "professor": "Monica Crispim",
+        "sala": "B-004",
+        "slot": 6
       }
     ],
     "cursoId": "dcom-7131-inform-integ",
@@ -273,7 +273,7 @@
         "semestre": 1
       }
     ],
-    "nome": "DCOM 7131.1B Inform. Integ.",
+    "nome": "DCOM 7131.1C Inform. Integ.",
     "semestre": 1
   }
 }

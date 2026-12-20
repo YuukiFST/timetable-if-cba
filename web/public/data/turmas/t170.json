@@ -1,46 +1,32 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "22:25",
-        "horaInicio": "18:50",
-        "materiaId": "*852",
-        "slot": 12
+        "horaFim": "17:05",
+        "horaInicio": "13:00",
+        "materiaId": "*889",
+        "slot": 6
       },
       {
         "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "18:50",
-        "materiaId": "*852",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "18:50",
-        "materiaId": "*852",
-        "slot": 12
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "18:50",
-        "materiaId": "*852",
-        "slot": 12
+        "horaFim": "17:05",
+        "horaInicio": "13:00",
+        "materiaId": "*889",
+        "slot": 6
       }
     ],
-    "cursoId": "mulheres-mil-3",
+    "cursoId": "partiu-if-1",
     "id": "t170",
     "materias": [
       {
-        "id": "*852",
-        "nome": "Mulheres Mil 3",
-        "nomeCurto": "Mulheres Mil 4"
+        "id": "*889",
+        "nome": "Partiu IF 1",
+        "nomeCurto": "Partiu IF 1"
       }
     ],
-    "nome": "Mulheres Mil 3"
+    "nome": "Partiu IF 1"
   }
 }

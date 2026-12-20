@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,36 +7,36 @@
         "diaSemana": 0,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-67",
-        "professor": "Rhavena Liotti",
-        "sala": "B-222",
+        "materiaId": "*569",
+        "professor": "Karen França",
+        "sala": "B-220",
         "slot": 0
       },
       {
         "diaSemana": 0,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "*616",
-        "professor": "Yasmim Rocha",
-        "sala": "B-101",
+        "materiaId": "-329",
+        "professor": "Substituto HISTÓRIA",
+        "sala": "B-220",
         "slot": 2
       },
       {
         "diaSemana": 0,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-329",
-        "professor": "Karina Brito",
-        "sala": "B-222",
+        "materiaId": "*616",
+        "professor": "Yasmim Rocha",
+        "sala": "B-220",
         "slot": 4
       },
       {
         "diaSemana": 1,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-400",
-        "professor": "Leisly Poletto",
-        "sala": "B-222",
+        "materiaId": "-435",
+        "professor": "Anderson Assuncao",
+        "sala": "B-220",
         "slot": 0
       },
       {
@@ -44,7 +44,7 @@
         "horaFim": "09:15",
         "horaInicio": "08:30",
         "materiaId": "*67",
-        "sala": "B-222",
+        "sala": "B-220",
         "slot": 2
       },
       {
@@ -52,25 +52,25 @@
         "horaFim": "10:20",
         "horaInicio": "09:35",
         "materiaId": "*67",
-        "sala": "B-222",
+        "sala": "B-220",
         "slot": 3
       },
       {
         "diaSemana": 1,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-435",
-        "professor": "Leandro Ferreira",
-        "sala": "B-222",
+        "materiaId": "-67",
+        "professor": "Rosane Segalla",
+        "sala": "B-220",
         "slot": 4
       },
       {
         "diaSemana": 2,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-435",
-        "professor": "Leandro Ferreira",
-        "sala": "B-222",
+        "materiaId": "-569",
+        "professor": "Mônica Bidarra",
+        "sala": "B-220",
         "slot": 0
       },
       {
@@ -79,88 +79,88 @@
         "horaInicio": "08:30",
         "materiaId": "-256",
         "professor": "Edson Ferreira",
-        "sala": "B-222",
+        "sala": "B-220",
         "slot": 2
       },
       {
         "diaSemana": 2,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "*1029",
-        "professor": "Prof. Substituto ADM 1",
-        "sala": "B-222",
+        "materiaId": "-285",
+        "professor": "Stephanie Freire",
+        "sala": "B-220",
         "slot": 4
       },
       {
         "diaSemana": 3,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-400",
-        "professor": "Leisly Poletto",
-        "sala": "B-222",
+        "materiaId": "-435",
+        "professor": "Anderson Assuncao",
+        "sala": "B-220",
         "slot": 0
       },
       {
         "diaSemana": 3,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-381",
-        "professor": "Rosemary Mendes",
-        "sala": "B-222",
+        "materiaId": "-588",
+        "professor": "Érica Marques",
+        "sala": "B-220",
         "slot": 2
       },
       {
         "diaSemana": 3,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-588",
-        "professor": "Érica Marques",
-        "sala": "B-222",
+        "materiaId": "-400",
+        "professor": "Leisly Poletto",
+        "sala": "B-220",
         "slot": 4
       },
       {
         "diaSemana": 3,
         "horaFim": "15:15",
         "horaInicio": "13:45",
-        "materiaId": "*344",
-        "professor": "Igor Joaquim Silva",
-        "sala": "B-222",
+        "materiaId": "-244",
+        "professor": "Luiz Torquato",
+        "sala": "B-220",
         "slot": 7
       },
       {
         "diaSemana": 3,
         "horaFim": "17:05",
         "horaInicio": "15:35",
-        "materiaId": "-244",
-        "professor": "Luiz Torquato",
-        "sala": "B-222",
+        "materiaId": "*344",
+        "professor": "Igor Joaquim Silva",
+        "sala": "B-220",
         "slot": 9
       },
       {
         "diaSemana": 4,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "*569",
-        "professor": "Karen França",
-        "sala": "B-222",
+        "materiaId": "*1029",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "B-220",
         "slot": 0
       },
       {
         "diaSemana": 4,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-569",
-        "professor": "Mônica Bidarra",
-        "sala": "B-222",
+        "materiaId": "-400",
+        "professor": "Leisly Poletto",
+        "sala": "B-220",
         "slot": 2
       },
       {
         "diaSemana": 4,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-285",
-        "professor": "Alessandra Fagundes",
-        "sala": "B-222",
+        "materiaId": "-381",
+        "professor": "Rosemary Mendes",
+        "sala": "B-220",
         "slot": 4
       }
     ],
@@ -258,7 +258,7 @@
         "semestre": 1
       }
     ],
-    "nome": "DGH 7531.1AI Even. Integ.",
+    "nome": "DGH 7531.1BI Even. Integ.",
     "semestre": 1
   }
 }

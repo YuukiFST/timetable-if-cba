@@ -1,148 +1,128 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 1,
-        "horaFim": "17:05",
-        "horaInicio": "15:35",
-        "materiaId": "-318",
-        "professor": "Danilo Herbert",
-        "slot": 9
+        "diaSemana": 0,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*615",
+        "professor": "Yasmim Rocha",
+        "sala": "B-222",
+        "slot": 12
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-344",
+        "professor": "Érica Figueiredo",
+        "sala": "B-222",
+        "slot": 14
       },
       {
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-227",
-        "professor": "Jeferson Júnior",
-        "sala": "B-214",
+        "materiaId": "*815",
+        "professor": "Prof. Substituto TURISMO",
+        "sala": "B-222",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-388",
-        "professor": "Rosária Silva",
-        "sala": "B-214",
+        "materiaId": "*815",
+        "professor": "Prof. Substituto TURISMO",
+        "sala": "B-222",
         "slot": 14
       },
       {
         "diaSemana": 2,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-172",
-        "professor": "Breno Antunes",
-        "sala": "B-214",
-        "slot": 12
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "-309",
-        "professor": "William Benedito",
-        "sala": "B-007",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*596",
+        "materiaId": "-263",
         "professor": "Substituto ADM 2",
-        "sala": "B-214",
+        "sala": "B-222",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*520",
+        "professor": "Ana Monlevade",
+        "sala": "B-222",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-588",
+        "professor": "Érica Marques",
+        "sala": "B-222",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-706",
-        "professor": "Marcia Fernandes",
-        "sala": "B-214",
-        "slot": 14
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-397",
-        "professor": "Edilene Campos",
-        "sala": "B-214",
-        "slot": 12
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*1111",
-        "professor": "Simone Raquel",
-        "sala": "B-214",
+        "materiaId": "-234",
+        "professor": "Otavio Carvalho",
+        "sala": "B-222",
         "slot": 14
       }
     ],
-    "cursoId": "dgh-7643-secr-bach",
+    "cursoId": "dgh-013211-hospedagem-subsequente",
     "id": "t131",
     "materias": [
       {
-        "id": "-172",
-        "nome": "Economia III",
-        "nomeCurto": "ECON III",
-        "semestre": 6
+        "id": "-234",
+        "nome": "Ética Profissional",
+        "nomeCurto": "ÉP",
+        "semestre": 1
       },
       {
-        "id": "-227",
-        "nome": "Estatística II",
-        "nomeCurto": "Est. II",
-        "semestre": 6
+        "id": "-263",
+        "nome": "Fundamentos de Administração",
+        "nomeCurto": "FdA",
+        "semestre": 1
       },
       {
-        "id": "-309",
-        "nome": "Gestão de Pessoas",
-        "nomeCurto": "GP",
-        "semestre": 6
+        "id": "*520",
+        "nome": "Fundamentos do Turismo",
+        "nomeCurto": "FT",
+        "semestre": 1
       },
       {
-        "id": "-318",
-        "nome": "Gestão Estratégica",
-        "nomeCurto": "G E",
-        "semestre": 6
+        "id": "*615",
+        "nome": "Hospitalidade",
+        "nomeCurto": "H",
+        "semestre": 1
       },
       {
-        "id": "*596",
-        "nome": "Gestão Secretarial III",
-        "nomeCurto": "GSI",
-        "semestre": 6
+        "id": "-344",
+        "nome": "Informática Básica",
+        "nomeCurto": "Informática Básica",
+        "semestre": 1
       },
       {
-        "id": "-388",
-        "nome": "Língua Espanhola VI",
-        "nomeCurto": "LE VI",
-        "semestre": 6
+        "id": "*815",
+        "nome": "Meios de Hospedagem",
+        "nomeCurto": "MdH",
+        "semestre": 1
       },
       {
-        "id": "-397",
-        "nome": "Língua Inglesa VI",
-        "nomeCurto": "LI VI",
-        "semestre": 6
-      },
-      {
-        "id": "*1111",
-        "nome": "Responsabilidade Socioambiental",
-        "nomeCurto": "Responsabilidade Socioambiental",
-        "semestre": 6
-      },
-      {
-        "id": "-706",
-        "nome": "Trabalho de Conclusão de Curso (TCC)",
-        "nomeCurto": "TCC",
-        "semestre": 6
+        "id": "-588",
+        "nome": "Relações Interpessoais",
+        "nomeCurto": "RI",
+        "semestre": 1
       }
     ],
-    "nome": "DGH 7643.6N Secr. Bach.",
-    "semestre": 6
+    "nome": "DGH 013211.1N - Hospedagem Subsequente",
+    "semestre": 1
   }
 }

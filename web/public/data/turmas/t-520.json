@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -9,7 +9,7 @@
         "horaInicio": "18:50",
         "materiaId": "-205",
         "professor": "Elzio Metello",
-        "sala": "B-207",
+        "sala": "DEEA E201 Lab. Automação Predial",
         "slot": 12
       },
       {
@@ -18,7 +18,7 @@
         "horaInicio": "20:45",
         "materiaId": "-205",
         "professor": "Elzio Metello",
-        "sala": "B-207",
+        "sala": "DEEA E201 Lab. Automação Predial",
         "slot": 14
       },
       {

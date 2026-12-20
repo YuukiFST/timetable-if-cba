@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-12-20T11:40:41.145Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*993",
+        "professor": "Rafael Simões",
+        "sala": "B-208",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*392",
+        "professor": "Ed Wilson Ferreira",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*885",
+        "professor": "Constantino Dias",
+        "sala": "B-004",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*523",
+        "professor": "Gerson Kida",
+        "slot": 12
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "22:25",
+        "horaInicio": "18:50",
+        "materiaId": "*181",
+        "professor": "André Couto",
+        "slot": 12
+      }
+    ],
+    "cursoId": "dcom-1013445-tecnico-em-redes-de-comp-ead",
+    "id": "t54",
+    "materias": [
+      {
+        "id": "*181",
+        "nome": "Conectividade e Protocolo de Enlace",
+        "nomeCurto": "CePdE",
+        "semestre": 1
+      },
+      {
+        "id": "*392",
+        "nome": "Endereçamento IP e Configuração Básica",
+        "nomeCurto": "EIeCB",
+        "semestre": 1
+      },
+      {
+        "id": "*523",
+        "nome": "Fundamentos e Arquitetura de Redes",
+        "nomeCurto": "FeAdR",
+        "semestre": 1
+      },
+      {
+        "id": "*885",
+        "nome": "Orientação e Acompanhamento",
+        "nomeCurto": "OeA",
+        "semestre": 1
+      },
+      {
+        "id": "*993",
+        "nome": "Projeto Aplicado 1",
+        "nomeCurto": "PA1",
+        "semestre": 1
+      }
+    ],
+    "nome": "DCOM 1013445.1 Técnico em Redes de Comp. EaD",
+    "semestre": 1
+  }
+}

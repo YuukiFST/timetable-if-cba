@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -63,6 +63,7 @@
         "horaInicio": "16:20",
         "materiaId": "*213",
         "professor": "Ruan Carlos",
+        "sala": "DEEA E105 Lab. Informática",
         "slot": 10
       },
       {
@@ -80,6 +81,7 @@
         "horaInicio": "18:50",
         "materiaId": "*213",
         "professor": "Ruan Carlos",
+        "sala": "DEEA E115 Lab. Elepot",
         "slot": 12
       },
       {
@@ -88,6 +90,7 @@
         "horaInicio": "20:45",
         "materiaId": "-561",
         "professor": "Bernanci Almeida",
+        "sala": "DEEA E209 Lab. Instr. Efic. Energética",
         "slot": 14
       },
       {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,54 +7,54 @@
         "diaSemana": 0,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-352",
-        "professor": "João Freitas",
-        "sala": "DCOM",
+        "materiaId": "-68",
+        "professor": "Roberto Campos",
+        "sala": "B-207",
         "slot": 6
       },
       {
         "diaSemana": 0,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-330",
-        "professor": "Manuela Arruda",
-        "sala": "B-002",
+        "materiaId": "-352",
+        "professor": "João Freitas",
+        "sala": "DCOM",
         "slot": 8
       },
       {
         "diaSemana": 0,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-68",
-        "professor": "Roberto Campos",
-        "sala": "B-207",
+        "materiaId": "-330",
+        "professor": "Manuela Arruda",
+        "sala": "B-002",
         "slot": 10
       },
       {
         "diaSemana": 1,
         "horaFim": "15:15",
         "horaInicio": "13:00",
-        "materiaId": "-436",
-        "professor": "Daniel Cintra",
-        "sala": "B-207",
+        "materiaId": "-529",
+        "professor": "Prof. Substituto DCOM",
+        "sala": "DCOM",
         "slot": 6
       },
       {
         "diaSemana": 1,
         "horaFim": "17:50",
         "horaInicio": "15:35",
-        "materiaId": "-529",
-        "professor": "Rafael Simões",
-        "sala": "DCOM",
+        "materiaId": "-436",
+        "professor": "Daniel Cintra",
+        "sala": "B-207",
         "slot": 9
       },
       {
         "diaSemana": 2,
         "horaFim": "09:15",
         "horaInicio": "07:00",
-        "materiaId": "-270",
-        "professor": "Heloíse Bastos",
-        "sala": "DCOM",
+        "materiaId": "-264",
+        "professor": "Inara Ferrer",
+        "sala": "B-007",
         "slot": 0
       },
       {
@@ -63,88 +63,87 @@
         "horaInicio": "09:35",
         "materiaId": "-570",
         "professor": "Sonia Biaggi",
-        "sala": "B-207",
+        "sala": "B-007",
         "slot": 3
       },
       {
         "diaSemana": 2,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-286",
-        "professor": "Paulo Daniel Curti de Almeida",
-        "sala": "B-207",
+        "materiaId": "-177",
+        "professor": "Sebastião G da Silva",
         "slot": 6
       },
       {
         "diaSemana": 2,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-245",
-        "professor": "Juliano Santos",
-        "sala": "B-207",
+        "materiaId": "-641",
+        "professor": "Heloíse Bastos",
+        "sala": "DCOM",
         "slot": 8
       },
       {
         "diaSemana": 2,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "-546",
-        "professor": "Juliana Silva",
-        "sala": "B-004",
+        "materiaId": "-286",
+        "professor": "Paulo Daniel Curti de Almeida",
+        "sala": "B-208",
         "slot": 10
       },
       {
         "diaSemana": 3,
         "horaFim": "09:15",
         "horaInicio": "07:00",
-        "materiaId": "-264",
-        "professor": "Inara Ferrer",
-        "sala": "DCOM",
+        "materiaId": "-401",
+        "professor": "Rogério Martins",
+        "sala": "B-106",
         "slot": 0
       },
       {
         "diaSemana": 3,
-        "horaFim": "11:50",
+        "horaFim": "11:05",
         "horaInicio": "09:35",
-        "materiaId": "-401",
-        "professor": "Rogério Martins",
-        "sala": "B-104",
+        "materiaId": "-546",
+        "professor": "Érica Figueiredo",
+        "sala": "B-204",
         "slot": 3
       },
       {
         "diaSemana": 3,
         "horaFim": "15:15",
-        "horaInicio": "13:45",
-        "materiaId": "-257",
-        "professor": "Cristiano Cunha",
-        "sala": "B-105",
-        "slot": 7
+        "horaInicio": "13:00",
+        "materiaId": "-270",
+        "professor": "Heloíse Bastos",
+        "sala": "DCOM",
+        "slot": 6
       },
       {
         "diaSemana": 3,
         "horaFim": "17:05",
         "horaInicio": "15:35",
-        "materiaId": "-641",
-        "professor": "Heloíse Bastos",
-        "sala": "DCOM",
+        "materiaId": "-257",
+        "professor": "Gilson Lima",
+        "sala": "B-002",
         "slot": 9
       },
       {
         "diaSemana": 4,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-649",
-        "professor": "Sandro Santos",
-        "sala": "B-103",
+        "materiaId": "-245",
+        "professor": "Juliano Santos",
+        "sala": "B-003",
         "slot": 6
       },
       {
         "diaSemana": 4,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-177",
-        "professor": "Igor Joaquim Silva",
-        "sala": "B-003",
+        "materiaId": "-649",
+        "professor": "Sandro Santos",
+        "sala": "B-104",
         "slot": 8
       }
     ],
@@ -248,7 +247,7 @@
         "semestre": 2
       }
     ],
-    "nome": "DCOM 7131.2A Inform. Integ.",
+    "nome": "DCOM 7131.2B Inform. Integ.",
     "semestre": 2
   }
 }

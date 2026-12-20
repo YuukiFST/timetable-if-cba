@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,149 +7,133 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*952",
-        "professor": "Marco Castro",
+        "materiaId": "*907",
+        "professor": "Eudinei Silva",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
         "slot": 12
       },
       {
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*952",
-        "professor": "Marco Castro",
+        "materiaId": "*907",
+        "professor": "Eudinei Silva",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
         "slot": 14
       },
       {
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-429",
-        "professor": "Francisco Silva",
-        "sala": "B-210",
-        "slot": 12
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*735",
-        "professor": "Nadir Bittencour",
-        "sala": "B-108",
+        "materiaId": "-49",
+        "professor": "Palmiro Rodrigues",
+        "sala": "DEEA E118 Lab. Eletrônica",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-429",
-        "professor": "Francisco Silva",
-        "sala": "B-210",
+        "materiaId": "-487",
+        "professor": "Palmiro Rodrigues",
+        "sala": "DEEA E202 PET AutoNet",
         "slot": 14
       },
       {
         "diaSemana": 2,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-150",
-        "professor": "Paulo Lenço",
-        "sala": "DEEA E113 Lab. Informatica",
+        "materiaId": "*907",
+        "professor": "Eudinei Silva",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
         "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-150",
-        "professor": "Paulo Lenço",
-        "sala": "DEEA E113 Lab. Informatica",
+        "materiaId": "-485",
+        "professor": "Prof substituto DEEA 1",
+        "sala": "B-206",
         "slot": 14
       },
       {
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*153",
-        "professor": "José Cândido",
-        "sala": "DEEA E112 Lab. Acion. Elétricos",
+        "materiaId": "-97",
+        "professor": "Nelson Kawahara",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*153",
-        "professor": "José Cândido",
-        "sala": "DEEA E112 Lab. Acion. Elétricos",
+        "materiaId": "-97",
+        "professor": "Nelson Kawahara",
+        "sala": "DEEA E114 Lab. Informatica",
         "slot": 14
       },
       {
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*153",
-        "professor": "José Cândido",
-        "sala": "DEEA E108 Lab. Pesquisa",
+        "materiaId": "-347",
+        "professor": "Nelson Kawahara",
+        "sala": "B-206",
         "slot": 12
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*153",
-        "professor": "José Cândido",
-        "sala": "DEEA E112 Lab. Acion. Elétricos",
+        "materiaId": "-97",
+        "professor": "Nelson Kawahara",
+        "sala": "B-206",
         "slot": 14
-      },
-      {
-        "diaSemana": 5,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
-        "materiaId": "*1122",
-        "professor": "Carlos Henrique",
-        "slot": 2
       }
     ],
     "cursoId": "deea-6533-eletrotecnica-subsequente",
     "id": "t76",
     "materias": [
       {
-        "id": "*153",
-        "nome": "Circuitos Elétricos CC e CA",
-        "nomeCurto": "Circ. CC/CA",
-        "semestre": 1
+        "id": "-49",
+        "nome": "Aterramento Elétrico",
+        "nomeCurto": "Ater Ele",
+        "semestre": 2
       },
       {
-        "id": "-150",
-        "nome": "Desenho Técnico",
-        "nomeCurto": "Desenho Técnico",
-        "semestre": 1
+        "id": "-97",
+        "nome": "Circuito Elétrico em Corrente Alternada",
+        "nomeCurto": "Circuitos CA",
+        "semestre": 2
       },
       {
-        "id": "*735",
-        "nome": "Língua Portuguesa (EaD)",
-        "nomeCurto": "LP(EaD)",
-        "semestre": 1
+        "id": "-347",
+        "nome": "Informatica II",
+        "nomeCurto": "INFO II",
+        "semestre": 2
       },
       {
-        "id": "-429",
-        "nome": "Matemática Aplicada",
-        "nomeCurto": "MAT APLIC",
-        "semestre": 1
+        "id": "-485",
+        "nome": "Pie - Industrial",
+        "nomeCurto": "P-I",
+        "semestre": 2
       },
       {
-        "id": "*952",
-        "nome": "Princípios de Geração de Energia Elétrica",
-        "nomeCurto": "Princípios GEE",
-        "semestre": 1
+        "id": "-487",
+        "nome": "Pie - Urbana / Rural",
+        "nomeCurto": "P-U/R",
+        "semestre": 2
       },
       {
-        "id": "*1122",
-        "nome": "Segurança do Trabalho (EaD)",
-        "nomeCurto": "Seg. Trab.(EaD)",
-        "semestre": 1
+        "id": "*907",
+        "nome": "PIE Res/Pred/Ind",
+        "nomeCurto": "PIE RPInd.",
+        "semestre": 2
       }
     ],
-    "nome": "DEEA 6533.1N Eletrotécnica Subsequente",
-    "semestre": 1
+    "nome": "DEEA 6533.2N Eletrotécnica Subsequente",
+    "semestre": 2
   }
 }

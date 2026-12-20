@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
         "horaFim": "22:25",
-        "horaInicio": "17:05",
-        "materiaId": "*851",
-        "slot": 11
+        "horaInicio": "18:50",
+        "materiaId": "*852",
+        "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
-        "horaInicio": "17:05",
-        "materiaId": "*851",
-        "slot": 11
+        "horaInicio": "18:50",
+        "materiaId": "*852",
+        "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
-        "horaInicio": "17:05",
-        "materiaId": "*851",
-        "slot": 11
+        "horaInicio": "18:50",
+        "materiaId": "*852",
+        "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*851",
+        "materiaId": "*852",
         "slot": 12
       }
     ],
-    "cursoId": "mulheres-mil-2",
+    "cursoId": "mulheres-mil-3",
     "id": "t169",
     "materias": [
       {
-        "id": "*851",
-        "nome": "Mulheres Mil 2",
-        "nomeCurto": "Mulheres Mil 2"
+        "id": "*852",
+        "nome": "Mulheres Mil 3",
+        "nomeCurto": "Mulheres Mil 4"
       }
     ],
-    "nome": "Mulheres Mil 2"
+    "nome": "Mulheres Mil 3"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,107 +7,122 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*828",
-        "professor": "Alan Sato",
-        "sala": "DINFRA",
+        "materiaId": "*893",
+        "professor": "Douglas Carvalho",
+        "sala": "B-106",
         "slot": 12
       },
       {
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*891",
-        "professor": "Valery Pires",
-        "sala": "B-104",
+        "materiaId": "-595",
+        "professor": "Alan Sato",
+        "sala": "B-106",
         "slot": 14
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*294",
-        "professor": "Washington Souza Nery",
-        "sala": "B-203",
+        "materiaId": "*997",
+        "professor": "Fernanda Santos",
+        "sala": "DINFRA",
         "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "-702",
-        "professor": "Noelto Teixeira",
-        "sala": "B-104",
+        "materiaId": "*1022",
+        "professor": "Fernanda Santos",
+        "sala": "DINFRA",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "*432",
-        "professor": "Hugo Cedro",
-        "sala": "B-104",
+        "materiaId": "-446",
+        "professor": "Marcos Valin",
+        "sala": "DINFRA",
         "slot": 12
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "*1131",
+        "professor": "Adelson Ribeiro",
+        "sala": "DINFRA",
+        "slot": 10
       },
       {
         "diaSemana": 4,
         "horaFim": "22:25",
         "horaInicio": "18:50",
-        "materiaId": "-445",
-        "professor": "Douglas Carvalho",
-        "sala": "DINFRA",
+        "materiaId": "-451",
+        "professor": "Elisangela França",
+        "sala": "B-106",
         "slot": 12
       },
       {
         "diaSemana": 5,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
-        "materiaId": "*891",
-        "professor": "Valery Pires",
-        "sala": "B-104",
-        "slot": 2
+        "horaFim": "11:05",
+        "horaInicio": "09:35",
+        "materiaId": "*893",
+        "professor": "Douglas Carvalho",
+        "sala": "DINFRA",
+        "slot": 3
       }
     ],
     "cursoId": "dinfra-10133113-edific-subs",
     "id": "t165",
     "materias": [
       {
-        "id": "*294",
-        "nome": "Desenho Técnico e Arquitetônico",
-        "nomeCurto": "DTeA",
-        "semestre": 1
+        "id": "-446",
+        "nome": "Materiais de Construção II",
+        "nomeCurto": "MCII",
+        "semestre": 2
       },
       {
-        "id": "*432",
-        "nome": "Estática das Estruturas",
-        "nomeCurto": "EdE",
-        "semestre": 1
+        "id": "-451",
+        "nome": "Mecânica dos Solos",
+        "nomeCurto": "Mecânica dos Solos",
+        "semestre": 2
       },
       {
-        "id": "-445",
-        "nome": "Materiais de Construção I",
-        "nomeCurto": "MCI",
-        "semestre": 1
+        "id": "*893",
+        "nome": "Patologia II",
+        "nomeCurto": "Patologia II",
+        "semestre": 2
       },
       {
-        "id": "*828",
-        "nome": "Modelagem da Informação da Construção",
-        "nomeCurto": "Modelagem da Informação da Construção",
-        "semestre": 1
+        "id": "*997",
+        "nome": "Projeto de Arquitetura",
+        "nomeCurto": "ProjArq",
+        "semestre": 2
       },
       {
-        "id": "*891",
-        "nome": "Patologia",
-        "nomeCurto": "PC II",
-        "semestre": 1
+        "id": "*1022",
+        "nome": "Projeto Elétrico",
+        "nomeCurto": "PE",
+        "semestre": 2
       },
       {
-        "id": "-702",
-        "nome": "Topografia",
-        "nomeCurto": "Topografia",
-        "semestre": 1
+        "id": "-595",
+        "nome": "Resistência dos Materiais",
+        "nomeCurto": "Resistência dos Materiais",
+        "semestre": 2
+      },
+      {
+        "id": "*1131",
+        "nome": "Segurança no Trabalho EAD",
+        "nomeCurto": "Segurança no Trabalho EAD",
+        "semestre": 2
       }
     ],
-    "nome": "DINFRA 10133113.1N Edific. Subs.",
-    "semestre": 1
+    "nome": "DINFRA 10133113.2N Edific. Subs.",
+    "semestre": 2
   }
 }

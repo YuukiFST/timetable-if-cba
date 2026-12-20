@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -9,160 +9,152 @@
         "horaInicio": "13:00",
         "materiaId": "*41",
         "professor": "Marli Spolidoro",
-        "sala": "B-217",
+        "sala": "B-111",
         "slot": 6
       },
       {
         "diaSemana": 0,
         "horaFim": "16:20",
         "horaInicio": "14:30",
-        "materiaId": "-330",
-        "professor": "Substituto HISTÓRIA",
-        "sala": "B-219",
-        "slot": 8
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
         "materiaId": "-570",
         "professor": "Danilo Flumignan",
-        "sala": "B-217",
-        "slot": 10
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "09:15",
-        "horaInicio": "07:45",
-        "materiaId": "-286",
-        "professor": "Paulo Daniel Curti de Almeida",
-        "sala": "B-217",
-        "slot": 1
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "11:05",
-        "horaInicio": "09:35",
-        "materiaId": "-546",
-        "professor": "Prof. Substituto TURISMO",
-        "sala": "B-218",
-        "slot": 3
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "15:15",
-        "horaInicio": "13:00",
-        "materiaId": "-436",
-        "professor": "Adriano Mamedes",
-        "sala": "B-217",
-        "slot": 6
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "16:20",
-        "horaInicio": "15:35",
-        "materiaId": "-401",
-        "professor": "Maristela Guimarães",
-        "sala": "B-217",
-        "slot": 9
-      },
-      {
-        "diaSemana": 1,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-178",
-        "professor": "Aline Dutton",
-        "sala": "B-217",
-        "slot": 10
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-391",
-        "professor": "Arivan",
-        "sala": "B-215",
-        "slot": 6
-      },
-      {
-        "diaSemana": 2,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-257",
-        "professor": "Gilson Lima",
+        "sala": "B-111",
         "slot": 8
       },
       {
-        "diaSemana": 2,
+        "diaSemana": 0,
         "horaFim": "17:50",
         "horaInicio": "16:20",
-        "materiaId": "*586",
-        "professor": "Arthur Farias",
-        "sala": "B-217",
-        "slot": 10
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "14:30",
-        "horaInicio": "13:00",
-        "materiaId": "-92",
-        "professor": "Yasmim Rocha",
-        "sala": "B-217",
-        "slot": 6
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "16:20",
-        "horaInicio": "14:30",
-        "materiaId": "-68",
-        "professor": "Rosane Segalla",
-        "sala": "B-219",
-        "slot": 8
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "*570",
-        "professor": "Karen França",
+        "materiaId": "-330",
+        "professor": "Substituto HISTÓRIA",
         "sala": "B-111",
         "slot": 10
       },
       {
-        "diaSemana": 4,
-        "horaFim": "13:45",
+        "diaSemana": 1,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-391",
+        "professor": "Arivan Silva",
+        "sala": "B-111",
+        "slot": 2
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-546",
+        "professor": "Prof. Substituto TURISMO",
+        "slot": 4
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "14:30",
         "horaInicio": "13:00",
+        "materiaId": "-286",
+        "professor": "Paulo Daniel Curti de Almeida",
+        "slot": 6
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "-178",
+        "professor": "Carlos Eduardo",
+        "sala": "B-111",
+        "slot": 8
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:05",
+        "horaInicio": "16:20",
         "materiaId": "-401",
         "professor": "Maristela Guimarães",
-        "sala": "B-217",
+        "slot": 10
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "17:50",
+        "horaInicio": "17:05",
+        "materiaId": "-401",
+        "professor": "Maristela Guimarães",
+        "slot": 11
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-257",
+        "professor": "Gilson Lima",
         "slot": 6
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*586",
+        "professor": "Arthur Farias",
+        "slot": 8
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-649",
+        "professor": "Sandro Santos",
+        "sala": "B-111",
+        "slot": 10
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "-68",
+        "professor": "Rosane Segalla",
+        "slot": 6
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "16:20",
+        "horaInicio": "14:30",
+        "materiaId": "*570",
+        "professor": "Karen França",
+        "slot": 8
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "17:50",
+        "horaInicio": "16:20",
+        "materiaId": "-92",
+        "professor": "Yasmim Rocha",
+        "slot": 10
       },
       {
         "diaSemana": 4,
         "horaFim": "14:30",
-        "horaInicio": "13:45",
-        "materiaId": "-401",
-        "professor": "Maristela Guimarães",
-        "sala": "B-217",
-        "slot": 7
+        "horaInicio": "13:00",
+        "materiaId": "-245",
+        "professor": "Luiz Torquato",
+        "sala": "B-111",
+        "slot": 6
       },
       {
         "diaSemana": 4,
-        "horaFim": "16:20",
+        "horaFim": "15:15",
         "horaInicio": "14:30",
-        "materiaId": "-245",
-        "professor": "Luiz Torquato",
-        "sala": "B-217",
+        "materiaId": "-401",
+        "professor": "Maristela Guimarães",
+        "sala": "B-111",
         "slot": 8
       },
       {
         "diaSemana": 4,
         "horaFim": "17:50",
-        "horaInicio": "16:20",
-        "materiaId": "-649",
-        "professor": "Christiany Fonseca",
-        "sala": "B-217",
-        "slot": 10
+        "horaInicio": "15:35",
+        "materiaId": "-436",
+        "professor": "Adriano Mamedes",
+        "sala": "B-111",
+        "slot": 9
       }
     ],
     "cursoId": "dgh-7531-even-integ",
@@ -265,7 +257,7 @@
         "semestre": 2
       }
     ],
-    "nome": "DGH 7531.2AI Even. Integ.",
+    "nome": "DGH 7531.2BI Even. Integ.",
     "semestre": 2
   }
 }

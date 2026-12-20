@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
         "diaSemana": 0,
-        "horaFim": "09:15",
+        "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-402",
-        "professor": "Rogério Martins",
-        "sala": "B-201",
+        "materiaId": "-437",
+        "professor": "Castelino Silva",
+        "sala": "B-209",
         "slot": 0
       },
       {
         "diaSemana": 0,
-        "horaFim": "10:20",
-        "horaInicio": "09:35",
+        "horaFim": "09:15",
+        "horaInicio": "08:30",
         "materiaId": "-437",
         "professor": "Castelino Silva",
-        "sala": "B-211",
-        "slot": 3
+        "sala": "B-209",
+        "slot": 2
       },
       {
         "diaSemana": 0,
         "horaFim": "11:50",
-        "horaInicio": "10:20",
-        "materiaId": "-437",
-        "professor": "Castelino Silva",
-        "sala": "B-203",
-        "slot": 4
+        "horaInicio": "09:35",
+        "materiaId": "-402",
+        "professor": "Rogério Martins",
+        "sala": "B-209",
+        "slot": 3
       },
       {
         "diaSemana": 0,
         "horaFim": "14:30",
         "horaInicio": "13:00",
-        "materiaId": "-258",
-        "professor": "William Jesus",
-        "sala": "B-220",
+        "materiaId": "*1130",
+        "professor": "Valentino Corrêa",
+        "sala": "B-208",
         "slot": 6
       },
       {
@@ -44,39 +44,110 @@
         "horaFim": "16:20",
         "horaInicio": "14:30",
         "materiaId": "-179",
-        "professor": "Wagner Ribeiro",
-        "sala": "B-212",
+        "professor": "Sebastião G da Silva",
         "slot": 8
       },
       {
         "diaSemana": 1,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-571",
-        "professor": "Cláudia Nehme",
-        "sala": "B-202",
+        "materiaId": "-69",
+        "professor": "Helíbera Capistrano",
+        "sala": "B-209",
         "slot": 0
       },
       {
         "diaSemana": 1,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "-69",
-        "professor": "Helíbera Capistrano",
-        "sala": "B-202",
+        "materiaId": "-258",
+        "professor": "William Jesus",
+        "sala": "B-103",
         "slot": 2
       },
       {
         "diaSemana": 1,
         "horaFim": "11:50",
         "horaInicio": "10:20",
-        "materiaId": "-287",
-        "professor": "Roger Bartlo",
-        "sala": "B-204",
+        "materiaId": "-509",
+        "professor": "Rodrigo Junges",
+        "sala": "DEEA E118 Lab. Eletrônica",
         "slot": 4
       },
       {
         "diaSemana": 1,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-509",
+        "professor": "Luis Pedroso",
+        "sala": "DEEA E103 Lab. Microcontroladores",
+        "slot": 4
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "14:30",
+        "horaInicio": "13:00",
+        "materiaId": "*1033",
+        "professor": "Luis Pedroso",
+        "sala": "DEEA E103 Lab. Microcontroladores",
+        "slot": 6
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "-287",
+        "professor": "Roger Bartlo",
+        "sala": "B-209",
+        "slot": 0
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-507",
+        "professor": "José Martins",
+        "sala": "DEEA E203 Lab. CLP Inicial",
+        "slot": 2
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-650",
+        "professor": "Monica Spinelli",
+        "sala": "B-209",
+        "slot": 4
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "08:30",
+        "horaInicio": "07:00",
+        "materiaId": "*725",
+        "professor": "Lucinéia Santos",
+        "sala": "B-209",
+        "slot": 0
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-571",
+        "professor": "Danilo Flumignan",
+        "sala": "B-209",
+        "slot": 2
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "*1033",
+        "professor": "Luis Pedroso",
+        "sala": "DEEA E103 Lab. Microcontroladores",
+        "slot": 4
+      },
+      {
+        "diaSemana": 3,
         "horaFim": "15:15",
         "horaInicio": "13:00",
         "materiaId": "-57",
@@ -85,34 +156,43 @@
         "slot": 6
       },
       {
-        "diaSemana": 2,
+        "diaSemana": 4,
         "horaFim": "08:30",
         "horaInicio": "07:00",
-        "materiaId": "-365",
-        "professor": "Valentino Corrêa",
-        "sala": "DEEA E209 Lab. Instr. Efic. Energética",
+        "materiaId": "-331",
+        "professor": "Substituto HISTÓRIA",
+        "sala": "B-209",
         "slot": 0
       },
       {
-        "diaSemana": 2,
-        "horaFim": "08:30",
-        "horaInicio": "07:00",
-        "materiaId": "-509",
-        "professor": "Rodrigo Junges",
-        "sala": "DEEA E116 Lab. Telecomunicações",
-        "slot": 0
-      },
-      {
-        "diaSemana": 2,
+        "diaSemana": 4,
         "horaFim": "10:20",
         "horaInicio": "08:30",
-        "materiaId": "*1130",
-        "professor": "Valentino Corrêa",
-        "sala": "B-203",
+        "materiaId": "-200",
+        "professor": "Roney Pinhoratti",
+        "sala": "DEEA E115 Lab. Elepot",
         "slot": 2
       },
       {
-        "diaSemana": 2,
+        "diaSemana": 4,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-365",
+        "professor": "Valentino Corrêa",
+        "sala": "DEEA E209 Lab. Instr. Efic. Energética",
+        "slot": 2
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
+        "materiaId": "-200",
+        "professor": "Ruan Carlos",
+        "sala": "DEEA E115 Lab. Elepot",
+        "slot": 4
+      },
+      {
+        "diaSemana": 4,
         "horaFim": "11:50",
         "horaInicio": "10:20",
         "materiaId": "-365",
@@ -121,94 +201,12 @@
         "slot": 4
       },
       {
-        "diaSemana": 2,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
-        "materiaId": "-509",
-        "professor": "Rodrigo Junges",
-        "sala": "DEEA E105 Lab. Informática",
-        "slot": 4
-      },
-      {
-        "diaSemana": 2,
+        "diaSemana": 4,
         "horaFim": "15:15",
         "horaInicio": "13:00",
         "materiaId": "-57",
         "professor": "João Lucas",
-        "sala": "DEEA E208 Lab. Automação Industrial",
         "slot": 6
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "08:30",
-        "horaInicio": "07:00",
-        "materiaId": "-200",
-        "professor": "Luciana Lima",
-        "sala": "DEEA E115 Lab. Elepot",
-        "slot": 0
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "08:30",
-        "horaInicio": "07:00",
-        "materiaId": "*1033",
-        "professor": "Rodrigo Junges",
-        "sala": "DEEA E103 Lab. Microcontroladores",
-        "slot": 0
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
-        "materiaId": "-200",
-        "professor": "Luciana Lima",
-        "sala": "DEEA E113 Lab. Informatica",
-        "slot": 2
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
-        "materiaId": "*1033",
-        "professor": "Rodrigo Junges",
-        "sala": "DEEA E105 Lab. Informática",
-        "slot": 2
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
-        "materiaId": "-507",
-        "professor": "José Martins",
-        "sala": "DEEA E203 Lab. CLP Inicial",
-        "slot": 4
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "08:30",
-        "horaInicio": "07:00",
-        "materiaId": "*725",
-        "professor": "Lucinéia Santos",
-        "sala": "B-203",
-        "slot": 0
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "10:20",
-        "horaInicio": "08:30",
-        "materiaId": "-331",
-        "professor": "Substituto HISTÓRIA",
-        "sala": "B-222",
-        "slot": 2
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "11:50",
-        "horaInicio": "10:20",
-        "materiaId": "-646",
-        "professor": "Monica Spinelli",
-        "sala": "B-222",
-        "slot": 4
       }
     ],
     "cursoId": "deea-6631-eletronica-int",
@@ -311,13 +309,13 @@
         "semestre": 3
       },
       {
-        "id": "-646",
-        "nome": "Sociologia",
-        "nomeCurto": "Sociologia",
+        "id": "-650",
+        "nome": "Sociologia II",
+        "nomeCurto": "SOC II",
         "semestre": 3
       }
     ],
-    "nome": "DEEA 6631.3A Eletrônica Int.",
+    "nome": "DEEA 6631.3B Eletrônica Int.",
     "semestre": 3
   }
 }

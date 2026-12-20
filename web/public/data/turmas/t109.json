@@ -1,0 +1,143 @@
+{
+  "generatedAt": "2026-12-20T11:40:41.145Z",
+  "schemaVersion": 1,
+  "turma": {
+    "aulas": [
+      {
+        "diaSemana": 0,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*775",
+        "professor": "William Benedito",
+        "slot": 12
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*911",
+        "professor": "Prof. Substituto TURISMO",
+        "slot": 14
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*1241",
+        "professor": "Ana Monlevade",
+        "sala": "B-219",
+        "slot": 12
+      },
+      {
+        "diaSemana": 1,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*1055",
+        "professor": "Érica Marques",
+        "sala": "B-219",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*1241",
+        "professor": "Ana Monlevade",
+        "sala": "B-124",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-309",
+        "professor": "Substituto ADM 2",
+        "sala": "B-219",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*312",
+        "professor": "Otavio Carvalho",
+        "sala": "B-124",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*775",
+        "professor": "William Benedito",
+        "slot": 14
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-25",
+        "professor": "Marli Spolidoro",
+        "sala": "B-201",
+        "slot": 12
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-25",
+        "professor": "Marli Spolidoro",
+        "sala": "B-004",
+        "slot": 14
+      }
+    ],
+    "cursoId": "dgh-7243-tur-bach",
+    "id": "t109",
+    "materias": [
+      {
+        "id": "-25",
+        "nome": "Alimentos e Bebidas",
+        "nomeCurto": "AeB",
+        "semestre": 4
+      },
+      {
+        "id": "*312",
+        "nome": "Direito Aplicado ao Turismo I",
+        "nomeCurto": "DAaTI",
+        "semestre": 4
+      },
+      {
+        "id": "-309",
+        "nome": "Gestão de Pessoas",
+        "nomeCurto": "GP",
+        "semestre": 4
+      },
+      {
+        "id": "*775",
+        "nome": "Marketing Turístico",
+        "nomeCurto": "MT",
+        "semestre": 4
+      },
+      {
+        "id": "*911",
+        "nome": "Planejamento do Turismo III",
+        "nomeCurto": "PdTI",
+        "semestre": 4
+      },
+      {
+        "id": "*1055",
+        "nome": "Psicologia do Turismo",
+        "nomeCurto": "PdT",
+        "semestre": 4
+      },
+      {
+        "id": "*1241",
+        "nome": "Tecnologia Social e Produção Associada ao Turismo",
+        "nomeCurto": "TSePAaT",
+        "semestre": 4
+      }
+    ],
+    "nome": "DGH 7243.4N Tur. Bach.",
+    "semestre": 4
+  }
+}

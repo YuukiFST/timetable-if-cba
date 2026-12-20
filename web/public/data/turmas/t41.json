@@ -1,110 +1,110 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
       {
-        "diaSemana": 0,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*1255",
-        "professor": "Waldinei Bispo",
-        "sala": "B-002",
-        "slot": 12
-      },
-      {
-        "diaSemana": 0,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*1255",
-        "professor": "Waldinei Bispo",
-        "sala": "B-105",
-        "slot": 14
+        "diaSemana": 1,
+        "horaFim": "09:15",
+        "horaInicio": "07:45",
+        "materiaId": "*986",
+        "professor": "João Preti",
+        "sala": "DCOM",
+        "slot": 1
       },
       {
         "diaSemana": 1,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "-206",
-        "professor": "Prof. Substituto ADM 1",
-        "sala": "B-105",
-        "slot": 12
+        "horaFim": "11:05",
+        "horaInicio": "09:35",
+        "materiaId": "*986",
+        "professor": "João Preti",
+        "sala": "DCOM",
+        "slot": 3
       },
       {
-        "diaSemana": 1,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
+        "diaSemana": 2,
+        "horaFim": "09:15",
+        "horaInicio": "07:00",
+        "materiaId": "*867",
+        "professor": "Guilherme Almeida",
+        "sala": "DCOM",
+        "slot": 0
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "11:50",
+        "horaInicio": "09:35",
+        "materiaId": "*867",
+        "professor": "Guilherme Almeida",
+        "sala": "DCOM",
+        "slot": 3
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "09:15",
+        "horaInicio": "07:00",
+        "materiaId": "*553",
+        "professor": "Guilherme Almeida",
+        "sala": "DCOM",
+        "slot": 0
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "11:50",
+        "horaInicio": "09:35",
+        "materiaId": "*553",
+        "professor": "Guilherme Almeida",
+        "sala": "DCOM",
+        "slot": 3
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "10:20",
+        "horaInicio": "08:30",
+        "materiaId": "-206",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "DCOM",
+        "slot": 2
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "11:50",
+        "horaInicio": "10:20",
         "materiaId": "-206",
         "professor": "Prof. Substituto ADM 1",
         "sala": "B-002",
-        "slot": 14
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*12",
-        "professor": "Waldinei Bispo",
-        "sala": "DCOM",
-        "slot": 12
-      },
-      {
-        "diaSemana": 3,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*12",
-        "professor": "Waldinei Bispo",
-        "sala": "DCOM",
-        "slot": 14
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "20:30",
-        "horaInicio": "18:50",
-        "materiaId": "*866",
-        "professor": "Orlando Júnior",
-        "sala": "B-105",
-        "slot": 12
-      },
-      {
-        "diaSemana": 4,
-        "horaFim": "22:25",
-        "horaInicio": "20:45",
-        "materiaId": "*866",
-        "professor": "Orlando Júnior",
-        "sala": "B-007",
-        "slot": 14
+        "slot": 4
       }
     ],
-    "cursoId": "dcom-7342-tecnol-sis-internet",
+    "cursoId": "dcom-7441-tecnol-redes",
     "id": "t41",
     "materias": [
-      {
-        "id": "*12",
-        "nome": "Administração de Banco de Dados",
-        "nomeCurto": "Adm. B.D.",
-        "semestre": 6
-      },
       {
         "id": "-206",
         "nome": "Empreendedorismo",
         "nomeCurto": "Empreendedorismo",
-        "semestre": 6
+        "semestre": 4
       },
       {
-        "id": "*866",
-        "nome": "Oficina de Desenvolvimento III",
-        "nomeCurto": "Ofic. Des. III",
-        "semestre": 6
+        "id": "*553",
+        "nome": "Gerência e Segurança de Redes",
+        "nomeCurto": "GeSdR",
+        "semestre": 4
       },
       {
-        "id": "*1255",
-        "nome": "Teste de Software",
-        "nomeCurto": "TdS",
-        "semestre": 6
+        "id": "*867",
+        "nome": "Oficína de Implementação de Rede I",
+        "nomeCurto": "OdIdRI",
+        "semestre": 4
+      },
+      {
+        "id": "*986",
+        "nome": "Programação para Redes",
+        "nomeCurto": "Progr. p/ Redes",
+        "semestre": 4
       }
     ],
-    "nome": "DCOM 7342.6N Tecnol. Sis. Internet.",
-    "semestre": 6
+    "nome": "DCOM 7441.4M Tecnol. Redes",
+    "semestre": 4
   }
 }

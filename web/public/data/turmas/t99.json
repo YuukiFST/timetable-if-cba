@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:58:15.042Z",
+  "generatedAt": "2026-12-20T11:40:41.145Z",
   "schemaVersion": 1,
   "turma": {
     "aulas": [
@@ -7,125 +7,194 @@
         "diaSemana": 0,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-407",
-        "professor": "Érica Figueiredo",
-        "sala": "DCOM",
+        "materiaId": "-253",
+        "professor": "Lúcio Vidal",
+        "sala": "B-203",
+        "slot": 12
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "-77",
+        "professor": "Marcos Gonçalves",
+        "sala": "B-204",
         "slot": 12
       },
       {
         "diaSemana": 0,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-76",
-        "professor": "Marcos Gonçalves",
-        "sala": "DEEA E203 Lab. CLP Inicial",
+        "materiaId": "-253",
+        "professor": "Lúcio Vidal",
+        "sala": "B-203",
+        "slot": 14
+      },
+      {
+        "diaSemana": 0,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*1248",
+        "professor": "Prof. Substituto ADM 1",
+        "sala": "B-204",
         "slot": 14
       },
       {
         "diaSemana": 1,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "-76",
-        "professor": "Marcos Gonçalves",
-        "sala": "DEEA E203 Lab. CLP Inicial",
+        "materiaId": "*821",
+        "professor": "Andrei Coimbra",
+        "sala": "DCOM",
         "slot": 12
       },
       {
         "diaSemana": 1,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "-448",
-        "professor": "Ana Azevedo",
-        "sala": "DEEA E115 Lab. Elepot",
+        "materiaId": "-77",
+        "professor": "Marcos Gonçalves",
+        "sala": "B-204",
         "slot": 14
       },
       {
         "diaSemana": 2,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*275",
-        "professor": "Angela Oliveira",
-        "sala": "DEEA E114 Lab. Informatica",
+        "materiaId": "*155",
+        "professor": "Saulo Piereti",
+        "sala": "B-204",
+        "slot": 12
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*155",
+        "professor": "Guilherme Seixas",
+        "sala": "B-205",
         "slot": 12
       },
       {
         "diaSemana": 2,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*275",
-        "professor": "Angela Oliveira",
-        "sala": "DEEA E114 Lab. Informatica",
+        "materiaId": "*155",
+        "professor": "Saulo Piereti",
+        "sala": "B-204",
+        "slot": 14
+      },
+      {
+        "diaSemana": 2,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*155",
+        "professor": "Guilherme Seixas",
+        "sala": "B-205",
         "slot": 14
       },
       {
         "diaSemana": 3,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*485",
-        "professor": "Gilson Lima",
-        "sala": "B-208",
+        "materiaId": "*683",
+        "professor": "Saulo Piereti",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
+        "slot": 12
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "20:30",
+        "horaInicio": "18:50",
+        "materiaId": "*804",
+        "professor": "Carlos Henrique",
+        "sala": "B-201",
         "slot": 12
       },
       {
         "diaSemana": 3,
         "horaFim": "22:25",
         "horaInicio": "20:45",
-        "materiaId": "*485",
-        "professor": "Gilson Lima",
-        "sala": "B-208",
+        "materiaId": "*683",
+        "professor": "Saulo Piereti",
+        "sala": "DEEA E107 Lab. Circuitos Elétricos",
+        "slot": 14
+      },
+      {
+        "diaSemana": 3,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "*804",
+        "professor": "Carlos Henrique",
+        "sala": "B-201",
         "slot": 14
       },
       {
         "diaSemana": 4,
         "horaFim": "20:30",
         "horaInicio": "18:50",
-        "materiaId": "*614",
-        "professor": "Sandro Santos",
-        "sala": "B-207",
+        "materiaId": "-253",
+        "professor": "Lúcio Vidal",
+        "sala": "B-204",
         "slot": 12
+      },
+      {
+        "diaSemana": 4,
+        "horaFim": "22:25",
+        "horaInicio": "20:45",
+        "materiaId": "-253",
+        "professor": "Lúcio Vidal",
+        "sala": "B-204",
+        "slot": 14
       }
     ],
     "cursoId": "deea-eng-eletrica",
     "id": "t99",
     "materias": [
       {
-        "id": "-76",
-        "nome": "Cálculo Diferencial e Integral I",
-        "nomeCurto": "Cálculo I",
-        "semestre": 2
+        "id": "-77",
+        "nome": "Cálculo Diferencial e Integral II",
+        "nomeCurto": "Cálculo II",
+        "semestre": 3
       },
       {
-        "id": "*275",
-        "nome": "Des.Téc.Ambiente Computacional",
-        "nomeCurto": "Desenho CAD",
-        "semestre": 2
+        "id": "*155",
+        "nome": "Circuitos Elétricos I",
+        "nomeCurto": "CE-I",
+        "semestre": 3
       },
       {
-        "id": "*485",
-        "nome": "Física Geral e Experimental I",
-        "nomeCurto": "FGeEI",
-        "semestre": 2
+        "id": "-253",
+        "nome": "Física Geral e Experimental II",
+        "nomeCurto": "FGeE II",
+        "semestre": 3
       },
       {
-        "id": "*614",
-        "nome": "Homem, Cultura e Sociedade",
-        "nomeCurto": "H.Cultura e Soc.",
-        "semestre": 2
+        "id": "*683",
+        "nome": "Laboratório de Circuitos Elétricos I",
+        "nomeCurto": "Lab.Circ.Ele.I",
+        "semestre": 3
       },
       {
-        "id": "-407",
-        "nome": "Linguagem de Programação",
-        "nomeCurto": "LdP",
-        "semestre": 2
+        "id": "*804",
+        "nome": "Mecânica dos Materiais",
+        "nomeCurto": "Mec.Materiais",
+        "semestre": 3
       },
       {
-        "id": "-448",
-        "nome": "Materiais Elétricos",
-        "nomeCurto": "Materiais Elétricos",
-        "semestre": 2
+        "id": "*821",
+        "nome": "Métodos Computacionais para Engenharia Elétrica",
+        "nomeCurto": "Met.Comp.ENE",
+        "semestre": 3
+      },
+      {
+        "id": "*1248",
+        "nome": "Teoria das Organizações",
+        "nomeCurto": "TeoriaOrg.",
+        "semestre": 3
       }
     ],
-    "nome": "DEEA Eng. Elétrica 2º Sem.",
-    "semestre": 2
+    "nome": "DEEA Eng. Elétrica 3º Sem",
+    "semestre": 3
   }
 }
